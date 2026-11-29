@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "eurohpc-ai-gigafactories-lote-2-prorroga-2026-11",
+      "category": "Cloud",
+      "title": "EuroHPC amplía el plazo para las grandes gigafactorías de inteligencia artificial",
+      "sentences": [
+        "La entidad europea de supercomputación EuroHPC ha ampliado hasta el 30 de diciembre el plazo para presentar ofertas al lote de gigafactorías de inteligencia artificial de gran escala.",
+        "La prórroga da más tiempo a los consorcios que preparan propuestas para construir y operar los centros.",
+        "El Gobierno español y la Generalitat de Cataluña respaldan una candidatura que sitúa uno de estos centros en Móra la Nova.",
+        "La convocatoria separa estas instalaciones de gran escala de otro lote para proyectos de tamaño medio."
+      ],
+      "sources": [
+        {
+          "name": "Diari de Tarragona",
+          "url": "https://www.diaridetarragona.com/economia/276723/europa-aplaza-30-diciembre-plazo-presentar-proyectos-gigafactorias-ia.html",
+          "publishedAt": "2026-11-27"
+        },
+        {
+          "name": "Agence Europe",
+          "url": "https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december",
+          "publishedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "storyKey": "euro-7-primera-fase-homologacion-turismos-furgonetas-2026",
+      "category": "Movilidad",
+      "title": "Euro 7 empieza a aplicarse a los nuevos modelos de turismos y furgonetas",
+      "sentences": [
+        "Los nuevos tipos de turismos y furgonetas que reciban su primera homologación en la Unión Europea a partir del 29 de noviembre quedan sujetos a Euro 7.",
+        "La norma amplía las pruebas de emisiones para tener en cuenta las partículas que liberan los frenos e introduce requisitos de durabilidad para las baterías de tracción.",
+        "Los modelos que ya estaban homologados tienen un periodo transitorio, por lo que durante un año podrán convivir en el mercado vehículos nuevos sujetos a Euro 6 y Euro 7.",
+        "La obligación general para los turismos y furgonetas nuevos empieza el 29 de noviembre de 2027, con excepciones para fabricantes de pequeño volumen."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/movilidad/norma-euro-7-entra-vigor-29-noviembre-que-cambia-coches-nuevos-que-pasa-tu-vehiculo-actual",
+          "publishedAt": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "storyKey": "cas-iet-expansor-600mw-almacenamiento-aire-comprimido-2026",
+      "category": "Tecnología",
+      "title": "China completa las pruebas de un expansor de 600 megavatios para almacenar electricidad",
+      "sentences": [
+        "El Instituto de Ingeniería Termofísica de la Academia China de Ciencias y la empresa Zhongchu Guoneng han completado las pruebas de un expansor de 600 megavatios.",
+        "El equipo se destina a sistemas que usan electricidad sobrante para comprimir aire y guardarlo hasta que aumente la demanda.",
+        "Cuando se libera, el aire comprimido mueve el expansor y este acciona el generador que devuelve electricidad a la red.",
+        "La potencia ensayada duplica la de los equipos de 300 megavatios que servían de referencia para este tipo de almacenamiento."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/energia/china-completa-pruebas-expansor-600-mw-pieza-clave-para-almacenar-electricidad-aire-comprimido",
+          "publishedAt": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "storyKey": "sap-incidente-actividad-sospechosa-datos-clientes-noviembre-2026",
+      "category": "Seguridad",
+      "title": "SAP investiga actividad sospechosa en sus sistemas",
+      "sentences": [
+        "La empresa alemana de software empresarial SAP confirmó que detectó actividad sospechosa en su entorno informático.",
+        "La compañía dijo a Reuters que tomó medidas inmediatas para proteger a sus clientes y preservar la seguridad de sus servicios.",
+        "SAP señaló que su investigación, hasta ese momento, no había encontrado pruebas de acceso no autorizado a datos empresariales de clientes.",
+        "La firma no identificó públicamente qué sistemas estaban afectados, por lo que el alcance del incidente sigue sin confirmarse."
+      ],
+      "sources": [
+        {
+          "name": "Computerworld España",
+          "url": "https://www.computerworld.es/article/4253853/sap-detecta-un-incidente-de-seguridad-pero-asegura-que-no-hay-indicios-de-acceso-no-autorizado-a-los-datos-de-sus-clientes.html",
+          "publishedAt": "2026-11-27"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/technology/sap-flags-security-incident-says-no-evidence-unauthorized-access-customer-data-2026-11-27/",
+          "publishedAt": "2026-11-27"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
+          "publishedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "storyKey": "macwhisper-16-reconocimiento-local-voces-noviembre-2026",
+      "category": "Apple",
+      "title": "MacWhisper 16 reconoce voces ya identificadas en nuevas grabaciones",
+      "sentences": [
+        "La aplicación de transcripción MacWhisper incorpora en su versión 16 una función que recuerda las voces a las que el usuario ya ha asignado un nombre.",
+        "En una nueva grabación, la aplicación puede asignar el nombre de forma automática o pedir confirmación si la coincidencia ofrece menos confianza.",
+        "Las huellas de voz se procesan y se guardan en el propio ordenador, y el usuario puede borrarlas o desactivar el reconocimiento.",
+        "La función requiere una licencia Pro, un Mac con chip de Apple y la transcripción local con detección de hablantes activada."
+      ],
+      "sources": [
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/11/27/macwhisper-now-remembers-speakers-voices-across-recordings/",
+          "publishedAt": "2026-11-27"
+        },
+        {
+          "name": "Mezha",
+          "url": "https://mezha.net/es/news/mezha-f86958dc98a00e097a8a63cb_macwhisper-16-puede-reconocer-a-los/",
+          "publishedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "storyKey": "boston-scientific-aviso-filtracion-independiente-noviembre-2026",
+      "category": "Web y privacidad",
+      "title": "Boston Scientific avisa de una nueva exposición de datos personales",
+      "sentences": [
+        "El fabricante de dispositivos médicos Boston Scientific ha comenzado a notificar a personas afectadas por un acceso no autorizado a sus sistemas.",
+        "Según la carta de notificación citada por BleepingComputer, entre los datos expuestos había información identificativa y, en algunos casos, información relacionada con la salud.",
+        "La empresa indica que el incidente no expuso historiales clínicos ni datos de dispositivos médicos conectados o de monitorización remota.",
+        "Un portavoz confirmó que este caso es independiente del incidente de agosto, que provocó interrupciones en la gestión de pedidos y envíos."
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+          "publishedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "storyKey": "windows-server-2025-hotpatch-kb5138318-paradas-ipv6-2026",
+      "category": "Microsoft",
+      "title": "Microsoft corrige un fallo que podía detener Windows Server 2025",
+      "sentences": [
+        "Microsoft ha distribuido la actualización de emergencia KB5138318 para corregir paradas inesperadas en algunas instalaciones de Windows Server 2025.",
+        "El fallo apareció tras el parche de seguridad de noviembre y afectaba a determinados servidores cuando caducaban rutas IPv6 temporales.",
+        "La corrección se distribuye mediante Windows Update a los equipos afectados que están inscritos en el sistema de actualizaciones en caliente.",
+        "Microsoft publicó el arreglo fuera de su calendario ordinario para resolver un problema de estabilidad."
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
+          "publishedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "storyKey": "chandrasekaran-gravedad-cuantica-preprint-debate-2026",
+      "category": "Ciencia",
+      "title": "Una propuesta de gravedad cuántica elaborada con IA suscita dudas entre físicos",
+      "sentences": [
+        "El físico teórico Venkatesa Chandrasekaran ha difundido una propuesta matemática para describir la gravedad a escala cuántica.",
+        "El autor afirma que trabajó durante meses con GPT-6 Astra y agradece a OpenAI el acceso al modelo que utilizó para desarrollar el manuscrito.",
+        "El trabajo se ha difundido como un artículo preliminar y todavía carece de una revisión por expertos independientes.",
+        "Los físicos consultados por El País cuestionan que el manuscrito resuelva el problema de conciliar la relatividad general con la mecánica cuántica."
+      ],
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/ciencia/2026-11-27/rebelion-cientifica-tras-el-anuncio-de-un-colaborador-de-openai-que-asegura-haber-resuelto-el-gran-problema-de-la-fisica.html",
+          "publishedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "storyKey": "galbot-agibot-unitree-despliegue-robots-humanoides-2026",
+      "category": "Hardware",
+      "title": "Fabricantes chinos de humanoides ensayan tareas de comercio y logística",
+      "sentences": [
+        "AgiBot, Unitree y Galbot han mostrado sus robots humanoides en la Web Summit de Lisboa, con demostraciones que incluían manipular objetos y trabajar con ropa.",
+        "Galbot afirma que desplegó más de mil doscientas unidades en el último año en entornos como fábricas, almacenes y comercios.",
+        "Según la compañía, algunos de sus robots ya recogen y reponen productos en tiendas de decenas de ciudades chinas.",
+        "El despliegue comercial se concentra en tareas concretas, mientras los fabricantes prueban qué actividades pueden ampliar con aplicaciones de terceros."
+      ],
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/tecnologia/2026-11-28/una-avalancha-de-robots-humanoides-chinos-en-busca-de-empleo-para-hacer-la-colada-planchar-o-cocinar-un-filete.html",
+          "publishedAt": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "storyKey": "samsung-espana-miniled-cuota-televisores-noviembre-2026",
+      "category": "Audio y vídeo",
+      "title": "Samsung sitúa al MiniLED por encima de una cuarta parte del mercado español de televisores",
+      "sentences": [
+        "Según datos facilitados por Samsung a Xataka, los televisores MiniLED pasaron del 12,6 por ciento al 27 por ciento del mercado español.",
+        "En la misma comparación, los televisores LED básicos retrocedieron desde cerca del 40 por ciento hasta alrededor del 30 por ciento.",
+        "En la gama alta, Samsung apuesta por Micro RGB, una variante que utiliza diodos rojos, verdes y azules independientes en la retroiluminación.",
+        "TrendForce estima que los envíos mundiales de MiniLED rondarán 29 millones de unidades al cierre de 2026."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/televisores/micro-rgb-va-a-venir-futuro-a-pasos-agigantados-pablo-requejo-director-marketing-ventas-samsung/amp",
+          "publishedAt": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "storyKey": "mauro-xavier-mxos-mega-drive-demostracion-2026",
+      "category": "Desarrollo",
+      "title": "MXOS prueba un sistema operativo de escritorio en la Sega Mega Drive",
+      "sentences": [
+        "El desarrollador Mauro Xavier ha mostrado MXOS, un sistema operativo que funciona sobre el hardware original de la consola Sega Mega Drive.",
+        "El proyecto ofrece tanto una interfaz de línea de comandos como un escritorio con ventanas, barra de tareas y aplicaciones sencillas.",
+        "Xavier ha añadido intérpretes de BASIC y herramientas de programación que pueden utilizarse desde la propia consola.",
+        "El sistema sigue en desarrollo y su autor prevé distribuir la primera versión a través de su página de Patreon."
+      ],
+      "sources": [
+        {
+          "name": "Hipertextual",
+          "url": "https://hipertextual.com/videojuegos/mxos-convierte-sega-mega-drive-en-ordenador/",
+          "publishedAt": "2026-11-29"
+        }
+      ]
+    }
+  ]
+}
