@@ -74,10 +74,10 @@ test('rejects events that are unconfirmed, unrelated, past, invalid or duplicate
  assert.throws(()=>validate([{...event,officialHost:'otro.example'}]),/enlace/);
  assert.throws(()=>validate([event,event]),/identificador/);
 });
-test('scheduled runs delayed past midnight treat a missing prior edition as optional',()=>{
- const delayed=new Date('2026-11-06T23:14:17Z');
+test('scheduled runs delayed past Madrid midnight recover the previous edition without notifications',()=>{
+ const delayed=new Date('2026-11-28T23:37:00Z');
  assert.deepEqual(planPublication(delayed,{scheduled:true}),[
-  {date:'2026-11-06',archive:false,optional:true}
+  {date:'2026-11-28',archive:true,optional:true}
  ]);
 });
 test('scheduled runs keep both missing recovery and current editions optional',()=>{
@@ -91,7 +91,7 @@ test('scheduled runs keep both missing recovery and current editions optional',(
 });
 test('scheduled recovery uses the local calendar across the start of daylight saving time',()=>{
  assert.deepEqual(planPublication(new Date('2026-03-29T22:30:00Z'),{scheduled:true}),[
-  {date:'2026-03-29',archive:false,optional:true}
+  {date:'2026-03-29',archive:true,optional:true}
  ]);
 });
 test('push and manual modes preserve draft preparation and explicit archive dates',()=>{
