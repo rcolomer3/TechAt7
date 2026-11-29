@@ -6,8 +6,8 @@ on:
       - 'editions/*.json'
       - '!editions/*-extra.json'
   schedule:
-    # Two backups for early drafts or delayed publication; invalid/missing drafts are reported without failing cron.
-    - cron: '5 19 * * *'
+    # Start before publication time so a short scheduler delay still leaves time to wait until 19:00.
+    - cron: '37 18 * * *'
       timezone: Europe/Madrid
     - cron: '15 20 * * *'
       timezone: Europe/Madrid
@@ -29,22 +29,22 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: ${{ github.event_name == 'push' && 70 || 10 }}
+    timeout-minutes: ${{ (github.event_name == 'push' || github.event.schedule == '37 18 * * *') && 250 || 10 }}
     steps:
-      - name: Esperar a las 19:00 si la edición llega durante la última hora
-        if: github.event_name == 'push'
+      - name: Esperar a las 19:00 de Madrid
+        if: github.event_name == 'push' || github.event.schedule == '37 18 * * *'
         shell: bash
         run: |
           IFS=: read -r hour minute second <<< "$(TZ=Europe/Madrid date +%H:%M:%S)"
           remaining=$((19 * 3600 - 10#$hour * 3600 - 10#$minute * 60 - 10#$second))
-          if (( remaining > 0 && remaining <= 3600 )); then
+          if (( remaining > 0 && remaining <= 4 * 3600 )); then
             echo "Publicación a las 19:00 de Madrid en $remaining segundos."
             sleep "$remaining"
           fi
       - uses: actions/checkout@v4
         with:
-          # A newer editorial revision may have arrived during the wait.
-          ref: ${{ github.event_name == 'push' && github.ref || github.sha }}
+          # An edition may have arrived or changed during the wait.
+          ref: ${{ github.event_name == 'workflow_dispatch' && github.sha || github.ref }}
       - uses: actions/setup-node@v4
         with:
           node-version: 22
