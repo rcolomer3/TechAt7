@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "meta-dsa-denuncias-reclamaciones-compromisos-noviembre-2026",
+      "category": "Regulación",
+      "title": "Bruselas da cuatro meses a Meta para simplificar las denuncias y reclamaciones",
+      "sentences": [
+        "La Comisión Europea ha aceptado y hecho vinculantes los compromisos de Meta para simplificar la gestión de denuncias de contenido ilícito en Facebook e Instagram.",
+        "Los cambios también deben facilitar que los usuarios de la Unión Europea recurran decisiones de moderación que afecten a sus propias publicaciones.",
+        "El acuerdo responde a las conclusiones preliminares de Bruselas sobre los pasos innecesarios que imponían los procedimientos vigentes.",
+        "Meta tiene cuatro meses para aplicar las medidas y la Comisión supervisará su cumplimiento."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/sociedad/noticia-meta-simplificara-denuncia-contenidos-ilicitos-facebook-instagram-evitar-sancion-bruselas-20261130121908.html",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "name": "Comisión Europea",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
+          "publishedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "storyKey": "anthropic-plazo-14-dias-modelos-frontera-2026",
+      "category": "Inteligencia artificial",
+      "title": "Anthropic anuncia una espera de 14 días antes de usar sus nuevos modelos para mejorar a sus sucesores",
+      "sentences": [
+        "Anthropic adoptará un periodo de 14 días antes de usar un nuevo modelo de frontera para mejorar las capacidades de futuros modelos.",
+        "Su consejero delegado, Dario Amodei, explica que la pausa busca evitar que una generación recién terminada acelere de inmediato el desarrollo de la siguiente.",
+        "Amodei considera preferible un margen de 60 a 90 días y afirma que Anthropic podría ampliar el plazo con el tiempo.",
+        "La empresa también ha pospuesto al menos seis semanas el comienzo del entrenamiento de su próximo modelo para reforzar sus medidas de seguridad."
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
+          "publishedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "storyKey": "aepd-guia-ambito-educativo-mensajeria-ia-2026",
+      "category": "Web y privacidad",
+      "title": "La AEPD actualiza su guía sobre privacidad en las aulas y el uso de IA",
+      "sentences": [
+        "La nueva guía de la Agencia Española de Protección de Datos desaconseja que los docentes utilicen aplicaciones de mensajería instantánea para comunicarse con el alumnado o sus familias.",
+        "El organismo aconseja utilizar los canales que hayan puesto a disposición el centro o la administración educativa.",
+        "La guía también explica que un docente no puede cargar por iniciativa propia datos del alumnado en una herramienta pública de inteligencia artificial sin una base jurídica.",
+        "El documento aborda además el uso de datos biométricos, las grabaciones en el entorno escolar y las plataformas digitales de enseñanza."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/sociedad/educacion-00468/noticia-proteccion-datos-rechaza-docentes-envien-mensajes-whatsapp-alumnos-padres-madres-20261130105320.html",
+          "publishedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "storyKey": "fairphone-android-17-gen6-gen6plus-2026-11",
+      "category": "Android",
+      "title": "Fairphone anuncia el despliegue de Android 17 para los modelos 6 y 6+",
+      "sentences": [
+        "Fairphone anunció que iniciará este lunes el despliegue de Android 17 para los Fairphone 6 y 6+ en Europa y Estados Unidos.",
+        "La actualización se distribuirá por tandas, de modo que la notificación puede llegar en fechas distintas según el dispositivo.",
+        "La compañía prevé que el Fairphone 5 pase directamente a Android 17 durante el primer semestre de 2027.",
+        "El Fairphone 4, que salió con Android 11, ya está recibiendo por tandas una versión beta de Android 16."
+      ],
+      "sources": [
+        {
+          "name": "Fairphone",
+          "url": "https://forum.fairphone.com/t/software-update-roadmap-android-17-for-gen-6-6-fairphone-5-plus-android-16-for-fairphone-4/135448",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "name": "Mezha",
+          "url": "https://mezha.net/es/news/mezha-a80363f662bdd915494a9217_fairphone-gen-6-y-gen-6/",
+          "publishedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "storyKey": "nothing-essential-integracion-ear-note-noviembre-2026",
+      "category": "Audio y vídeo",
+      "title": "Nothing prepara la integración de Essential con los auriculares Ear (note)",
+      "sentences": [
+        "Nothing ha mostrado cómo su aplicación Essential aprovechará las grabaciones de los auriculares Ear (note) para generar transcripciones, resúmenes y listas de tareas.",
+        "Según la compañía, el equipo está diseñado para capturar tanto llamadas como conversaciones presenciales.",
+        "La aplicación también podrá sincronizarse con el calendario y permitir búsquedas en el contenido de las grabaciones y notas de voz.",
+        "Nothing ha fechado para el 8 de diciembre la presentación oficial de los auriculares y la integración."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/software/noticia-nothing-integrara-essential-ear-note-ofrecer-ia-mas-util-20261130170600.html",
+          "publishedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "storyKey": "google-cuentas-suspensiones-falsos-positivos-verificacion-sms-2026",
+      "category": "Google",
+      "title": "Google amplía la verificación por SMS para resolver algunas suspensiones de cuentas",
+      "sentences": [
+        "Google anunció una ampliación del uso de la verificación por SMS para que algunas personas puedan recuperar por sí mismas el acceso a una cuenta suspendida.",
+        "La medida busca reducir la fricción cuando los sistemas de la empresa clasifican erróneamente una cuenta como automatizada.",
+        "El cambio empieza a desplegarse este lunes y se aplica a los bloqueos temporales en los que Google ofrece esta comprobación.",
+        "La compañía afirma que durante esos bloqueos se conservan los correos, fotos y archivos, y que una verificación satisfactoria puede restablecer el acceso completo."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/internet/noticia-google-ampliara-verificacion-mensajes-sms-reducir-suspensiones-cuentas-20261130105201.html",
+          "publishedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "storyKey": "new-balance-japon-karte-plaid-aviso-374-millones-2026",
+      "category": "Seguridad",
+      "title": "Un incidente en un proveedor expone hasta 3,74 millones de registros de New Balance Japón",
+      "sentences": [
+        "New Balance Japón informó de que un acceso no autorizado a la plataforma de análisis de clientes KARTE afectó a datos de su tienda en línea.",
+        "La exposición pudo alcanzar unos 3,74 millones de registros con información como números de cliente, fechas de nacimiento y nombres de productos comprados.",
+        "La empresa también identificó unos 120.000 correos electrónicos almacenados como valores hash y señaló que el incidente no expuso contraseñas ni datos de tarjetas.",
+        "La compañía indicó que se pondrá en contacto por correo electrónico con los clientes afectados."
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+          "publishedAt": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "storyKey": "volkswagen-accenture-iav-acuerdo-participacion-70-2026",
+      "category": "Empresas",
+      "title": "Accenture acuerda comprar el 70 por ciento de la firma de ingeniería IAV",
+      "sentences": [
+        "Accenture y Volkswagen han anunciado un acuerdo por el que la consultora adquirirá el 70 por ciento de la firma alemana de ingeniería y software IAV.",
+        "Volkswagen conservará el 30 por ciento restante y seguirá siendo un cliente de referencia de la empresa.",
+        "Las compañías quieren transformar IAV en un proveedor de ingeniería asistida por inteligencia artificial para productos definidos por software.",
+        "El plan incluye vehículos cuyo funcionamiento depende del software y busca ampliar la actividad de IAV a otros sectores industriales."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/noticia-accenture-adquiere-70-empresa-alemana-ingenieria-iav-volkswagen-reduce-control-20261130143349.html",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "name": "Volkswagen Group",
+          "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture-20905",
+          "publishedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "storyKey": "philips-novion-smartdiagnost-rsna-2026",
+      "category": "Hardware",
+      "title": "Philips muestra una plataforma modular de tomografía y un sistema de radiografía digital",
+      "sentences": [
+        "Philips presentó en el congreso de radiología RSNA de Chicago la plataforma de tomografía Novion y el sistema fijo de radiografía digital SmartDiagnost.",
+        "Novion está en desarrollo y su arquitectura busca reunir tomografía espectral y tomografía con recuento de fotones en una misma plataforma modular.",
+        "Uno de los objetivos del proyecto es obtener imágenes cardíacas espectrales en un solo latido.",
+        "SmartDiagnost integra detectores inalámbricos y un entorno de trabajo que comunica la sala de exploración con la de control."
+      ],
+      "sources": [
+        {
+          "name": "Philips, vía Europa Press",
+          "url": "https://www.europapress.es/comunicados/salud-0910/noticia-comunicado-philips-presenta-rsna-2026-avances-tomografia-computarizada-radiografia-digital-20261130133818.html",
+          "publishedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "storyKey": "ine-mcp-datos-estadisticas-tablas-noviembre-2026",
+      "category": "Desarrollo",
+      "title": "El INE abre sus estadísticas a los asistentes de IA con un conector MCP",
+      "sentences": [
+        "El Instituto Nacional de Estadística ha publicado un conector que permite a los asistentes de inteligencia artificial consultar las estadísticas oficiales en lenguaje natural.",
+        "El servidor obtiene los datos a través de la interfaz pública del INE y devuelve referencias a la operación estadística, la tabla y los filtros utilizados.",
+        "En una prueba publicada por Xataka, el conector permitió combinar series del paro y el índice de precios para generar una gráfica.",
+        "El conector requiere por ahora una instalación local y el instituto prevé ofrecer acceso remoto directo."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/robotica-e-ia/ine-permite-conectar-agentes-ia-su-mcp-oficial-acabo-probarlo-me-ha-creado-grafica-paro-minutos/amp",
+          "publishedAt": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "storyKey": "grapheneos-motorola-signature-27-calendario-2027",
+      "category": "Open source",
+      "title": "GrapheneOS mantiene su llegada al Motorola Signature 27 en 2027",
+      "sentences": [
+        "El equipo de GrapheneOS ha aclarado que la compatibilidad oficial con el Motorola Signature 27 sigue prevista para 2027.",
+        "El proyecto explica que el teléfono todavía necesita cambios de firmware y software antes de poder ofrecer la instalación con soporte oficial.",
+        "Según el equipo, el calendario del sistema se diseñó para 2027, mientras que Motorola adelantó la salida del teléfono.",
+        "GrapheneOS es una variante de Android centrada en la privacidad y la seguridad que hasta ahora se ha ofrecido oficialmente en modelos Pixel compatibles."
+      ],
+      "sources": [
+        {
+          "name": "9to5Google",
+          "url": "https://9to5google.com/2026/11/30/motorola-signature-27-is-still-getting-grapheneos-but-next-year-after-early-launch/",
+          "publishedAt": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventKey": "nothing-ear-note-essential-presentacion-2026",
+      "storyKey": "nothing-essential-integracion-ear-note-noviembre-2026",
+      "title": "Presentación de los Nothing Ear (note) y su integración con Essential",
+      "summary": "Nothing mostrará los auriculares Ear (note) y cómo trabajarán con Essential para convertir grabaciones en notas y tareas.",
+      "date": "2026-12-08",
+      "url": "https://x.com/nothing/status/2125597879561515109",
+      "officialHost": "x.com",
+      "confirmed": true
+    }
+  ]
+}
