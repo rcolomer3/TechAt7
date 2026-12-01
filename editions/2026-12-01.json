@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "google-historial-busqueda-opcion-entrenamiento-ia-2026-11",
+      "category": "Web y privacidad",
+      "title": "Google permitirá conservar el historial de búsqueda sin usarlo para entrenar su IA",
+      "sentences": [
+        "Google anunció un ajuste para impedir que la actividad futura de los servicios de búsqueda se utilice en el entrenamiento de modelos generativos.",
+        "Los usuarios podrán desactivar el uso de esos datos para el entrenamiento sin dejar de guardar el historial en su cuenta.",
+        "El cambio también abarca la actividad futura en servicios como Google Maps y Google Shopping.",
+        "Google desplegará la opción de forma gradual en todo el mundo y permitirá gestionarla desde la página de historial de los servicios de búsqueda."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/internet/noticia-google-permitira-habilitar-historial-servicios-busqueda-datos-usen-entrenar-ia-20261201113826.html",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "Google",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "publishedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "storyKey": "nvidia-cargos-cumplimiento-exportaciones-seguridad-2026-11",
+      "category": "Empresas",
+      "title": "Nvidia crea tres cargos para reforzar el cumplimiento y la seguridad",
+      "sentences": [
+        "Nvidia anunció que ampliará la supervisión sobre cómo se venden, despliegan y utilizan sus tecnologías en distintos países.",
+        "El fabricante de chips creará un puesto de dirección de cumplimiento normativo que abarcará, entre otras materias, los controles comerciales y de exportación.",
+        "También anunció una dirección de seguridad y una vicepresidencia de inteligencia global y seguridad nacional que responderán ante el consejero delegado.",
+        "El equipo de esta vicepresidencia evaluará riesgos de seguridad nacional asociados a productos, servicios y clientes, dentro de un programa que el consejo ya supervisa."
+      ],
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-01/nvidia-amplia-sus-controles-de-seguridad-y-exportaciones-tras-la-polemica-de-su-ceo-por-el-supuesto-espionaje.html",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "Nvidia",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+          "publishedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "storyKey": "aws-quick-docs-sheets-slides-anuncio-2026-11",
+      "category": "Cloud",
+      "title": "AWS presenta herramientas de documentos, hojas de cálculo y presentaciones con IA",
+      "sentences": [
+        "Amazon Web Services presentó Quick Docs, Quick Sheets y Quick Slides, tres herramientas de productividad que incorporan los asistentes de AWS Quick.",
+        "Los agentes podrán añadir comentarios, proponer cambios y trabajar con datos conectados a los documentos desde aplicaciones de la empresa.",
+        "El historial de cada archivo permitirá revisar los cambios, y los empleados podrán ver dónde trabaja el asistente mediante su cursor.",
+        "Amazon prevé ofrecer una versión preliminar de Quick Docs a clientes en diciembre y de las otras dos aplicaciones en enero de 2027."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/internet/noticia-amazon-lanza-propias-aplicaciones-productividad-ia-nativa-competir-microsoft-google-20261130173554.html",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "name": "Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "publishedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "storyKey": "mistral-clipstral-multimodal-embed-pesos-abiertos-2026",
+      "category": "Open source",
+      "title": "Mistral publica Clipstral para buscar entre textos, imágenes y vídeos",
+      "sentences": [
+        "Mistral ha publicado Clipstral, un modelo de pesos abiertos que transforma imágenes, vídeos y texto en varios idiomas en representaciones comparables.",
+        "El modelo permite buscar contenido en colecciones multimedia con una frase o con una imagen, además de clasificar elementos y detectar duplicados.",
+        "Mistral afirma que su modelo, de unos mil doscientos millones de parámetros, supera a otros modelos abiertos más grandes en determinadas pruebas de búsqueda de imágenes y vídeos.",
+        "El código y los pesos están disponibles para descargar, lo que permite probar el modelo con colecciones propias."
+      ],
+      "sources": [
+        {
+          "name": "DataCamp",
+          "url": "https://www.datacamp.com/es/blog/mistral-clipstral",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "Mistral",
+          "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+          "publishedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "storyKey": "cursor-grok-build-marca-editor-terminal-noviembre-2026",
+      "category": "Desarrollo",
+      "title": "Cursor adopta la marca Grok Build para su editor y herramientas de terminal",
+      "sentences": [
+        "SpaceX ha reunido Cursor y sus herramientas de programación asistida bajo la marca Grok Build, tras completar la compra de Cursor en agosto.",
+        "El editor de escritorio conserva su entorno de desarrollo, las sesiones de agentes y el acceso a modelos de otros proveedores.",
+        "La herramienta de terminal incorpora la tecnología con la que Cursor coordinaba sus agentes y también permite seleccionar modelos de terceros.",
+        "La nueva interfaz de agentes del editor está en beta abierta y la compañía prevé extender su disponibilidad durante las próximas semanas."
+      ],
+      "sources": [
+        {
+          "name": "Grok",
+          "url": "https://grok.com/news/cursor-is-now-grok-build",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "name": "Cursor",
+          "url": "https://forum.cursor.com/t/cursor-is-now-grok-build/179623",
+          "publishedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "storyKey": "turnitin-incidente-noviembre-2026-confirmacion-datos-cuentas",
+      "category": "Seguridad",
+      "title": "Turnitin confirma que un acceso no autorizado pudo exponer datos de cuentas",
+      "sentences": [
+        "Turnitin confirmó que se accedió sin autorización a sistemas que respaldan Similarity, SimCheck, iThenticate y Turnitin Feedback Studio.",
+        "La investigación sitúa el acceso entre principios de octubre y el 23 de noviembre, y señala que pudieron quedar expuestos nombres y correos de algunos usuarios.",
+        "La empresa afirma que hasta ahora no ha encontrado indicios de acceso a los trabajos entregados por estudiantes y que otros productos, como Gradescope, no se vieron afectados.",
+        "Turnitin enviará un informe a cada centro afectado para que pueda determinar a quién informar y con qué alcance."
+      ],
+      "sources": [
+        {
+          "name": "Turnitin",
+          "url": "https://helpcenter.turnitin.com/hc/en-us/articles/50603173309197-Letter-from-Turnitin-CEO-Chris-Caren-to-customers-on-30-November-2026",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+          "publishedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "storyKey": "jera-acceso-no-autorizado-datos-operacion-electrica-2026",
+      "category": "Seguridad",
+      "title": "La eléctrica japonesa JERA investiga una filtración y mantiene sus operaciones",
+      "sentences": [
+        "La compañía eléctrica japonesa JERA comunicó que un acceso no autorizado a sus sistemas provocó una filtración de información.",
+        "La empresa está investigando qué datos se divulgaron y qué alcance tuvo el incidente.",
+        "JERA declaró que sus centrales y operaciones de suministro eléctrico siguieron funcionando.",
+        "La compañía, que genera alrededor de un tercio de la electricidad de Japón, dice que hasta ahora no ha identificado información filtrada que pueda afectar de forma significativa a la estabilidad del suministro."
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "JERA",
+          "url": "https://www.jera.co.jp/news/notice/20261129_2615",
+          "publishedAt": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "storyKey": "google-authenticator-ios27-cierre-version-523-diciembre-2026",
+      "category": "Apple",
+      "title": "Google actualiza Authenticator tras los cierres inesperados en iOS 27",
+      "sentences": [
+        "La versión 5.2.2 de Google Authenticator se cerraba al abrirla en algunos iPhone con iOS 27 e impedía acceder a los códigos de verificación en dos pasos.",
+        "Google indicó que el error afectó a un grupo reducido de usuarios de esa versión del sistema operativo.",
+        "La versión 5.2.3 ya está en la App Store y las primeras comprobaciones apuntan a que resuelve el cierre.",
+        "Los afectados pueden instalar la actualización sobre la aplicación existente para conservar los códigos almacenados."
+      ],
+      "sources": [
+        {
+          "name": "UktusNAS",
+          "url": "https://uktusnas.com/google-authenticator-5-2-3-corrige-cierre-ios-27/",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/11/30/if-you-use-google-authenticator-on-iphone-or-ipad-skip-the-latest-update/?extended-comments=1",
+          "publishedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "storyKey": "gta-vi-the-album-billboard-200-primer-puesto-2026",
+      "category": "Videojuegos",
+      "title": "El álbum de GTA VI es la primera banda sonora de un videojuego que lidera el Billboard 200",
+      "sentences": [
+        "Billboard anunció que el recopilatorio Grand Theft Auto VI: The Album alcanzó el primer puesto de su lista estadounidense de álbumes.",
+        "Es la primera banda sonora de un videojuego que encabeza el Billboard 200.",
+        "La clasificación se basa en unas 165.000 unidades equivalentes durante la semana, que combinan ventas, descargas y reproducciones.",
+        "Rockstar publicará el 11 de diciembre otro álbum, con la música de Justice compuesta para acompañar el desarrollo de la partida."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/videojuegos/noticia-banda-sonora-gta-vi-convierte-primera-videojuego-liderar-lista-billboard-200-20261130122835.html",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "name": "Pitchfork",
+          "url": "https://pitchfork.com/story/gta-vi-becomes-first-video-game-soundtrack-to-hit-no-1-on-billboard-chart",
+          "publishedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "storyKey": "github-copilot-revision-codigo-revisores-independientes-max-2026",
+      "category": "Desarrollo",
+      "title": "GitHub incorpora varios revisores independientes a la revisión de código de Copilot",
+      "sentences": [
+        "GitHub ha rediseñado los niveles Lite y Balanced de la revisión de código de Copilot y ha añadido un nivel Max para los cambios más delicados.",
+        "El enfoque combina revisores independientes con modelos complementarios para que distintos análisis puedan señalar problemas diferentes en el mismo cambio.",
+        "Copilot reúne los hallazgos en una revisión, elimina coincidencias y procura descartar observaciones poco fiables.",
+        "GitHub afirma que sus pruebas registraron una mejora en la detección de fallos críticos al combinar determinados modelos con el mismo presupuesto."
+      ],
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+          "publishedAt": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventKey": "rockstar-gta-vi-original-score-justice-lanzamiento-2026",
+      "storyKey": "gta-vi-the-album-billboard-200-primer-puesto-2026",
+      "title": "Lanzamiento de Grand Theft Auto VI: Original Score",
+      "summary": "Rockstar publica la música original de Justice para GTA VI en plataformas de audio, CD y vinilo.",
+      "date": "2026-12-11",
+      "url": "https://www.rockstargames.com/newswire/article/39ak8a12395591/grand-theft-auto-vi-original-score-by-justice",
+      "officialHost": "www.rockstargames.com",
+      "confirmed": true
+    }
+  ]
+}
