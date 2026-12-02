@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "fujifilm-x-t6-presentacion-diciembre-2026",
+      "category": "Fotografía",
+      "title": "Fujifilm presenta la X-T6 con un sensor de 40,2 megapíxeles y un nuevo enfoque",
+      "sentences": [
+        "Fujifilm ha presentado la X-T6, una cámara sin espejo que estrena un sensor retroiluminado de 40,2 megapíxeles y el procesador X-Processor 6.",
+        "El enfoque automático incorpora un sistema que estima distancias al sujeto, al primer plano y al fondo para reducir los saltos de enfoque durante el seguimiento.",
+        "El cuerpo integra estabilización de imagen y admite grabación de vídeo en 8K con color de 10 bits.",
+        "La tienda española de Fujifilm fija la puesta a la venta del cuerpo para el 17 de diciembre."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/gadgets/noticia-fujifilm-presenta-camara-espejo-t6-sensor-renovado-aprendizaje-profundo-enfoque-mas-preciso-20261202152743.html",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Fujifilm",
+          "url": "https://www.fujifilm.com/jp/en/news/hq/14248",
+          "publishedAt": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "storyKey": "openai-dots-españa-europa-plus-pro-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "OpenAI empieza a desplegar Dots para usuarios de ChatGPT en España",
+      "sentences": [
+        "OpenAI anunció que Dots empezará a estar disponible de forma gradual en España y otros mercados europeos, así como en el Reino Unido.",
+        "El despliegue se dirige a usuarios adultos con una suscripción ChatGPT Plus o Pro.",
+        "El asistente puede recibir encargos en el chat y continuar el trabajo en segundo plano desde un ordenador en la nube, con acceso a las aplicaciones que autorice el usuario.",
+        "OpenAI también ofrece un panel para gestionar los permisos de acceso a datos, aplicaciones y dispositivos."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/sector/noticia-openai-lanza-dots-espana-agente-ia-proactivo-gestiona-tareas-personales-trabajo-20261202152953.html",
+          "publishedAt": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "storyKey": "aws-trainium3sr-graviton5-reinvent-2026",
+      "category": "Hardware",
+      "title": "AWS presenta Trainium3SR para acelerar la generación de respuestas de IA",
+      "sentences": [
+        "AWS presentó Trainium3SR, un sistema de inferencia que combina Trainium3 con un chip especializado en generar los siguientes fragmentos de una respuesta.",
+        "Trainium3 procesa la entrada inicial mientras el nuevo componente se encarga de la decodificación.",
+        "El sistema está en una fase de acceso preliminar limitado, y Amazon ha presentado además seis nuevas configuraciones de Amazon EC2 basadas en Graviton5.",
+        "AWS prevé que los servidores de la siguiente generación, Trainium4, entren en producción durante la segunda mitad de 2027."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/sector/noticia-amazon-optimiza-inferencia-ia-sistema-trainium3sr-anuncia-llegada-trainium4-2027-20261202110857.html",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+          "publishedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "storyKey": "meta-etiquetas-ia-contenido-realista-recomendaciones-diciembre-2026",
+      "category": "Redes sociales",
+      "title": "Meta reducirá las recomendaciones de contenido realista generado con IA y sin etiqueta",
+      "sentences": [
+        "Meta anunció que limitará la difusión de imágenes, vídeos y audios realistas generados con inteligencia artificial si se publican sin identificar su origen.",
+        "En Facebook e Instagram, los creadores afectados recibirán un aviso cuando esas publicaciones dejen de recomendarse a personas que no siguen su cuenta.",
+        "Los usuarios podrán recurrir la decisión o corregir la etiqueta para recuperar la posibilidad de que se recomiende la publicación.",
+        "En Facebook, Meta también sustituirá la identificación de creador de IA por una etiqueta que indique que la propia página se ha generado con esta tecnología."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/socialmedia/noticia-meta-penalizara-creadores-no-etiqueten-contenidos-realistas-generados-ia-facebook-instagram-20261202175021.html",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "publishedAt": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "storyKey": "google-android-drop-diciembre-2026-compartir-fotos-gboard",
+      "category": "Android",
+      "title": "Android amplía el intercambio de archivos por proximidad a más móviles",
+      "sentences": [
+        "La actualización de diciembre de Android extiende el intercambio de fotos, vídeos y contactos al acercar dos teléfonos compatibles.",
+        "Google añade la posibilidad de enviar con ese gesto una imagen que esté abierta en Google Fotos y amplía la función a determinados modelos de Xiaomi, Oppo y Motorola.",
+        "Google Fotos incorpora además un editor que combina clips con plantillas y bandas sonoras.",
+        "En determinados teléfonos con Android 17, Gboard puede transcribir signos y deletreo manual a texto en las aplicaciones compatibles."
+      ],
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/intl/es-419/actualizaciones-de-producto/android-chrome-play/android-drop-december-2026/",
+          "publishedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "storyKey": "google-ask-family-link-controles-parentales-gemini-2026",
+      "category": "Google",
+      "title": "Google empieza a incorporar Gemini a los controles parentales de Family Link",
+      "sentences": [
+        "Google empezó a desplegar Ask Family Link, una función que permite consultar y ajustar los controles parentales mediante una conversación con Gemini.",
+        "La herramienta puede ayudar a revisar el tiempo de pantalla o a cambiar los límites y horarios que aplica Family Link.",
+        "Google afirma que no usará los datos de tiempo de pantalla ni la configuración de los controles parentales para entrenar sus modelos generativos.",
+        "El despliegue comienza en Estados Unidos y en inglés, con previsión de llegar a otros mercados e idiomas."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/internet/noticia-google-integra-conversacion-gemini-family-link-gestionar-controles-parentales-ayuda-ia-20261202121306.html",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/",
+          "publishedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "storyKey": "corea-del-sur-exportaciones-chips-record-noviembre-2026",
+      "category": "Empresas",
+      "title": "Los chips superan la mitad de las exportaciones surcoreanas en noviembre",
+      "sentences": [
+        "Corea del Sur exportó mercancías por 121.640 millones de dólares en noviembre, un récord mensual según las cifras de su Ministerio de Industria y Comercio.",
+        "Los semiconductores aportaron 62.980 millones de dólares, el 51,8 por ciento del total, tras aumentar un 264,9 por ciento interanual.",
+        "El valor de los chips exportados en el mes superó por sí solo el de todos los bienes exportados en noviembre del año anterior.",
+        "La demanda de memorias de alto ancho de banda y otros componentes para centros de datos contribuye al aumento de las ventas."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/empresas-y-economia/ia-ha-dado-vuelco-a-exportaciones-corea-sur-noviembre-chips-superaron-a-todos-demas-productos",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "KBS World Español",
+          "url": "https://world.kbs.co.kr/service/news_view.htm?Seq_Code=100337&lang=s",
+          "publishedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "storyKey": "whatsapp-ios-versiones-vulnerables-actualizacion-acceso-2026-12",
+      "category": "Seguridad",
+      "title": "WhatsApp exigirá actualizar iOS para acceder desde versiones vulnerables",
+      "sentences": [
+        "WhatsApp anunció que, si detecta indicios de que una cuenta puede estar comprometida, cerrará la sesión y exigirá actualizar iOS antes de permitir otro inicio.",
+        "La aplicación también ha empezado a mostrar advertencias en dispositivos que ejecutan versiones vulnerables del sistema.",
+        "Durante las próximas semanas, la empresa extenderá el requisito a los usuarios que sigan en esas versiones aunque no se hayan detectado problemas en su cuenta.",
+        "WhatsApp recomienda instalar la actualización de sistema más reciente que ofrezca el dispositivo."
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Malwarebytes",
+          "url": "https://www.malwarebytes.com/blog/mobile/2026/12/whatsapp-will-block-vulnerable-iphones-unless-you-update-ios",
+          "publishedAt": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "storyKey": "haier-multi-care-tres-tambores-anuncio-noviembre-2026",
+      "category": "Domótica",
+      "title": "Haier muestra una lavadora con tres tambores que pueden funcionar a la vez",
+      "sentences": [
+        "Haier ha presentado Multi Care, una lavadora que integra tres tambores independientes en un mueble de tamaño estándar.",
+        "El tambor principal admite diez kilos de ropa, mientras que los dos auxiliares admiten un kilo cada uno para cargas pequeñas o prendas que requieren otro programa.",
+        "Cada tambor tiene su propio motor y puede funcionar por separado o a la vez que los otros dos.",
+        "El conjunto utiliza una sola toma eléctrica, una entrada de agua y un desagüe, y todavía carece de precio y fecha confirmados para España."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/seleccion/tres-tambores-sola-lavadora-salir-mueble-estandar-asi-nueva-haier-multi-care",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "Haier, vía CanalDis",
+          "url": "https://canaldis.com/mediahubs/haier/notas-de-prensa/nueva-multi-care-de-haier-tres-tambores-independientes-en-un-solo-electrodomestico-para-lavar-sin-esperas",
+          "publishedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "storyKey": "celonis-context-model-apollo-delphi-celosphere-2026",
+      "category": "Cloud",
+      "title": "Celonis abre su modelo de operaciones a empresas y presenta Apollo y Delphi",
+      "sentences": [
+        "Celonis anunció la disponibilidad general de Context Model, una herramienta que organiza datos procedentes de los procesos y sistemas de cada empresa.",
+        "El modelo construye una representación actualizable de cómo se realizan las operaciones y los clientes actuales pueden activarlo sin migrar sus datos.",
+        "La compañía presentó también Apollo, una interfaz conversacional para consultar esa información y analizar o rediseñar procesos.",
+        "Su familia de modelos especializados Delphi continúa en una fase preliminar privada."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/empresas/noticia-celonis-estrena-plataforma-ia-empresarial-context-model-capa-control-apollo-familia-modelos-delphi-20261202114644.html",
+          "publishedAt": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "storyKey": "youtube-recap-2026-album-historial-trivia-2026-12",
+      "category": "Audio y vídeo",
+      "title": "YouTube activa su resumen de 2026 con un álbum que puede remontarse a 2020",
+      "sentences": [
+        "YouTube ha activado en todo el mundo su resumen anual, que reúne los vídeos, creadores, temas y canciones más vistos de cada cuenta que cumpla los requisitos.",
+        "Entre las novedades hay un álbum que permite recorrer hasta seis años de actividad y un juego de preguntas basado en los vídeos que vio cada usuario.",
+        "El resumen está disponible en la aplicación de YouTube y en el navegador, y la plataforma indica que podrá consultarse durante aproximadamente un mes.",
+        "YouTube Music ofrece un resumen propio, con estadísticas de escucha y listas que se pueden compartir."
+      ],
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-02/youtube-recap-2026-como-verlo.html",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://blog.youtube/news-and-events/youtube-recap-2026/",
+          "publishedAt": "2026-12-01"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventKey": "fujifilm-x-t6-venta-espana-2026",
+      "storyKey": "fujifilm-x-t6-presentacion-diciembre-2026",
+      "title": "Puesta a la venta de la Fujifilm X-T6 en España",
+      "summary": "La tienda española de Fujifilm abrirá la venta del cuerpo de la cámara sin espejo X-T6.",
+      "date": "2026-12-17",
+      "url": "https://eshop.fujifilm-x.com/es/fujifilm-x-t6-body.html",
+      "officialHost": "eshop.fujifilm-x.com",
+      "confirmed": true
+    }
+  ]
+}
