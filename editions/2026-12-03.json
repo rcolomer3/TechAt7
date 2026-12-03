@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "mastodon-5-0-feeds-personalizados-diciembre-2026",
+      "category": "Redes sociales",
+      "title": "Mastodon 5.0 convierte las listas en cronologías personalizadas",
+      "sentences": [
+        "Mastodon publicó la versión 5.0 de su red social descentralizada con cambios en el diseño y en la forma de organizar las publicaciones.",
+        "Las listas pasan a llamarse cronologías personalizadas y se pueden crear y abrir desde la barra lateral.",
+        "El usuario elige qué cuentas aparecen en cada cronología y puede ajustar si se incluyen las respuestas de sus miembros.",
+        "La actualización también permite minimizar el editor, plegar la barra lateral y distinguir con más claridad a quién se dirige una publicación."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/socialmedia/noticia-mastodon-estrena-interfaz-redisenada-version-50-convierte-listas-feeds-personalizados-20261203162651.html",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Mastodon",
+          "url": "https://blog.joinmastodon.org/2026/12/mastodon-5.0/",
+          "publishedAt": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "storyKey": "apple-app-store-awards-ganadores-2026",
+      "category": "Apple",
+      "title": "Apple premia a (Not Boring) Camera y BALL x PIT en los App Store Awards",
+      "sentences": [
+        "Apple anunció los ganadores de los App Store Awards de 2026 y eligió a (Not Boring) Camera como aplicación del año para iPhone.",
+        "El juego del año en iPhone fue BALL x PIT, mientras que Arknights: Endfield se llevó ese reconocimiento en iPad.",
+        "Mockup ganó el premio a la mejor aplicación para iPad y Things 3 obtuvo el galardón equivalente en Mac.",
+        "Apple distinguió también el impacto cultural de títulos como Hearing Buddy, una aplicación de transcripción en directo, y Unedo, dedicada al aprendizaje del español."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/software/noticia-not-boring-camera-app-iphone-ano-app-store-awards-2026-20261203180628.html",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Apple",
+          "url": "https://developer.apple.com/app-store/app-store-awards-2026/",
+          "publishedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "storyKey": "gemini-tasks-gratis-190-paises-diciembre-2026",
+      "category": "Google",
+      "title": "Google amplía Gemini Tasks a 190 países y deja España fuera por ahora",
+      "sentences": [
+        "Google empezó a ofrecer acceso gratuito a Gemini Tasks en 190 países y territorios, tras un despliegue inicial en seis mercados.",
+        "El agente, antes llamado Gemini Spark, puede encargarse de tareas complejas y gestionar trabajos recurrentes desde Gemini.",
+        "Para usarlo se requiere tener 18 años o más, una cuenta personal de Google y el historial de Gemini activado.",
+        "El despliegue excluye por ahora al Espacio Económico Europeo, donde está España, y también al Reino Unido, Suiza y Nigeria."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/sector/noticia-google-amplia-acceso-agente-ia-gemini-tasks-forma-gratuita-190-paises-20261203102059.html",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "9to5Google",
+          "url": "https://9to5google.com/2026/12/02/gemini-tasks-free-world/?extended-comments=1",
+          "publishedAt": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "storyKey": "google-gemini-4-live-live-translate-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "Google estrena Gemini 4 Live y su nuevo modelo de traducción de voz",
+      "sentences": [
+        "Google presentó Gemini 4 Live y Gemini 4 Live Translate, dos modelos diseñados para conversaciones de voz y traducción en tiempo real.",
+        "El primero reduce el tiempo de respuesta, según Google, y puede utilizar la imagen de la cámara como contexto durante una conversación.",
+        "El segundo traduce el habla a más de setenta idiomas y se ofrece a desarrolladores mediante Google AI Studio y la interfaz de programación de Gemini.",
+        "Google también incorporará ambos modelos a sus gafas inteligentes con Gemini, cuya salida está prevista para el 10 de diciembre."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/sector/noticia-google-vuelve-mas-rapidas-precisas-conversaciones-voz-chatbos-gemini-live-gemini-live-translate-20261202183757.html",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "publishedAt": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "storyKey": "huawei-widen-the-wow-estambul-diciembre-2026",
+      "category": "Lanzamientos",
+      "title": "Huawei confirma una presentación mundial de ocho productos en Estambul",
+      "sentences": [
+        "Huawei ha anunciado que el 10 de diciembre presentará en Estambul ocho productos destinados a sus mercados internacionales.",
+        "Entre ellos está el Pura X Max, un plegable de pantalla ancha que la compañía lanzó en China en abril.",
+        "La presentación incluirá el reloj Watch Air y los auriculares abiertos FreeBuds 7, que incorporan cancelación activa de ruido.",
+        "Huawei también adelantó que mostrará una nueva tableta MatePad y un router doméstico durante el evento."
+      ],
+      "sources": [
+        {
+          "name": "Huawei, vía Europa Press",
+          "url": "https://www.europapress.es/comunicados/internacional-00907/noticia-comunicado-huawei-presenta-lanzamiento-global-productos-innovadores-10-diciembre-20261203052811.html",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Huawei, vía PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/huawei-global-innovative-product-launch-set-for-december-10-featuring-eight-new-products-across-all-scenarios-302953725.html",
+          "publishedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "storyKey": "sony-uab-c200-dac-usb-c-walkman-diciembre-2026",
+      "category": "Audio y vídeo",
+      "title": "Sony presenta el adaptador USB-C UAB-C200 para auriculares con cable",
+      "sentences": [
+        "Sony anunció el UAB-C200, un conversor de audio para conectar auriculares con clavija de 3,5 milímetros a móviles, tabletas y ordenadores con USB-C.",
+        "El accesorio incorpora tecnología de los reproductores Walkman y admite audio PCM de hasta 384 kilohercios y 32 bits.",
+        "El cable separa las líneas de señal y de tierra, una decisión que, según Sony, ayuda a reducir las interferencias.",
+        "Su llegada a España está prevista este mes por un precio de 34,99 euros."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/gadgets/noticia-sony-anuncia-dac-usb-externo-moviles-tecnologia-walkman-20261203125010.html",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Sony",
+          "url": "https://www.sony.co.uk/presscentre/sony-introduces-uab-c200-usb-dac-inherited-from-walkmanr-for-smartphones-and-pcs",
+          "publishedAt": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "storyKey": "samsung-one-ui-9-5-beta-2-galaxy-s26-diciembre-2026",
+      "category": "Android",
+      "title": "Samsung distribuye la segunda beta de One UI 9.5 para los Galaxy S26",
+      "sentences": [
+        "Samsung ha empezado a distribuir la segunda versión de prueba de One UI 9.5 para los Galaxy S26, S26+ y S26 Ultra.",
+        "La actualización corrige problemas detectados en la primera beta, entre ellos fallos relacionados con Android Auto, Bluetooth y la pantalla de bloqueo.",
+        "Uno de los cambios evita que el lector de huellas se superponga al teclado del código PIN en determinadas situaciones.",
+        "La distribución se limita a los países que participan en el programa de pruebas, entre los que todavía no está España."
+      ],
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/smartlife/smartphones/2026-12-02/samsung-lanza-la-segunda-beta-de-one-ui-95-para-los-samsung-galaxy-s26.html",
+          "publishedAt": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "storyKey": "alisio-1-iac-tres-anos-mision-canarias-2026",
+      "category": "Ciencia",
+      "title": "El satélite canario ALISIO-1 completa sus tres años de misión y sigue operativo",
+      "sentences": [
+        "El Instituto de Astrofísica de Canarias hizo balance de los primeros tres años de ALISIO-1, su primer satélite propio de observación terrestre.",
+        "La cámara DRAGO-2 ha captado unas 130.000 imágenes en el infrarrojo de onda corta desde su lanzamiento en diciembre de 2023.",
+        "El instituto ha utilizado estas observaciones para seguir fenómenos como incendios, actividad volcánica y vertidos de petróleo.",
+        "El satélite continúa en servicio y el equipo aprovechará los resultados para desarrollar la futura constelación de observación de las islas."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/espacio/primer-satelite-canario-ha-finalizado-su-mision-canarias-va-a-usar-aprendido-para-lanzar-constelacion-grande",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Instituto de Astrofísica de Canarias",
+          "url": "https://www.iac.es/es/divulgacion/noticias/alisio-1-completa-tres-anos-en-orbita-y-cierra-una-mision-clave-para-el-desarrollo-de-tecnologia",
+          "publishedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "storyKey": "spotify-wrapped-audio-twin-2026",
+      "category": "Audio y vídeo",
+      "title": "Spotify Wrapped 2026 incorpora una pareja musical anónima de otro país",
+      "sentences": [
+        "Spotify lanzó Wrapped 2026, su resumen personalizado de música y otros contenidos escuchados durante el año.",
+        "Una tarjeta nueva llamada Audio Twin empareja de forma anónima a usuarios de distintos países con gustos musicales afines.",
+        "La tarjeta también puede recomendar una canción que la otra persona escucha y que el usuario aún no ha reproducido.",
+        "El resumen añade más historias sobre la escucha y se puede abrir desde la aplicación de Spotify."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/aplicaciones/spotify-wrapped-2026-como-ver-tu-resumen-escuchado-ano",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Spotify",
+          "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
+          "publishedAt": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "storyKey": "microsoft-windows-11-autodesk-desktop-connector-sincronizacion-2026",
+      "category": "Microsoft",
+      "title": "Microsoft investiga fallos de sincronización de Autodesk tras actualizar Windows 11",
+      "sentences": [
+        "Microsoft informó de un problema que afecta a Autodesk Desktop Connector en equipos con Windows 11 24H2 o posterior tras instalar determinadas actualizaciones de noviembre.",
+        "El error puede aparecer cuando un archivo guardado en la nube se reemplaza por una versión de mayor tamaño.",
+        "Aunque la herramienta indique que la sincronización terminó, algunas partes de la copia descargada pueden resultar ilegibles y provocar errores al abrirla en Revit u otros programas.",
+        "Microsoft trabaja en una corrección y ofrece una solución temporal a clientes empresariales que contacten con su servicio de asistencia."
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+          "publishedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "storyKey": "puerto-rotterdam-incidente-datos-empleados-diciembre-2026",
+      "category": "Seguridad",
+      "title": "El puerto de Róterdam investiga la exposición de datos de empleados",
+      "sentences": [
+        "La Autoridad Portuaria de Róterdam confirmó que un incidente informático dio acceso a datos personales de parte de su plantilla.",
+        "Entre los datos afectados figuran nombres, puestos, teléfonos de trabajo y direcciones de correo electrónico profesionales.",
+        "La organización informó a las personas afectadas y abrió una investigación con especialistas externos.",
+        "La autoridad afirma que el tráfico marítimo continúa con normalidad y que no ha visto indicios de acceso a datos de clientes o proveedores."
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+          "publishedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "storyKey": "panasonic-zensory-nn-sf59sm-sensores-microondas-2026",
+      "category": "Hardware",
+      "title": "Panasonic presenta un microondas que ajusta el calor con un sensor infrarrojo",
+      "sentences": [
+        "Panasonic presentó Zensory, un microondas de 28 litros con interior plano, sin plato giratorio ni ventana en la puerta.",
+        "Un sensor infrarrojo mide la temperatura de la superficie de los alimentos en 64 puntos para ajustar la potencia y el tiempo de calentamiento.",
+        "El diseño deja más espacio para colocar recipientes y facilita la limpieza de la superficie interior.",
+        "Su llegada al mercado español está prevista en diciembre por un precio recomendado de 349 euros."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/seleccion/panasonic-lanza-microondas-ventana-plato-giratorio-que-mide-temperatura-64-puntos",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Sonitrón",
+          "url": "https://sonitron.net/zensory-microondas-inteligente-panasonic/",
+          "publishedAt": "2026-12-02"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventKey": "huawei-widen-the-wow-estambul-2026",
+      "storyKey": "huawei-widen-the-wow-estambul-diciembre-2026",
+      "title": "Presentación mundial de productos de Huawei en Estambul",
+      "summary": "Huawei mostrará el plegable Pura X Max, el reloj Watch Air y los auriculares FreeBuds 7, entre otros dispositivos.",
+      "date": "2026-12-10",
+      "url": "https://www.prnewswire.com/news-releases/huawei-global-innovative-product-launch-set-for-december-10-featuring-eight-new-products-across-all-scenarios-302953725.html",
+      "officialHost": "www.prnewswire.com",
+      "confirmed": true
+    },
+    {
+      "eventKey": "google-gafas-inteligentes-gemini-lanzamiento-2026",
+      "storyKey": "google-gemini-4-live-live-translate-diciembre-2026",
+      "title": "Salida de las gafas inteligentes con Gemini",
+      "summary": "Google ha anunciado la llegada a tiendas de sus nuevas gafas con asistencia visual y traducción de voz mediante Gemini.",
+      "date": "2026-12-10",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "officialHost": "blog.google",
+      "confirmed": true
+    }
+  ]
+}
