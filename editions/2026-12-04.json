@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "comision-meta-dsa-anuncios-fraudulentos-diciembre-2026",
+      "category": "Regulación",
+      "title": "Bruselas cuestiona cómo protege Meta a sus usuarios de los anuncios fraudulentos",
+      "sentences": [
+        "La Comisión Europea concluyó de forma preliminar que Meta incumplió la Ley de Servicios Digitales al gestionar el riesgo de estafas publicitarias en Facebook e Instagram.",
+        "La investigación señala que millones de anuncios engañosos acumularon miles de millones de impresiones dentro de la Unión Europea.",
+        "Bruselas examina cómo evaluó Meta ese riesgo y si las medidas que adoptó fueron suficientes para reducir la exposición de los usuarios.",
+        "La conclusión es provisional y la Comisión todavía debe completar el procedimiento antes de adoptar una decisión definitiva."
+      ],
+      "sources": [
+        {
+          "name": "Comisión Europea",
+          "url": "https://digital-strategy.ec.europa.eu/es/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "CECU",
+          "url": "https://cecu.es/notas/la-comision-europea-respalda-las-advertencias-de-las-organizaciones-de-consumidores-sobre-la-inaccion-de-meta-ante-las-estafas-online/",
+          "publishedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "storyKey": "movistar-fibra-de-uno-a-dos-gbps-diciembre-2026",
+      "category": "Tecnología",
+      "title": "Movistar prepara el salto de 1 a 2 Gbps en algunas tarifas de fibra",
+      "sentences": [
+        "Movistar empezará a ofrecer el doble de velocidad en algunas de sus tarifas de fibra, según adelantó Borja de Nicolás en una entrevista con Xataka.",
+        "La mejora alcanzará a clientes actuales y nuevos en los planes que entren en el despliegue.",
+        "El directivo indicó que el cambio de velocidad en esas tarifas se aplicará sin un recargo específico.",
+        "La entrevista sitúa el inicio del despliegue en la recta final del año y deja pendiente el listado de planes y la fecha de cada migración."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/entrevistas/borja-nicolas-movistar-vamos-a-empezar-a-pasar-1-a-2-gbps-a-nuestros-clientes",
+          "publishedAt": "2026-12-03T12:24:34Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "amazon-leo-blue-origin-120-new-glenn-diciembre-2026",
+      "category": "Tecnología",
+      "title": "Amazon contrata 120 despegues de Blue Origin para ampliar la red Leo",
+      "sentences": [
+        "Amazon ha contratado 120 lanzamientos adicionales del cohete New Glenn para desplegar la próxima generación de su red de internet por satélite Leo.",
+        "El acuerdo reserva capacidad para poner en órbita más de 5.000 satélites, con vuelos previstos a partir de 2029.",
+        "Los vuelos se sumarán a los más de cien lanzamientos que Amazon ya tiene contratados con varios proveedores para desplegar su primera generación.",
+        "El contrato también contempla una nueva plataforma de lanzamiento en Cabo Cañaveral y una ampliación de la capacidad de producción de New Glenn."
+      ],
+      "sources": [
+        {
+          "name": "EFE",
+          "url": "https://efe.com/ciencia-y-tecnologia/2026-12-03/amazon-blue-origin-lanzamiento-satelites-orbita/",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Amazon",
+          "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal",
+          "publishedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "storyKey": "qualcomm-coprocesador-ia-movil-mwc-2027",
+      "category": "Hardware",
+      "title": "Qualcomm adelanta un chip auxiliar para ejecutar más IA en el móvil",
+      "sentences": [
+        "Cristiano Amon, consejero delegado de Qualcomm, adelantó que la empresa mostrará un coprocesador para inteligencia artificial en el Mobile World Congress de Barcelona.",
+        "Qualcomm lo diseña para complementar el procesador de teléfonos y tabletas cuando ejecuten modelos directamente en el dispositivo.",
+        "Amon anticipó que el chip ofrecerá un ancho de banda elevado e incorporará un acelerador cuyas especificaciones siguen pendientes.",
+        "La GSMA ha confirmado que la feria se celebrará del 1 al 4 de marzo de 2027."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/gadgets/noticia-qualcomm-presentara-mwc-coprocesador-moviles-especifico-ejecutar-ia-agentica-local-20261204104005.html",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "storyKey": "doordash-aviso-datos-contacto-diciembre-2026",
+      "category": "Seguridad",
+      "title": "DoorDash comunica una filtración de datos de contacto en cuatro países",
+      "sentences": [
+        "DoorDash notificó a usuarios de Estados Unidos, Canadá, Australia y Nueva Zelanda tras detectar un acceso no autorizado en noviembre.",
+        "La empresa dijo que quedaron expuestos sobre todo nombres, correos electrónicos, números de teléfono y datos de entrega.",
+        "Según DoorDash, las contraseñas, los datos de tarjetas y la información bancaria completa quedaron fuera del alcance del incidente.",
+        "La compañía comunicó que bloqueó el acceso, actualizó los sistemas afectados y recurrió a especialistas externos."
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg Línea",
+          "url": "https://www.bloomberglinea.com/tecnologia/doordash-denuncia-ataque-con-ia-que-expuso-datos-de-clientes-en-cuatro-paises/",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+          "publishedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "storyKey": "microsoft-mai-transcribe-2-5-diciembre-2026",
+      "category": "Microsoft",
+      "title": "Microsoft actualiza su transcriptor para distinguir voces y detectar 65 idiomas",
+      "sentences": [
+        "Microsoft presentó MAI Transcribe 2.5, una nueva versión de su modelo para convertir grabaciones de voz en texto.",
+        "La compañía afirma que en sus pruebas el modelo pudo procesar una hora de audio en menos de seis segundos.",
+        "El sistema puede identificar a distintos interlocutores, indicar cuándo empieza y acaba cada intervención y detectar automáticamente 65 idiomas.",
+        "La versión ya está disponible a través de Microsoft Foundry, Microsoft Labs, OpenRouter y Vercel."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/sector/noticia-microsoft-anuncia-mai-transcribe-25-modelo-transcripcion-voz-procesa-hora-audio-segundos-20261203183129.html",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Microsoft AI",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "publishedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "storyKey": "inkscape-1-5-alfa-gtk4-pestanas-diciembre-2026",
+      "category": "Open source",
+      "title": "Inkscape estrena edición en pestañas en la primera alfa de la versión 1.5",
+      "sentences": [
+        "El proyecto Inkscape abrió las pruebas públicas de la próxima versión de su editor de gráficos vectoriales.",
+        "La interfaz migra a GTK 4 y puede abrir varios dibujos en pestañas dentro de una sola ventana.",
+        "La versión añade opciones como subrayar texto o colocarlo dentro de una figura y renueva el motor de exportación a PDF.",
+        "El equipo ofrece la alfa para que los usuarios prueben estas funciones y reporten fallos antes de la versión estable."
+      ],
+      "sources": [
+        {
+          "name": "SoftZone",
+          "url": "https://www.softzone.es/noticias/open-source/inkscape-1-5-alpha/",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "Inkscape",
+          "url": "https://inkscape.org/news/2026/12/02/calling-for-testers-for-inkscape-15alpha/",
+          "publishedAt": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "storyKey": "motional-uber-las-vegas-sin-conductor-diciembre-2026",
+      "category": "Movilidad",
+      "title": "Uber incorpora en Las Vegas los robotaxis de Motional sin operador al volante",
+      "sentences": [
+        "Motional empezó a ofrecer viajes comerciales sin conductor en Las Vegas a través de la aplicación de Uber.",
+        "Utiliza vehículos eléctricos Hyundai Ioniq 5 y cubre puntos de recogida del Strip y zonas de ocio y comercio en el centro.",
+        "La aplicación puede proponer uno de estos coches en un trayecto compatible, y el pasajero puede aceptarlo sin pagar un suplemento o elegir un vehículo con conductor.",
+        "Los coches de Motional ya operaban en la aplicación en la ciudad con una persona a bordo para supervisar la conducción."
+      ],
+      "sources": [
+        {
+          "name": "MarketScreener España",
+          "url": "https://es.marketscreener.com/noticias/uber-ampl-a-su-oferta-de-robotaxis-en-las-vegas-ce7851dcdc8ff624",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Motional",
+          "url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas",
+          "publishedAt": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "storyKey": "declaracion-industria-nist-migracion-poscuantica-diciembre-2026",
+      "category": "Seguridad",
+      "title": "Ocho tecnológicas respaldan acelerar la transición a la criptografía poscuántica",
+      "sentences": [
+        "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle respaldaron conjuntamente las nuevas directrices del Gobierno estadounidense sobre criptografía poscuántica.",
+        "Las compañías instan a las organizaciones a incorporar en sus sistemas los algoritmos normalizados por el instituto de estándares estadounidense NIST.",
+        "El objetivo es proteger a largo plazo comunicaciones y servicios digitales frente a los avances de la computación cuántica.",
+        "Los firmantes indicaron que ya ayudan a organizaciones y gobiernos a adoptar estos estándares."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/ciberseguridad/noticia-anthropic-google-openai-respaldan-adopcion-criptografia-postcuantica-proteger-infraestructura-digital-20261203122519.html",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "publishedAt": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "storyKey": "amd-ryzen-8000-siete-modelos-am5-diciembre-2026",
+      "category": "Hardware",
+      "title": "AMD amplía el catálogo Ryzen 8000 de sobremesa con siete variantes",
+      "sentences": [
+        "AMD incorporó a su catálogo siete procesadores Ryzen 8000 de sobremesa para placas con zócalo AM5.",
+        "Los modelos mantienen la arquitectura Zen 4 de esta familia, que AMD introdujo en 2024.",
+        "El Ryzen 7 8695G tiene ocho núcleos, alcanza hasta 5 GHz e integra gráficos Radeon 780M.",
+        "El catálogo también incluye versiones de menor consumo, como el Ryzen 5 8495GE de 35 vatios, y modelos de la serie F que requieren una tarjeta gráfica aparte."
+      ],
+      "sources": [
+        {
+          "name": "El Chapuzas Informático",
+          "url": "https://elchapuzasinformatico.com/2026/12/amd-ryzen-8000-refresh-8695g-8595g-8495g-8495ge-8295ge-8695f-8395f/",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
+          "publishedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "storyKey": "anthropic-estudio-claude-bienestar-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "Un estudio de Anthropic relaciona el uso deliberado de Claude con el bienestar declarado",
+      "sentences": [
+        "Anthropic publicó un estudio observacional sobre bienestar en el que participaron inicialmente más de dos mil usuarios de Claude.",
+        "El equipo realizó una segunda ronda seis meses después que recogió las respuestas de 624 participantes.",
+        "Las personas que dijeron elegir de forma deliberada cuándo recurrir a la IA tendieron a puntuar más alto en las medidas de bienestar, mientras que la frecuencia de uso mostró poca relación.",
+        "El diseño del estudio permite identificar asociaciones y deja abierta la cuestión de si el uso de IA provoca esos cambios."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/sector/noticia-forma-personas-usan-ia-no-tiempo-le-dedican-imfluye-mas-bienestar-anthropic-20261203113843.html",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+          "publishedAt": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "storyKey": "microsoft-mesa-aco-xbox-series-diciembre-2026",
+      "category": "Videojuegos",
+      "title": "Xbox ofrece a los estudios un compilador gráfico experimental basado en Mesa",
+      "sentences": [
+        "Microsoft publicó una guía para que los estudios prueben ACO, un compilador de sombreadores basado en el proyecto abierto Mesa.",
+        "La herramienta experimental funciona en Xbox Series X y Series S y forma parte del kit de desarrollo de juegos de Microsoft.",
+        "Las pruebas iniciales descritas por Xbox registraron mejoras medias del ocho por ciento y máximas cercanas al veinte por ciento, según el motor y la carga gráfica.",
+        "Microsoft ofrece ejemplos para que los estudios midan el efecto en sus juegos y mantiene disponible el compilador habitual."
+      ],
+      "sources": [
+        {
+          "name": "Microsoft Game Dev",
+          "url": "https://developer.microsoft.com/en-us/games/articles/2026/12/aco-shader-compiler-for-xbox-series-x-s/",
+          "publishedAt": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "storyKey": "alpine-linux-3-25-version-estable-diciembre-2026",
+      "category": "Open source",
+      "title": "Alpine Linux 3.25 pasa a Linux 7.3 y adopta PostgreSQL 19 por defecto",
+      "sentences": [
+        "Alpine Linux publicó la primera versión estable de su rama 3.25.",
+        "El núcleo de soporte prolongado pasa a Linux 7.3, mientras que las variantes para Raspberry Pi siguen utilizando Linux 6.18.",
+        "PostgreSQL 19 se convierte en la versión predeterminada de la base de datos y la versión 16 sale del catálogo.",
+        "El proyecto indica que las instalaciones que aún usan PostgreSQL 16 deben migrar a una versión más reciente antes de actualizar la distribución."
+      ],
+      "sources": [
+        {
+          "name": "Alpine Linux",
+          "url": "https://alpinelinux.org/posts/alpine-3.25.0-released/",
+          "publishedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "storyKey": "freebsd-sovereign-tech-agency-arranque-uefi-diciembre-2026",
+      "category": "Open source",
+      "title": "Alemania financia mejoras en el arranque seguro y la virtualización de FreeBSD",
+      "sentences": [
+        "La Sovereign Tech Agency alemana ha comprometido 464.160 euros para mejorar el uso de FreeBSD en infraestructuras empresariales.",
+        "La fundación del proyecto gestionará nueve líneas de trabajo, entre ellas el arranque seguro con UEFI y un entorno de recuperación.",
+        "El plan prevé ampliar el hipervisor bhyve para facilitar la migración de cargas virtualizadas y la integración con herramientas de gestión.",
+        "Otra de las líneas busca incorporar el soporte para FreeBSD al proyecto OpenJDK para reducir la dependencia de parches separados."
+      ],
+      "sources": [
+        {
+          "name": "FreeBSD Foundation",
+          "url": "https://freebsdfoundation.org/blog/sovereign-tech-agency-commissions-additional-464160-e-of-freebsd-improvements-for-enterprise/",
+          "publishedAt": "2026-12-02"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventKey": "mwc-barcelona-2027",
+      "storyKey": "qualcomm-coprocesador-ia-movil-mwc-2027",
+      "title": "Mobile World Congress de Barcelona",
+      "summary": "La GSMA celebrará la feria de tecnología móvil en Fira Gran Via del 1 al 4 de marzo.",
+      "date": "2027-03-01",
+      "url": "https://www.mwcbarcelona.com/articles/gsma-mwc27-barcelona-countdown-begins-with-new-dedicated-technology-spaces-for-automotive-health-and-aviation",
+      "officialHost": "www.mwcbarcelona.com",
+      "confirmed": true
+    }
+  ]
+}
