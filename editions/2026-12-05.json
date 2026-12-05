@@ -1,0 +1,360 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "whatsapp-balsio-grupos-terceros-ue-diciembre-2026",
+      "category": "Redes sociales",
+      "title": "WhatsApp abre sus grupos en la UE a los usuarios de Balsio",
+      "sentences": [
+        "Meta activó los chats grupales entre WhatsApp y la aplicación Balsio, antes llamada BirdyChat, en la Unión Europea.",
+        "Las personas que hayan habilitado los chats de terceros en WhatsApp pueden crear grupos o unirse a conversaciones con usuarios de Balsio.",
+        "La función es opcional y admite texto, fotos, vídeos, archivos y mensajes de voz.",
+        "El cambio amplía la interoperabilidad que WhatsApp ya ofrecía en conversaciones individuales para cumplir la Ley de Mercados Digitales."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/socialmedia/noticia-chats-grupales-whatsapp-ya-interconectan-apps-mensajeria-terceros-union-europea-20261204152742.html",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "Meta",
+          "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "storyKey": "tsmc-quinta-fabrica-arizona-diciembre-2026",
+      "category": "Hardware",
+      "title": "TSMC inicia la construcción de su quinta fábrica de chips en Arizona",
+      "sentences": [
+        "TSMC celebró el inicio de las obras de su quinta fábrica de semiconductores en Arizona y presentó la ampliación de su complejo de Phoenix.",
+        "El fabricante taiwanés planea producir en el conjunto de sus instalaciones chips con procesos de cuatro, tres y dos nanómetros, además de su futura tecnología A14.",
+        "El proyecto prevé también incorporar empaquetado avanzado en el propio complejo.",
+        "Un portavoz de TSMC aclaró a Reuters que los 100.000 millones de dólares citados en el acto forman parte del compromiso de inversión de 265.000 millones ya comunicado."
+      ],
+      "sources": [
+        {
+          "name": "Reuters en MarketScreener",
+          "url": "https://es.marketscreener.com/noticias/tsmc-asegura-que-no-ha-aumentado-su-inversi-n-en-la-f-brica-de-arizona-ce7851d2de8cf624",
+          "publishedAt": "2026-12-05"
+        },
+        {
+          "name": "TSMC",
+          "url": "https://pr.tsmc.com/english/news/3358",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "storyKey": "esa-propuesta-transporte-tripulado-roma-diciembre-2026",
+      "category": "Ciencia",
+      "title": "La ESA pedirá fondos para estudiar un sistema europeo de vuelos tripulados",
+      "sentences": [
+        "La Agencia Espacial Europea estudia desarrollar la capacidad de enviar astronautas propios a la órbita terrestre baja hacia 2036.",
+        "La agencia calcula de forma preliminar que el programa costaría alrededor de 9.000 millones de euros hasta ese año, una cifra pendiente de aprobación.",
+        "La ESA pedirá reorientar 260 millones de euros para preparar estudios iniciales en la reunión ministerial del 15 de diciembre en Roma.",
+        "La propuesta se centra en misiones a órbita baja y mantiene la colaboración con la NASA como vía para llevar astronautas europeos a la superficie lunar."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/ciencia/noticia-debera-seguir-colaborando-nasa-pisar-luna-consiga-lanzar-propios-astronautas-2036-20261203170933.html",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "storyKey": "woolworths-everyday-rewards-incidente-diciembre-2026",
+      "category": "Seguridad",
+      "title": "Una intrusión alcanza la base de clientes de Woolworths en Australia",
+      "sentences": [
+        "Woolworths confirmó que hubo acceso no autorizado a una base que contiene unos 14 millones de registros australianos.",
+        "La cadena sigue evaluando cuántos clientes y miembros de su programa de fidelización resultaron afectados.",
+        "Entre los datos consultados figuran nombres, fechas de nacimiento, datos de contacto y números de la tarjeta Everyday Rewards.",
+        "La cadena restringió el acceso a la aplicación y al sitio de Everyday Rewards como medida de precaución y mantuvo abiertas las compras en línea y en tienda."
+      ],
+      "sources": [
+        {
+          "name": "Cadena SER",
+          "url": "https://cadenaser.com/nacional/2026/12/04/un-ciberataque-contra-la-mayor-cadena-de-supermercados-de-australia-expone-los-datos-de-14-millones-de-clientes-la-mitad-de-la-poblacion-del-pais-cadena-ser/",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "Woolworths Group",
+          "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "storyKey": "googlebook-actualizacion-escritorios-red-diciembre-2026",
+      "category": "Google",
+      "title": "Googlebook mejora los escritorios virtuales y añade unidades de red",
+      "sentences": [
+        "Google empezó a distribuir una actualización de diciembre para sus portátiles Googlebook.",
+        "La barra de tareas permite cambiar de escritorio virtual y arrastrar ventanas de un espacio de trabajo a otro.",
+        "El gestor de archivos admite anclar carpetas locales o de Google Drive y conectar unidades compartidas en red.",
+        "La actualización permite usar un mando en juegos táctiles de Android compatibles y añade mejoras al audio Bluetooth."
+      ],
+      "sources": [
+        {
+          "name": "Martin Cid Magazine",
+          "url": "https://es.martincid.com/tecnologia/tecnologia-productos/la-actualizacion-de-diciembre-de-googlebook-devuelve-lo-basico-que-los-chromebook-nunca-perdieron/",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "Google",
+          "url": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
+          "publishedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "storyKey": "alibaba-qwen4-35b-a3b-pesos-abiertos-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "Alibaba publica el primer Qwen4 de pesos abiertos",
+      "sentences": [
+        "Alibaba publicó Qwen4-35B-A3B, el primer modelo de pesos abiertos de su familia Qwen4.",
+        "El sistema acepta texto, imágenes y vídeo y admite entradas de hasta un millón de unidades de texto o tokens.",
+        "Su arquitectura activa solo una parte de los parámetros en cada paso y una versión comprimida puede ejecutarse en una sola GPU compatible.",
+        "Los pesos se distribuyen con licencia Apache 2.0 y están disponibles en Hugging Face y ModelScope."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/sector/noticia-alibaba-lanza-qwen4-35b-a3b-modelo-abierto-acerca-gpt-luna-funciona-sola-gpu-20261204121537.html",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/qwen4",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "Equipo Qwen",
+          "url": "https://github.com/QwenLM/Qwen4",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "storyKey": "amazon-autorizacion-juguetes-ia-privacidad-diciembre-2026",
+      "category": "Regulación",
+      "title": "Amazon exige aprobación previa para vender juguetes infantiles con IA",
+      "sentences": [
+        "Amazon endureció los requisitos para vender juguetes con inteligencia artificial dirigidos a menores en su plataforma.",
+        "Los vendedores deben acreditar que cumplen las normas de privacidad y que el producto incorpora filtros de contenido adecuados a la edad.",
+        "La política también pide controles para que las familias puedan supervisar la actividad, limitar el uso y revisar o eliminar los datos de sus hijos.",
+        "El cambio llega tras varias investigaciones que documentaron respuestas inapropiadas y carencias en la supervisión parental."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/ciberseguridad/noticia-amazon-endurece-control-juguetes-ia-detectarse-reproducen-contenidos-sexuales-violentos-20261204124527.html",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "publishedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "storyKey": "mistral-crashtral-simulacion-seguridad-vehiculos-diciembre-2026",
+      "category": "Movilidad",
+      "title": "Mistral presenta un modelo para acelerar las pruebas virtuales de choque",
+      "sentences": [
+        "Mistral presentó Crashtral, un modelo que estima cómo se deforma la estructura de un coche en una colisión frontal simulada.",
+        "La empresa entrenó su versión de mayor tamaño con datos procedentes de más de 40.000 simulaciones de ocho diseños de vehículos.",
+        "El proyecto busca que los ingenieros puedan evaluar más variantes en las primeras fases y reservar los ensayos detallados para los diseños más prometedores.",
+        "Mistral ha abierto una fase de evaluación con socios para medir cómo se adapta el modelo a sus propios vehículos y datos."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/investigacion/mitad-carrera-ia-mistral-ha-pasado-12-millones-horas-estrellando-coches-muro-tiene-sentido",
+          "publishedAt": "2026-12-04T15:15:12Z"
+        },
+        {
+          "name": "Mistral",
+          "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+          "publishedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "storyKey": "sony-ps5-slim-reacondicionada-prerreserva-eeuu-diciembre-2026",
+      "category": "Videojuegos",
+      "title": "Sony abre reservas de PS5 Slim reacondicionadas en Estados Unidos",
+      "sentences": [
+        "PlayStation Direct habilitó la reserva de dos paquetes con consolas PS5 Slim certificadas como reacondicionadas en Estados Unidos.",
+        "El paquete digital con mando rojo aparece por 499 dólares y la versión con lector y mando negro figura por 549 dólares.",
+        "Las fichas consultadas por Europa Press indicaban el 18 de diciembre como fecha prevista de envío.",
+        "En la tienda española, los cuatro modelos reacondicionados que revisó el medio figuraban como no disponibles en ese momento."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/videojuegos/noticia-sony-permite-prerreservar-eeuu-playstation-reacondicionada-debido-falta-stock-20261204133256.html",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "storyKey": "salesforce-sov-omni-1-mini-voz-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "Salesforce publica un modelo de voz abierto para tareas de atención al cliente",
+      "sentences": [
+        "Salesforce publicó los pesos de SOV-Omni-1-Mini, un modelo para que las aplicaciones entiendan conversaciones y actúen a partir de instrucciones orales.",
+        "El sistema reúne el reconocimiento de voz y el razonamiento en un mismo modelo, con un codificador de audio y una base Gemma 4.",
+        "Puede generar una respuesta para que otro componente la lea en voz alta o solicitar una acción como actualizar un registro de clientes.",
+        "El equipo lo distribuye con licencia Apache 2.0 y lo plantea para usos como la atención al cliente y la gestión de calendarios."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/sector/noticia-salesforce-lanza-modelo-ia-voz-agentico-pesos-abiertos-dedicado-atencion-cliente-otras-tareas-20261204104839.html",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "Equipo de Salesforce en Hugging Face",
+          "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+          "publishedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "storyKey": "motorola-signature-27-venta-espana-diciembre-2026",
+      "category": "Android",
+      "title": "El Motorola Signature 27 llega a las tiendas españolas por 1.899 euros",
+      "sentences": [
+        "Motorola empezó a vender en España su Signature 27 el 3 de diciembre, con un precio recomendado de 1.899 euros.",
+        "La promoción de lanzamiento incluye un altavoz Moto Sound Flow y un reloj Moto Watch Ultra.",
+        "El teléfono incorpora un procesador Snapdragon 8 Elite Extreme Gen 6 y una pantalla AMOLED de 6,78 pulgadas.",
+        "La venta se realiza en la tienda de Motorola y en sus canales de distribución habituales."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/seleccion/oficial-nuevo-motorola-signature-27-sale-a-venta-espana-dos-regalos-valorados-600-euros",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "El Candelero Tecnológico",
+          "url": "https://elcandelerotecnologico.com/2026/12/04/motorola-signature-27-llega-a-las-tiendas-con-regalos-exclusivos-de-lanzamiento/",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "storyKey": "f5-acuerdo-compra-zenity-diciembre-2026",
+      "category": "Empresas",
+      "title": "F5 acuerda comprar Zenity por unos 700 millones de dólares",
+      "sentences": [
+        "F5 anunció un acuerdo para comprar Zenity, una empresa especializada en supervisar y proteger agentes de inteligencia artificial.",
+        "El precio ronda los 700 millones de dólares, con una aportación adicional en acciones para retener al personal.",
+        "F5 planea incorporar herramientas para identificar qué agentes se ejecutan en una organización y limitar las acciones que pueden realizar.",
+        "La compañía espera cerrar la operación en el segundo trimestre de su ejercicio fiscal de 2027, sujeta a permisos regulatorios y otras condiciones."
+      ],
+      "sources": [
+        {
+          "name": "F5, Inc.",
+          "url": "https://www.f5.com/es_es/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity",
+          "publishedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "storyKey": "nutanix-element-virtualizacion-pymes-diciembre-2026",
+      "category": "Cloud",
+      "title": "Nutanix anuncia una plataforma de virtualización local para empresas pequeñas",
+      "sentences": [
+        "Nutanix presentó Element, una oferta de virtualización de servidores para empresas con instalaciones informáticas pequeñas.",
+        "El producto incorpora el hipervisor AHV y se podrá administrar localmente en instalaciones de hasta cuatro nodos físicos.",
+        "La compañía prevé admitir tanto el almacenamiento integrado en los servidores como equipos de almacenamiento externo compatibles.",
+        "Nutanix planea comenzar a distribuir la plataforma a principios de 2027 y ofrecer licencias que abarquen entre uno y doscientos núcleos de procesamiento."
+      ],
+      "sources": [
+        {
+          "name": "Nutanix",
+          "url": "https://www.nutanix.com/press-releases/2026/nutanix-element-enterprise-grade-virtualization",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/virtualization/2026/12/04/nutanix-goes-low-with-its-own-not-a-cloud-server-virtualization-offering/5314521",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "storyKey": "memtest86plus-9-10-numa-diciembre-2026",
+      "category": "Open source",
+      "title": "Memtest86+ acelera las pruebas de memoria en servidores con varios procesadores",
+      "sentences": [
+        "El equipo de Memtest86+ publicó la versión 9.10 de su herramienta de diagnóstico de memoria de código abierto.",
+        "La actualización puede ejecutar pruebas en paralelo en rangos de memoria independientes de distintos nodos NUMA.",
+        "Los responsables del proyecto indican que el cambio puede duplicar la velocidad de las pruebas en algunos servidores con varios procesadores o nodos.",
+        "La versión también corrige fallos en sistemas ARM de 64 bits y en el código relacionado con USB."
+      ],
+      "sources": [
+        {
+          "name": "Memtest86+",
+          "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Phoronix",
+          "url": "https://www.phoronix.com/news/memtest86-9.10",
+          "publishedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "storyKey": "openzfs-2-4-5-linux-7-3-diciembre-2026",
+      "category": "Open source",
+      "title": "OpenZFS 2.4.5 amplía la compatibilidad hasta Linux 7.3",
+      "sentences": [
+        "El proyecto OpenZFS publicó la versión 2.4.5 de su sistema de archivos y gestor de volúmenes.",
+        "Sus notas de lanzamiento indican compatibilidad con núcleos de Linux desde la versión 4.18 hasta la 7.3 y con diversas ramas de FreeBSD.",
+        "Entre los cambios para Linux figura una mejora en cómo se identifica una instantánea al consultarla desde el directorio de instantáneas de ZFS.",
+        "El paquete de esta versión ya fue aceptado en la rama inestable de Debian."
+      ],
+      "sources": [
+        {
+          "name": "OpenZFS",
+          "url": "https://github.com/openzfs/zfs/releases/tag/zfs-2.4.5",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Debian Package Tracker",
+          "url": "https://tracker.debian.org/news/1832545/accepted-zfs-linux-245-1-source-into-unstable/",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventKey": "esa-reunion-ministerial-intermedia-2026",
+      "storyKey": "esa-propuesta-transporte-tripulado-roma-diciembre-2026",
+      "title": "Reunión Ministerial Intermedia de la ESA",
+      "summary": "Los Estados miembros de la ESA se reunirán en Roma para debatir, entre otros temas, las opciones europeas para la exploración tripulada.",
+      "date": "2026-12-15",
+      "url": "https://www.esa.int/es/events/esa-intermediate-ministerial-meeting-2026",
+      "officialHost": "www.esa.int",
+      "confirmed": true
+    }
+  ]
+}
