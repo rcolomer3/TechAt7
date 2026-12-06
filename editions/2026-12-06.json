@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-06",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "android-18-beta-1-ciclo-quincenal-diciembre-2026",
+      "category": "Android",
+      "title": "Google publica la primera beta de Android 18 con actualizaciones quincenales",
+      "sentences": [
+        "Google abrió el programa de pruebas de Android 18 mientras concluye el de la última actualización trimestral de Android 17.",
+        "La compañía prevé distribuir nuevas versiones de la beta aproximadamente cada dos semanas a través de actualizaciones inalámbricas.",
+        "Esta primera entrega incorpora límites de memoria flexibles para procesos en segundo plano y cambios en el selector de fotos.",
+        "Los desarrolladores pueden probarla en dispositivos Pixel compatibles o mediante el emulador de Android Studio."
+      ],
+      "sources": [
+        {
+          "name": "Android Developers",
+          "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18?hl=es-419",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "storyKey": "nasa-roman-presentacion-primeras-imagenes-diciembre-2026",
+      "category": "Ciencia",
+      "title": "La NASA mostrará el 7 de diciembre las primeras imágenes del telescopio Roman",
+      "sentences": [
+        "La NASA presentará en directo las primeras imágenes del telescopio espacial Nancy Grace Roman el 7 de diciembre desde la reunión de la Unión Geofísica Americana en San Francisco.",
+        "La transmisión pública está prevista para las 21:30 en la España peninsular y las imágenes se publicarán en la web de la NASA.",
+        "El observatorio despegó el 30 de agosto y pasó por un proceso de ajuste y calibración camino del punto de Lagrange 2 del sistema Sol-Tierra.",
+        "Su misión estudiará la energía oscura, la materia oscura y los planetas fuera del sistema solar."
+      ],
+      "sources": [
+        {
+          "name": "Agencia Andina",
+          "url": "https://andina.pe/agencia/noticia-nasa-revelara-vivo-las-primeras-imagenes-del-telescopio-espacial-nancy-grace-roman-1102765.aspx",
+          "publishedAt": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "storyKey": "youtube-musica-generada-ia-pagos-suscripciones-diciembre-2026",
+      "category": "Audio y vídeo",
+      "title": "YouTube excluirá la música íntegramente generada con IA del reparto por suscripciones",
+      "sentences": [
+        "YouTube retirará las pistas creadas íntegramente con inteligencia artificial del fondo con el que remunera las reproducciones de sus suscriptores.",
+        "Las canciones podrán seguir en el servicio y la medida anunciada afecta específicamente al dinero procedente de las suscripciones.",
+        "La plataforma prepara además una herramienta para que los artistas detecten imitaciones de su voz y puedan solicitar su retirada.",
+        "YouTube también prevé reducir la presencia de música generada con IA de baja calidad en sus recomendaciones."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/robotica-e-ia/spotify-etiqueta-musica-hecha-ia-youtube-va-a-hacer-algo-que-duele-no-pagarla-suscripciones",
+          "publishedAt": "2026-12-06T05:59:10Z"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "publishedAt": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "storyKey": "comision-europea-consulta-evaluacion-dsa-diciembre-2026",
+      "category": "Regulación",
+      "title": "Bruselas abre una consulta pública para evaluar la Ley de Servicios Digitales",
+      "sentences": [
+        "La Comisión Europea pidió aportaciones a ciudadanos, empresas y organizaciones sobre cómo funciona la Ley de Servicios Digitales.",
+        "La consulta está abierta hasta el 22 de enero de 2027 y servirá para estudiar el alcance de la norma y su relación con otras leyes.",
+        "Bruselas examinará cómo se tramitan los avisos sobre contenidos y las reclamaciones de los usuarios, además del efecto de la ley sobre las pequeñas empresas.",
+        "La Comisión prevé presentar la evaluación a más tardar en noviembre de 2027."
+      ],
+      "sources": [
+        {
+          "name": "Comisión Europea",
+          "url": "https://digital-strategy.ec.europa.eu/es/consultations/call-evidence-digital-services-act-evaluation",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "storyKey": "nvidia-sec-prorroga-informe-10q-diciembre-2026",
+      "category": "Empresas",
+      "title": "Nvidia retrasa el informe trimestral tras detectar fallos de control interno",
+      "sentences": [
+        "Nvidia comunicó a la Comisión de Bolsa y Valores de Estados Unidos que necesita más tiempo para entregar el informe del trimestre cerrado el 25 de octubre.",
+        "La empresa informó de deficiencias en sus controles de información financiera mientras el consejo supervisa una investigación independiente sobre su consejero delegado.",
+        "El fabricante también revisa si determinados envíos de productos sujetos a controles en Taiwán cumplieron las normas estadounidenses.",
+        "Nvidia indicó que espera presentar el formulario dentro del plazo de prórroga."
+      ],
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
+          "publishedAt": "2026-12-05"
+        },
+        {
+          "name": "SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "storyKey": "airtrunk-nuevos-centros-datos-japon-diciembre-2026",
+      "category": "Cloud",
+      "title": "AirTrunk planea invertir 20.000 millones de dólares en nuevos centros de datos en Japón",
+      "sentences": [
+        "AirTrunk anunció que prevé añadir alrededor de 900 megavatios de capacidad informática en nuevos centros de datos japoneses.",
+        "El operador estima una inversión de unos 20.000 millones de dólares para los proyectos de Osaka, el área metropolitana de Tokio y otras regiones.",
+        "El proyecto de Osaka aportaría más de 130 megavatios y el de Tokio superaría los 360 megavatios, según la empresa.",
+        "AirTrunk prevé desarrollar además un complejo regional con un socio local y publicará más adelante sus detalles de ubicación."
+      ],
+      "sources": [
+        {
+          "name": "AirTrunk",
+          "url": "https://airtrunk.com/airtrunk-plans-us20b-for-new-developments-in-japan-under-its-us30b-roadmap/",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "storyKey": "chrome-retirada-confianza-certificadoras-p256-marzo-2027",
+      "category": "Web y privacidad",
+      "title": "Chrome prepara un cambio en la confianza de los certificados HTTPS para marzo",
+      "sentences": [
+        "Google prevé que Chrome deje de confiar por defecto en las autoridades certificadoras que utilicen claves ECDSA P-256 a partir del 15 de marzo de 2027.",
+        "Los sitios que dependan de una de esas autoridades deberán obtener un certificado que se valide mediante una cadena admitida por el navegador.",
+        "Chrome mostrará una advertencia de página completa a los visitantes de los sitios que sigan usando una cadena afectada.",
+        "Google pide a los administradores revisar sus cadenas de certificados y coordinar la sustitución con su proveedor si es necesario."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/aplicaciones/chrome-da-solo-tres-meses-para-retirar-pieza-certificados-https-alerta-nsa-que-cambia-a-quien-afecta",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "storyKey": "ditchley-dumfries-house-principios-ia-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "La Fundación Ditchley publica sus principios para un desarrollo responsable de la IA",
+      "sentences": [
+        "La Fundación Ditchley presentó en el Palacio de Buckingham los Principios de Dumfries House sobre el desarrollo y uso de inteligencia artificial.",
+        "El documento recoge diez principios, surgidos de conversaciones entre representantes de la industria y otras organizaciones convocadas por Carlos III.",
+        "El marco pide mantener la responsabilidad humana, actuar con prudencia en los sistemas más avanzados y repartir de forma justa los beneficios y costes de la tecnología.",
+        "La fundación lo plantea como una guía voluntaria para decisiones sobre inteligencia artificial en ámbitos como el trabajo y la educación."
+      ],
+      "sources": [
+        {
+          "name": "El Nacional",
+          "url": "https://www.elnacional.cat/es/tecnologia/rey-carlos-iii-grandes-ia-firman-principios-desarrollo-esta-tecnologia_1736175_102.html",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "The Ditchley Foundation",
+          "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "storyKey": "gskill-enlaces-descargas-modificados-diciembre-2026",
+      "category": "Seguridad",
+      "title": "Una alteración en la web de G.Skill afectó a descargas de software para Windows",
+      "sentences": [
+        "BleepingComputer verificó que algunos enlaces de descarga de la web oficial de G.Skill habían sido sustituidos por enlaces a archivos maliciosos.",
+        "El medio comprobó que uno de los instaladores se hacía pasar por la utilidad que controla la iluminación de las memorias Trident Z.",
+        "El alcance del incidente seguía por determinar y el fabricante aún no había respondido a la consulta del medio cuando se publicó el informe.",
+        "La recomendación de BleepingComputer es evitar las descargas del sitio hasta que se resuelva el incidente."
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "storyKey": "teams-fallo-acceso-reuniones-actualizacion-diciembre-2026",
+      "category": "Microsoft",
+      "title": "Una actualización de Teams provoca fallos intermitentes al entrar en reuniones",
+      "sentences": [
+        "Microsoft identificó un problema introducido por una actualización reciente de su cliente de Teams.",
+        "El fallo impide en algunos casos unirse a reuniones desde la aplicación de escritorio o desde un navegador.",
+        "La compañía sugirió a las personas afectadas iniciar una reunión nueva si la cita original resulta inaccesible.",
+        "En el aviso recogido por The Register, Microsoft indicó que esperaba aplicar la corrección para el 9 de diciembre."
+      ],
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/saas/2026/12/04/microsoft-updates-teams-with-unexpected-meeting-avoidance-feature/5314612",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "storyKey": "bazzite-45-20261205-portatiles-anticheat-fortnite",
+      "category": "Videojuegos",
+      "title": "Bazzite mejora la compatibilidad con la beta de Fortnite y corrige el brillo en consolas portátiles",
+      "sentences": [
+        "Bazzite publicó el 5 de diciembre una imagen estable de su distribución Linux para equipos de juego.",
+        "La actualización mejora la compatibilidad con el sistema Easy Anti-Cheat que usa la beta de Fortnite en Linux.",
+        "El equipo corrigió problemas con el brillo máximo en las portátiles Lenovo Legion Go 2 y ASUS Ally X20.",
+        "Esta versión también actualiza el núcleo de Linux, el controlador abierto de Nvidia y el escritorio KDE Plasma."
+      ],
+      "sources": [
+        {
+          "name": "Bazzite",
+          "url": "https://github.com/ublue-os/bazzite/releases/tag/45.20261205",
+          "publishedAt": "2026-12-05"
+        },
+        {
+          "name": "Linux Compatible",
+          "url": "https://www.linuxcompatible.org/story/bazzite-linux-4520261205-release-handheld-brightness-fixes-and-easy-anticheat-support/",
+          "publishedAt": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "storyKey": "anthropic-inclusion-nasdaq-100-diciembre-2026",
+      "category": "Empresas",
+      "title": "Anthropic se incorporará al índice Nasdaq 100 el 21 de diciembre",
+      "sentences": [
+        "Nasdaq anunció que las acciones de Anthropic se añadirán al índice Nasdaq 100 antes de la apertura del mercado del lunes 21 de diciembre.",
+        "El operador aplicará el procedimiento de entrada acelerada previsto para empresas recién cotizadas que cumplen sus criterios.",
+        "La incorporación coincide con la revisión anual del índice, que agrupa a cien de las mayores compañías no financieras que cotizan en Nasdaq.",
+        "El operador tiene previsto anunciar el resto de altas y bajas después del cierre de la sesión del 11 de diciembre."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/noticia-anthropic-incorporara-nasdaq-100-21-diciembre-20261204105139.html",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "Nasdaq",
+          "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
+          "publishedAt": "2026-12-04T01:00:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "wine-12-0-rc1-congelacion-diciembre-2026",
+      "category": "Open source",
+      "title": "Wine 12 entra en la fase final de pruebas con su primera versión candidata",
+      "sentences": [
+        "El proyecto Wine publicó la primera versión candidata de Wine 12, su capa de compatibilidad para ejecutar programas de Windows en otros sistemas.",
+        "El equipo congeló la incorporación de funciones para concentrarse en corregir fallos antes del lanzamiento estable.",
+        "La entrega corrige quince problemas, entre ellos fallos de ejecución en aplicaciones que usan la familia de bibliotecas de Microsoft para aplicaciones de escritorio.",
+        "También incluye una corrección para World of Warcraft, que podía abrirse con una ventana invisible al usar el controlador de Wine para Wayland."
+      ],
+      "sources": [
+        {
+          "name": "WineHQ",
+          "url": "https://www.winehq.org/news/2026120401",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "Phoronix",
+          "url": "https://www.phoronix.com/news/Wine-12.0-rc1-Released",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "storyKey": "systemd-263-rc2-perifericos-thunderbolt-diciembre-2026",
+      "category": "Open source",
+      "title": "Systemd prueba el uso de periféricos Thunderbolt durante el arranque de Linux",
+      "sentences": [
+        "El proyecto systemd publicó la segunda versión candidata de su próxima entrega principal.",
+        "La versión incorpora una regla para reconocer automáticamente determinados dispositivos Thunderbolt y USB4 cuando está activa la protección de acceso directo a la memoria por hardware.",
+        "El cambio puede permitir que funcionen teclados y unidades conectados a una base antes de que arranque el servicio que normalmente los autoriza.",
+        "Esto puede facilitar el uso de un teclado conectado a una base para introducir la contraseña de un disco cifrado al encender el equipo."
+      ],
+      "sources": [
+        {
+          "name": "Phoronix",
+          "url": "https://www.phoronix.com/news/systemd-263-rc2",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "storyKey": "vkd3d-proton-3-2-traduccion-sombreadores-diciembre-2026",
+      "category": "Desarrollo",
+      "title": "VKD3D-Proton revisa la traducción de gráficos para juegos de Windows en Linux",
+      "sentences": [
+        "El proyecto VKD3D-Proton publicó la versión 3.2 del componente que usa Proton para traducir llamadas de Direct3D 12 a Vulkan.",
+        "El equipo revisó la parte que convierte los programas gráficos al formato que entienden los controladores Vulkan.",
+        "El cambio corrige problemas de compatibilidad al procesar los sombreadores de varios juegos recientes.",
+        "La versión incluye además correcciones de sincronización gráfica y cambios de rendimiento para algunas configuraciones con el controlador Turnip."
+      ],
+      "sources": [
+        {
+          "name": "VKD3D-Proton",
+          "url": "https://github.com/HansKristian-Work/vkd3d-proton/releases/tag/v3.2",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "Phoronix",
+          "url": "https://www.phoronix.com/news/VKD3D-Proton-3.2",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventKey": "nasa-roman-primeras-imagenes-2026",
+      "storyKey": "nasa-roman-presentacion-primeras-imagenes-diciembre-2026",
+      "title": "Presentación de las primeras imágenes del telescopio Roman",
+      "summary": "La NASA difundirá las primeras imágenes del observatorio en una transmisión pública desde la reunión de la Unión Geofísica Americana en San Francisco.",
+      "date": "2026-12-07",
+      "url": "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/romans-first-images-to-be-revealed/",
+      "officialHost": "science.nasa.gov",
+      "confirmed": true
+    }
+  ]
+}
