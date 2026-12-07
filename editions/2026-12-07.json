@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "meta-muse-disponibilidad-espana-ue-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "Meta estrena su agente Muse en España y el resto de la Unión Europea",
+      "sentences": [
+        "Meta ha anunciado la disponibilidad de su asistente personal Muse en España y otros países de la Unión Europea.",
+        "El servicio está dirigido a mayores de edad y se ofrece en aplicaciones para iOS y Android y desde el navegador.",
+        "La empresa también permite retomar la conversación con el agente desde WhatsApp, con las mismas preferencias aprendidas.",
+        "El lanzamiento europeo amplía el acceso al software, sin implicar que el accesorio Muse Charm se venda ya en España."
+      ],
+      "sources": [
+        {
+          "name": "Meta",
+          "url": "https://about.fb.com/es/news/2026/12/llega-a-espana-muse-el-agente-personal-de-ia-que-tu-controlas/",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/smartlife/lifestyle/2026-12-07/muse-de-meta-ya-funciona-en-espana-y-quiere-convertirse-en-tu-asistente-para-casi-todo.html",
+          "publishedAt": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "storyKey": "google-fotos-recap-personalizable-2026",
+      "category": "Google",
+      "title": "Google Fotos estrena un resumen del año que permite ocultar personas y cambiar imágenes",
+      "sentences": [
+        "Google ha iniciado el despliegue mundial de su resumen de 2026 en la aplicación Google Fotos.",
+        "Además de seleccionar recuerdos, el montaje muestra estadísticas como el número de selfis o las personas más fotografiadas.",
+        "Este año se pueden cambiar imágenes, ocultar momentos o personas y elegir otra pista musical antes de compartir el resultado.",
+        "Google recomienda actualizar la aplicación en Android o iOS y buscar el resumen en Recuerdos o Colecciones."
+      ],
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/",
+          "publishedAt": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "storyKey": "little-snitch-siete-mac-asistente-opcional-2026",
+      "category": "Web y privacidad",
+      "title": "Little Snitch 7 añade un asistente opcional para entender las conexiones del Mac",
+      "sentences": [
+        "Objective Development ha publicado una nueva versión de su herramienta de monitorización y control de conexiones para macOS.",
+        "Desde un aviso se puede pedir al asistente que explique qué aplicación intenta conectarse y qué efecto podría tener bloquearla.",
+        "Según el desarrollador, la consulta solo se realiza al pedirla y envía datos técnicos del proceso, no nombres de usuario ni rutas de archivos.",
+        "La versión también incorpora un panel configurable con estadísticas y permite organizar las reglas en secciones."
+      ],
+      "sources": [
+        {
+          "name": "Objective Development",
+          "url": "https://sw-update.obdev.at/products/littlesnitch/releasenotes.html",
+          "publishedAt": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "storyKey": "lg-energy-solution-parada-fabricas-ciberataque-diciembre-2026",
+      "category": "Seguridad",
+      "title": "LG Energy Solution recupera parte de la producción tras un ciberataque",
+      "sentences": [
+        "LG Energy Solution detuvo preventivamente la producción tras detectar una intrusión en su red durante la madrugada del domingo.",
+        "La compañía surcoreana comunicó el lunes que diez de sus quince instalaciones habían retomado la actividad tras revisar sus sistemas.",
+        "Las otras plantas irán volviendo al servicio conforme terminen las comprobaciones y la empresa todavía no ha dado una fecha para el reinicio completo.",
+        "La compañía informó a las autoridades y sigue investigando cómo se produjo el incidente y cuál ha sido su alcance."
+      ],
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://es.euronews.com/2026/12/07/lg-energy-solution-reanuda-la-produccion-en-7-plantas-tras-ciberataque",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "name": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261207004055320",
+          "publishedAt": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "storyKey": "datologyai-ronda-serie-b-diciembre-2026",
+      "category": "Startups",
+      "title": "DatologyAI capta cien millones de dólares para preparar datos de entrenamiento",
+      "sentences": [
+        "DatologyAI anunció una ronda de cien millones de dólares que sitúa su valoración en mil millones.",
+        "Bain Capital Ventures y New Enterprise Associates lideraron la financiación, en la que también entraron nuevos inversores.",
+        "La empresa selecciona y prepara datos para que sus clientes puedan entrenar modelos de inteligencia artificial con materiales propios o licenciados.",
+        "La propuesta se centra en mejorar qué datos se usan para entrenar, en lugar de limitarse a aumentar el volumen disponible."
+      ],
+      "sources": [
+        {
+          "name": "DatologyAI",
+          "url": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html",
+          "publishedAt": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "storyKey": "cd-projekt-objetivo-plantilla-desarrolladores-2027-diciembre-2026",
+      "category": "Videojuegos",
+      "title": "CD Projekt RED quiere superar los 1.300 desarrolladores a finales de 2027",
+      "sentences": [
+        "El director financiero de CD Projekt RED explicó a Reuters que el estudio quiere pasar de unos mil cincuenta desarrolladores a más de mil trescientos.",
+        "La ampliación acompaña el trabajo en paralelo en las franquicias The Witcher y Cyberpunk y en Hadar, un proyecto original.",
+        "El estudio mantiene 2028 como ventana de lanzamiento de The Witcher 4, sin anunciar un día concreto.",
+        "El plan refleja un cambio frente al desarrollo centrado en un solo gran título, con una base técnica compartida entre proyectos."
+      ],
+      "sources": [
+        {
+          "name": "Reuters en MarketScreener",
+          "url": "https://es.marketscreener.com/noticias/cd-projekt-red-planea-elevar-su-plantilla-de-desarrolladores-a-m-s-de-1-300-a-finales-de-2027-ce7851d3d889f025",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "name": "CD Projekt RED",
+          "url": "https://www.cdprojekt.com/en/wp-content/uploads-en/2026/12/ir-company-factsheet-en-12-2026-2.pdf",
+          "publishedAt": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "storyKey": "ultramarine-linux-45-plasma-niri-diciembre-2026",
+      "category": "Open source",
+      "title": "Ultramarine Linux 45 convierte KDE Plasma en su escritorio principal",
+      "sentences": [
+        "Fyra Labs ha publicado Ultramarine 45, una versión de su distribución basada en Fedora 45.",
+        "KDE Plasma pasa a ser la edición principal, mientras GNOME y Xfce permanecen como variantes bajo la marca Shades.",
+        "La nueva selección incorpora una variante con Niri, un compositor con ventanas en mosaico y desplazamiento horizontal.",
+        "El proyecto ya ofrece documentación para actualizar desde la edición anterior y elegir la variante de escritorio."
+      ],
+      "sources": [
+        {
+          "name": "Linuxiac",
+          "url": "https://linuxiac.com/fedora-based-ultramarine-linux-45-makes-kde-plasma-its-flagship/",
+          "publishedAt": "2026-12-05"
+        },
+        {
+          "name": "Ultramarine Linux",
+          "url": "https://wiki.ultramarine-linux.org/en/release/45-upgrades/",
+          "publishedAt": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "storyKey": "tensor-robocar-vinfast-inicio-fabricacion-diciembre-2026",
+      "category": "Movilidad",
+      "title": "Tensor anuncia el inicio de la fabricación de su coche autónomo con VinFast",
+      "sentences": [
+        "Tensor anunció el inicio de la fabricación en serie de su Robocar en la planta de VinFast en Hai Phong, Vietnam.",
+        "Según la empresa, las primeras unidades con especificaciones de producción salieron de la línea durante el hito del 28 de noviembre.",
+        "Tensor aporta el diseño y el software, y VinFast asume los procesos industriales desde la carrocería hasta el montaje final.",
+        "El anuncio describe un avance de fabricación, no la entrada en servicio del vehículo ni una autorización para circular de forma autónoma."
+      ],
+      "sources": [
+        {
+          "name": "Tensor en Europa Press",
+          "url": "https://www.europapress.es/comunicados/internacional-00907/noticia-comunicado-tensor-robocar-alcanza-fase-inicio-produccion-sop-fabrica-vinfast-20261207120013.html",
+          "publishedAt": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "storyKey": "nature-diez-personas-buckmaster-matematicas-ia-2026",
+      "category": "Ciencia",
+      "title": "Nature destaca al matemático Tristan Buckmaster en su selección de 2026",
+      "sentences": [
+        "La revista Nature ha publicado su selección anual de diez personas que marcaron la ciencia en 2026.",
+        "Entre ellas figura Tristan Buckmaster, cuyo trabajo sobre las ecuaciones de Navier–Stokes ha estado en el centro del debate sobre el papel de la inteligencia artificial en las matemáticas.",
+        "El perfil analiza la contribución de investigadores y herramientas de inteligencia artificial a un avance parcial en un problema de dinámica de fluidos.",
+        "La selección no implica que se haya resuelto de forma general el problema del milenio asociado a esas ecuaciones."
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/sociedad/10-cientificos-ano-nature-premia-integridad-frente-ia-respuesta-crisis-climatica-global_1_13716464.html",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03730-8",
+          "publishedAt": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "storyKey": "lagenio-lumi-uno-anuncio-ces-2027",
+      "category": "Hardware",
+      "title": "Lagenio llevará al CES un móvil infantil sin navegador ni tienda de aplicaciones",
+      "sentences": [
+        "Lagenio anunció que mostrará en el CES de Las Vegas el Lumi 1, un móvil pensado como primer teléfono para niños.",
+        "El dispositivo admite llamadas y videollamadas con contactos autorizados por los padres e incorpora alertas de localización por zonas.",
+        "El fabricante afirma que no incluye navegador, redes sociales ni tienda de aplicaciones, aunque sí un asistente de voz para aprendizaje.",
+        "La empresa prevé comercializarlo después de la feria, sin identificar en el anuncio una fecha de venta en España."
+      ],
+      "sources": [
+        {
+          "name": "Lagenio en Europa Press",
+          "url": "https://www.europapress.es/comunicados/internacional-00907/noticia-comunicado-lagenio-presentara-lumi-ai-kids-phone-ces-2027-avance-tecnologia-seguridad-familiar-20261207150105.html",
+          "publishedAt": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventKey": "ces-las-vegas-2027",
+      "storyKey": "lagenio-lumi-uno-anuncio-ces-2027",
+      "title": "CES 2027 en Las Vegas",
+      "summary": "La feria se celebra del 6 al 9 de enero y Lagenio mostrará allí su teléfono infantil Lumi 1.",
+      "date": "2027-01-06",
+      "url": "https://www.ces.tech/press-releases/cta-announces-expanded-official-ces-2027-media-days-schedule",
+      "officialHost": "www.ces.tech",
+      "confirmed": true
+    }
+  ]
+}
