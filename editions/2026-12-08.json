@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-08",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "dma-aws-azure-designacion-diciembre-2026",
+      "category": "Regulación",
+      "title": "Bruselas designa a AWS y Azure guardianes de acceso de la nube",
+      "sentences": [
+        "La Comisión Europea ha sometido los servicios de computación en la nube de Amazon y Microsoft a las obligaciones para guardianes de acceso de la Ley de Mercados Digitales.",
+        "AWS y Azure son los primeros servicios de nube designados bajo esta normativa.",
+        "Bruselas considera que determinadas funciones propietarias dificultan que las empresas cambien de proveedor.",
+        "Amazon y Microsoft disponen de seis meses para adaptarse a las obligaciones que les corresponden."
+      ],
+      "sources": [
+        {
+          "name": "Comisión Europea",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+          "publishedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "storyKey": "firefox-162-importacion-arc-enlaces-limpios",
+      "category": "Web y privacidad",
+      "title": "Firefox 162 ya importa los espacios y favoritos de Arc",
+      "sentences": [
+        "Mozilla ha publicado Firefox 162 con un importador que convierte los espacios y favoritos de Arc en marcadores.",
+        "En macOS, el clic derecho sobre un texto selecciona ahora la palabra o el enlace bajo el puntero.",
+        "El atajo para copiar la dirección de la pestaña elimina parámetros de seguimiento, aunque hay que asignarlo manualmente.",
+        "La versión también corrige problemas de visualización con algunos vídeos HDR en Windows y contiene parches de seguridad."
+      ],
+      "sources": [
+        {
+          "name": "Mozilla",
+          "url": "https://www.firefox.com/en-US/firefox/162.0/releasenotes/",
+          "publishedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "storyKey": "interoperable-context-carta-agentes-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "OpenAI, Notion, Microsoft y Nvidia quieren que los agentes de IA compartan instrucciones",
+      "sentences": [
+        "Las cuatro compañías se comprometen a extender estándares para que distintos asistentes puedan aprovechar las mismas instrucciones, habilidades y bases de conocimiento.",
+        "La idea es que un equipo pueda cambiar de herramienta sin reconstruir todo su flujo de trabajo.",
+        "La carta no anuncia un formato nuevo listo para usar ni promete transferir automáticamente historiales o memorias.",
+        "El grupo parte de mecanismos ya existentes y plantea crear otros allí donde falte un formato común."
+      ],
+      "sources": [
+        {
+          "name": "Interoperable Context",
+          "url": "https://interoperable-context.org/letter",
+          "publishedAt": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "storyKey": "android-boletin-seguridad-diciembre-2026",
+      "category": "Seguridad",
+      "title": "El parche de diciembre de Android corrige varios fallos críticos",
+      "sentences": [
+        "Google ha publicado el boletín de diciembre de Android, que incluye correcciones para vulnerabilidades críticas del sistema.",
+        "El nivel de parche del cinco de diciembre cubre todos los problemas enumerados en el boletín, incluidos los del primer nivel mensual.",
+        "Algunas correcciones de componentes también pueden distribuirse mediante actualizaciones del sistema de Google Play.",
+        "La llegada del parche completo depende del fabricante, por lo que conviene comprobar en Ajustes el nivel de seguridad instalado."
+      ],
+      "sources": [
+        {
+          "name": "Android Open Source Project",
+          "url": "https://source.android.com/docs/security/bulletin/2026/2026-12-01",
+          "publishedAt": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "storyKey": "cohere-transcribe-2-nano-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "Cohere publica dos modelos abiertos de transcripción, uno pensado para equipos modestos",
+      "sentences": [
+        "Cohere ha lanzado Transcribe 2 y una versión Nano con pesos descargables y licencia Apache.",
+        "Ambos modelos transcriben audio en catorce idiomas, entre ellos el español, y detectan el idioma sin que el usuario tenga que indicarlo.",
+        "También asignan marcas de tiempo a cada palabra, algo útil para localizar un fragmento en una grabación larga.",
+        "Nano tiene 450 millones de parámetros y está pensado para facilitar la ejecución local en dispositivos con menos recursos."
+      ],
+      "sources": [
+        {
+          "name": "Cohere",
+          "url": "https://cohere.com/blog/transcribe-2",
+          "publishedAt": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "storyKey": "kindle-author-notes-ios-beta",
+      "category": "Apple",
+      "title": "Kindle prueba comentarios de autores dentro de los libros en iPhone",
+      "sentences": [
+        "Amazon ha iniciado una beta en la aplicación Kindle para iOS que añade comentarios de los autores junto a pasajes concretos.",
+        "Las secciones anotadas se distinguen con un subrayado punteado y las notas se pueden ocultar desde la aplicación.",
+        "La prueba comienza en Estados Unidos con títulos seleccionados comprados o prestados, como Verity de Colleen Hoover.",
+        "Amazon prevé extender la función a Android en 2027, pero no ha dado una fecha para España."
+      ],
+      "sources": [
+        {
+          "name": "Amazon",
+          "url": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes",
+          "publishedAt": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "storyKey": "ai2-vernier-prevision-100-metros",
+      "category": "Ciencia",
+      "title": "Ai2 publica Vernier, un modelo que refina la previsión meteorológica hasta la escala de una manzana",
+      "sentences": [
+        "Vernier parte de las previsiones de dos días de la agencia meteorológica estadounidense NOAA y las refina hasta cuadrículas de cien metros.",
+        "El modelo tiene en cuenta cómo el relieve altera el viento, la temperatura y el punto de rocío.",
+        "Ai2 ha publicado el código y los pesos de esta primera versión de investigación.",
+        "Por ahora cubre Estados Unidos continental y zonas vecinas de Canadá y México, por lo que no ofrece previsiones para España."
+      ],
+      "sources": [
+        {
+          "name": "Allen Institute for AI",
+          "url": "https://allenai.org/blog/weather-downscaling",
+          "publishedAt": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "storyKey": "freebsd-16-pkgbase-adopcion",
+      "category": "Open source",
+      "title": "FreeBSD 16 instalará el sistema base como paquetes",
+      "sentences": [
+        "La Fundación FreeBSD ha detallado que la versión 16 instalará los componentes del sistema base mediante paquetes gestionados por pkg.",
+        "El cambio sustituye a la instalación por conjuntos de distribución y busca simplificar las actualizaciones y la preparación de parches.",
+        "El sistema de paquetes ya se puede probar en las versiones 15 y no implica que FreeBSD 16 haya salido.",
+        "La fundación tiene previsto mantener la vía de actualización habitual, aunque la adaptación de la herramienta todavía no está terminada."
+      ],
+      "sources": [
+        {
+          "name": "FreeBSD Foundation",
+          "url": "https://freebsdfoundation.org/blog/pkgbase-a-new-way-to-install-update-and-manage-freebsd/",
+          "publishedAt": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "storyKey": "amd-robotec-ai-compra-diciembre-2026",
+      "category": "Empresas",
+      "title": "AMD compra Robotec para ampliar sus herramientas de simulación robótica",
+      "sentences": [
+        "AMD ha adquirido Robotec, una empresa polaca especializada en simulación para robótica y vehículos autónomos.",
+        "Sus herramientas combinan modelos físicos, réplicas digitales y pruebas que incorporan componentes reales.",
+        "AMD quiere integrar esas capacidades con su hardware para que los equipos puedan comparar diseños antes de desplegarlos.",
+        "El anuncio no detalla los términos económicos de la operación."
+      ],
+      "sources": [
+        {
+          "name": "AMD",
+          "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+          "publishedAt": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "storyKey": "fastflowlm-1015-qwen4-ryzen",
+      "category": "Desarrollo",
+      "title": "FastFlowLM añade Qwen4 a los modelos que puede ejecutar en los Ryzen AI",
+      "sentences": [
+        "FastFlowLM ha publicado la versión 1.0.15 de su herramienta para ejecutar modelos de IA en equipos Ryzen compatibles.",
+        "La actualización añade a la unidad de procesamiento neuronal dos modelos, entre ellos una variante de Qwen4 que admite imágenes.",
+        "El proyecto también ofrece un motor gráfico integrado en fase de prueba para algunos modelos.",
+        "La versión llega después de que el proyecto publicara el diseño de su motor para procesadores neuronales."
+      ],
+      "sources": [
+        {
+          "name": "ROCm en GitHub",
+          "url": "https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.15",
+          "publishedAt": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "storyKey": "madrid-campana-estafas-compras-navidad-2026",
+      "category": "Seguridad",
+      "title": "Madrid alerta de tiendas falsas y avisos de entrega fraudulentos en Navidad",
+      "sentences": [
+        "La Agencia de Ciberseguridad de la Comunidad de Madrid inicia el nueve de diciembre una campaña de compras seguras que durará el resto del mes.",
+        "Entre sus consejos está comprobar quién vende el producto antes de pagar y desconfiar de ofertas que pidan datos bancarios para cobrar premios.",
+        "También recomienda mirar el estado de un envío en la web oficial del transportista en vez de seguir enlaces de avisos inesperados.",
+        "La campaña se dirige tanto a compradores como a comercios y se difundirá en redes, canales institucionales y cartelería."
+      ],
+      "sources": [
+        {
+          "name": "Comunidad de Madrid",
+          "url": "https://www.comunidad.madrid/press-releases/download/123046",
+          "publishedAt": "2026-12-08"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventKey": "cohere-transcribe-2-sesion-diciembre-2026",
+      "storyKey": "cohere-transcribe-2-nano-diciembre-2026",
+      "title": "Sesión de preguntas sobre Transcribe 2",
+      "summary": "El equipo de Cohere explicará en Twitch cómo se entrenan y se despliegan sus modelos de transcripción y responderá preguntas sobre lo que prepara en audio.",
+      "date": "2026-12-14",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "officialHost": "cohere.com",
+      "confirmed": true
+    }
+  ]
+}
