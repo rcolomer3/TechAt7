@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-09",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "google-mit-ordenador-cuantico-campus-2026",
+      "category": "Ciencia",
+      "title": "El MIT instalará el primer ordenador cuántico comercial de Google en un campus",
+      "sentences": [
+        "Google y el MIT han firmado un acuerdo para instalar un ordenador cuántico en el nuevo Laboratorio de Sistemas Cuánticos de la universidad.",
+        "Es el primer acuerdo comercial de Google para desplegar uno de estos equipos en las instalaciones de un cliente.",
+        "El sistema usará un procesador superconductor y se podrá actualizar a medida que cambie el hardware.",
+        "El anuncio no equivale a una puesta en marcha inmediata: el equipo se destinará a investigación y formación en el laboratorio."
+      ],
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+          "publishedAt": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "storyKey": "asml-match-act-restricciones-duv-china-2026",
+      "category": "Hardware",
+      "title": "ASML advierte de que una propuesta de EE. UU. podría limitar sus ventas en China",
+      "sentences": [
+        "El fabricante neerlandés ASML ha advertido de posibles consecuencias imprevistas por la ley MATCH, que se debate en Estados Unidos.",
+        "La propuesta podría añadir restricciones a ciertas máquinas de litografía ultravioleta profunda destinadas a China.",
+        "Estas máquinas se utilizan para fabricar chips y las restricciones afectarían a una parte del negocio de ASML en ese mercado.",
+        "La advertencia se refiere al texto que se está tramitando y no a una prohibición que ya haya entrado en vigor."
+      ],
+      "sources": [
+        {
+          "name": "Reuters en MarketScreener",
+          "url": "https://es.marketscreener.com/noticias/asml-advierte-del-proyecto-de-ley-en-ee-uu-que-podr-a-frenar-sus-ventas-en-china-ce7850dbd980f725",
+          "publishedAt": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "storyKey": "nano-banana-3-modo-ia-busqueda-diciembre-2026",
+      "category": "Google",
+      "title": "Google lleva Nano Banana 3 al Modo IA del buscador",
+      "sentences": [
+        "Google ha empezado a incorporar Nano Banana 3 a la Búsqueda para crear y editar imágenes con instrucciones de texto.",
+        "La compañía destaca que el modelo sigue mejor las instrucciones, conserva mejor los personajes entre ediciones y admite fondos transparentes.",
+        "El despliegue se realiza en los mercados donde ya está disponible el Modo IA y exige iniciar sesión en una cuenta que cumpla sus requisitos.",
+        "La novedad permite ajustar una imagen sin salir del buscador, en vez de empezar de cero con cada cambio."
+      ],
+      "sources": [
+        {
+          "name": "Google en español",
+          "url": "https://blog.google/intl/es-419/actualizaciones-de-producto/informacion/nano-banana-3-search/",
+          "publishedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "storyKey": "canva-cora-agente-creativo-diciembre-2026",
+      "category": "Lanzamientos",
+      "title": "Canva reúne sus herramientas de diseño con IA en un solo agente, Cora",
+      "sentences": [
+        "Canva ha presentado Cora, un agente que reúne en una sola herramienta tareas que antes repartía entre varios asistentes.",
+        "Puede crear o modificar presentaciones, pizarras, vídeos y otros materiales desde el editor de Canva.",
+        "El resultado conserva elementos editables en lugar de quedar reducido a una imagen fija, de modo que un equipo puede ajustarlo después.",
+        "El despliegue incluye cuentas gratuitas, aunque las capacidades disponibles dependen del plan y del nivel elegido."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/software/noticia-canva-presenta-cora-nuevo-agente-ia-unifica-creacion-edicion-disenos-toda-plataforma-20261209152850.html",
+          "publishedAt": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "storyKey": "niantic-spatial-vega-mapas-3d-diciembre-2026",
+      "category": "Tecnología",
+      "title": "Niantic Spatial presenta Vega para reconstruir espacios en tres dimensiones",
+      "sentences": [
+        "Niantic Spatial ha presentado Vega, un modelo que convierte imágenes y otros datos espaciales en reconstrucciones tridimensionales.",
+        "La empresa lo ha diseñado para trabajar a distintas escalas, desde un objeto hasta una zona urbana.",
+        "También lo plantea como herramienta para orientar imágenes nuevas dentro de un mapa que ya existe.",
+        "La disponibilidad general está prevista para enero de 2027, sin una fecha concreta anunciada."
+      ],
+      "sources": [
+        {
+          "name": "Niantic Spatial",
+          "url": "https://nianticspatial.com/blog/vega",
+          "publishedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "storyKey": "oneweb-renovacion-primeros-32-satelites-diciembre-2026",
+      "category": "Tecnología",
+      "title": "OneWeb coloca en órbita los primeros 32 satélites de su plan de renovación",
+      "sentences": [
+        "Eutelsat ha desplegado con éxito los primeros 32 satélites de órbita baja de su programa de renovación de OneWeb.",
+        "Airbus fabricó estas unidades en Toulouse, tras una etapa en la que los satélites de la red se fabricaban en Estados Unidos.",
+        "El lote forma parte de un pedido acumulado de 669 aparatos nuevos, no de un despliegue completo de la constelación.",
+        "La renovación está destinada a mantener la continuidad de los servicios de conectividad de OneWeb."
+      ],
+      "sources": [
+        {
+          "name": "Airbus",
+          "url": "https://www.airbus.com/en/newsroom/stories/2026-12-oneweb-launch-32-airbus-built-satellites-strengthen-european-space-autonomy",
+          "publishedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "storyKey": "bitwarden-privileged-controls-lanzamiento-diciembre-2026",
+      "category": "Seguridad",
+      "title": "Bitwarden permite conceder acceso temporal a cuentas sensibles desde su gestor",
+      "sentences": [
+        "Bitwarden ha lanzado un complemento para que las empresas den acceso temporal a credenciales que requieren un control especial.",
+        "Los empleados pueden solicitar ese acceso desde la aplicación web o la extensión del navegador, indicando el motivo y la duración.",
+        "El sistema permite aplicar aprobaciones, mantener un registro de accesos y rotar automáticamente contraseñas cuando termina el permiso.",
+        "Es un complemento de Bitwarden Enterprise, no una función incluida en el gestor personal gratuito."
+      ],
+      "sources": [
+        {
+          "name": "Bitwarden",
+          "url": "https://bitwarden.com/blog/bitwarden-privileged-controls-now-available/",
+          "publishedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "storyKey": "tess-tno2-claude-reconstruccion-hallazgo-diciembre-2026",
+      "category": "Ciencia",
+      "title": "Un investigador cuenta cómo usó Claude para localizar un posible planeta enano",
+      "sentences": [
+        "El astrofísico Nolan Koblischke ha explicado cómo utilizó Claude para buscar objetos en imágenes de telescopios disponibles públicamente.",
+        "La búsqueda encontró un objeto más allá de Neptuno en imágenes de TESS y lo rastreó después en archivos de otros observatorios.",
+        "Un equipo del MIT había detectado de forma independiente el mismo cuerpo, incluido en su trabajo con la etiqueta TESS TNO-2.",
+        "El hallazgo no confirma que sea un planeta enano: por ahora se trata de un candidato."
+      ],
+      "sources": [
+        {
+          "name": "Nolan Koblischke en Anthropic",
+          "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+          "publishedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "storyKey": "nyt-spacexsi-demanda-derechos-autor-grok-diciembre-2026",
+      "category": "Regulación",
+      "title": "The New York Times demanda a la unidad de IA de SpaceX por el entrenamiento de Grok",
+      "sentences": [
+        "El periódico ha presentado una demanda en un tribunal federal de San Francisco contra SpaceX Super Intelligence, la unidad de IA de SpaceX.",
+        "El diario sostiene que la empresa utilizó artículos protegidos sin permiso para entrenar al asistente Grok.",
+        "La demanda reclama una indemnización y también cuestiona el uso de contenidos del diario en las respuestas del servicio.",
+        "Son alegaciones del periódico que el tribunal aún debe resolver, no infracciones declaradas por una sentencia."
+      ],
+      "sources": [
+        {
+          "name": "EFE",
+          "url": "https://efe.com/ciencia-y-tecnologia/2026-12-08/the-new-york-times-demanda-spacex/",
+          "publishedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "storyKey": "windows-11-parche-diciembre-2026-kb5135566",
+      "category": "Microsoft",
+      "title": "Microsoft publica el parche de diciembre para Windows 11",
+      "sentences": [
+        "Microsoft ha publicado la actualización acumulativa KB5135566 para Windows 11 en las versiones 24H2, 25H2 y 26H2.",
+        "El parche combina correcciones de seguridad de diciembre con las mejoras de la actualización preliminar del 19 de noviembre.",
+        "Microsoft advierte de que ciertos comandos de PowerShell pueden fallar en sesiones remotas con permisos restringidos tras el cambio.",
+        "No habrá actualización preliminar opcional en la segunda mitad de diciembre y el calendario habitual se retomará en enero."
+      ],
+      "sources": [
+        {
+          "name": "Microsoft Support",
+          "url": "https://support.microsoft.com/en-gb/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update",
+          "publishedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "storyKey": "gemini-business-minis-workspace-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "Google estrena una vista previa de los agentes minis para Workspace",
+      "sentences": [
+        "Google ha anunciado la expansión del agente de Gemini para empresas y una vista previa de los minis, asistentes para tareas repetitivas.",
+        "Se pueden configurar sin escribir código para preparar informes semanales o coordinar la incorporación de nuevos compañeros.",
+        "Los minis personales actúan dentro del flujo de trabajo de una persona y los de equipo tienen su propia cuenta de Workspace.",
+        "El agente también se integra en Gmail y puede preparar respuestas o coordinar citas con los permisos que se le concedan."
+      ],
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+          "publishedAt": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "storyKey": "playstation-plus-catalogo-astro-bot-diciembre-2026",
+      "category": "Videojuegos",
+      "title": "Astro Bot y Mass Effect se incorporan al catálogo de PlayStation Plus",
+      "sentences": [
+        "Sony ha anunciado que Astro Bot, Mass Effect Legendary Edition y Dynasty Warriors Origins se sumarán al catálogo de diciembre de PlayStation Plus.",
+        "Son incorporaciones al catálogo de Extra y Premium, no la selección mensual incluida en el plan Essential.",
+        "Los suscriptores de Premium también podrán acceder a Ratchet & Clank y Tetris Forever.",
+        "La mayoría de los títulos llega el 15 de diciembre, aunque la disponibilidad de algunos juegos varía por región."
+      ],
+      "sources": [
+        {
+          "name": "PlayStation Blog en español",
+          "url": "https://blog.es.playstation.com/2026/12/09/catalogo-de-juegos-de-playstation-plus-game-para-diciembre-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-y-muchos-mas/",
+          "publishedAt": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "storyKey": "rivian-point-to-point-acceso-limitado-diciembre-2026",
+      "category": "Movilidad",
+      "title": "Rivian inicia una prueba limitada de su asistente de conducción de punto a punto",
+      "sentences": [
+        "Rivian ha anunciado un despliegue limitado de Point to Point, su nuevo sistema de ayuda a la conducción que sigue una ruta.",
+        "La función amplía las capacidades de conducción asistida sin manos pero sigue requiriendo la supervisión del conductor.",
+        "El fabricante empezará por un grupo de clientes de acceso anticipado, no por todos los vehículos compatibles.",
+        "En paralelo, Uber prevé invertir hasta 1.250 millones de dólares en Rivian, sujetos al cumplimiento de hitos de autonomía."
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/technology/rivian-starts-limited-rollout-point-point-assisted-driving-tech-2026-12-09/",
+          "publishedAt": "2026-12-09"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventKey": "playstation-plus-catalogo-diciembre-2026",
+      "storyKey": "playstation-plus-catalogo-astro-bot-diciembre-2026",
+      "title": "Llegada del catálogo de diciembre a PlayStation Plus",
+      "summary": "Astro Bot, Mass Effect Legendary Edition y otros juegos empiezan a incorporarse al catálogo de Extra y Premium, con excepciones por región.",
+      "date": "2026-12-15",
+      "url": "https://blog.es.playstation.com/2026/12/09/catalogo-de-juegos-de-playstation-plus-game-para-diciembre-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-y-muchos-mas/",
+      "officialHost": "blog.es.playstation.com",
+      "confirmed": true
+    }
+  ]
+}
