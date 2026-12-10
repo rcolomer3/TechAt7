@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-10",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "eu-euro-digital-acuerdo-politico-diciembre-2026",
+      "category": "Regulación",
+      "title": "La UE cierra un acuerdo para crear el marco del euro digital",
+      "sentences": [
+        "El Consejo y el Parlamento Europeo han alcanzado un acuerdo político para fijar las reglas de un futuro euro digital.",
+        "La propuesta lo plantea como una opción de pago adicional y refuerza el derecho a seguir utilizando efectivo.",
+        "El acuerdo contempla que los servicios básicos del euro digital sean gratuitos para los consumidores.",
+        "Los textos aún requieren la aprobación formal y corresponde al Banco Central Europeo decidir si emite la moneda y en qué fecha."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/finanzas-00340/noticia-ue-pacta-creacion-euro-digital-alternativa-pago-europea-20261210095534.html",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "storyKey": "honor-magic9-pro-max-espana-llegada-diciembre-2026",
+      "category": "Android",
+      "title": "El Honor Magic9 Pro Max ya tiene precio y fecha para España",
+      "sentences": [
+        "Honor ha anunciado la llegada a España del Magic9 Pro Max, con dos cámaras de 200 megapíxeles y colaboración de ARRI en imagen.",
+        "Una de esas cámaras es la principal y la otra es un teleobjetivo, ambas con estabilización óptica.",
+        "El móvil ejecuta MagicOS 11 sobre Android 17 y añade un botón para acceder al asistente contextual.",
+        "La venta está prevista para el 14 de enero, con un precio anunciado de 1.499 euros para el modelo de 256 gigabytes."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/gadgets/noticia-honor-magic9-pro-max-trae-cine-smartphones-sistema-camara-dual-200-mp-desarrollado-arri-20261209105955.html",
+          "publishedAt": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "storyKey": "whatsapp-scam-alert-proteccion-diciembre-2026",
+      "category": "Seguridad",
+      "title": "WhatsApp empieza a avisar de posibles timos en chats de desconocidos",
+      "sentences": [
+        "WhatsApp está desplegando una función opcional que avisa cuando un mensaje de un número desconocido parece fraudulento.",
+        "La detección se realiza en el teléfono y, según Meta, no cambia el cifrado de extremo a extremo de la conversación.",
+        "La alerta permite valorar el mensaje y bloquear al remitente sin tener que responder primero.",
+        "El despliegue es gradual y no sustituye la comprobación de mensajes que pidan dinero, datos o códigos."
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/consumoclaro/whatsapp-estrena-alerta-detectar-estafas-activarla-bloquear-remitente-responder_1_13726163.html",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "storyKey": "cma-meta-whatsapp-agentes-ia-investigacion-reino-unido",
+      "category": "Regulación",
+      "title": "El regulador británico investiga el acceso de agentes rivales a WhatsApp",
+      "sentences": [
+        "La autoridad de competencia del Reino Unido ha abierto una investigación sobre el trato que reciben los agentes de IA ajenos a Meta en WhatsApp.",
+        "El regulador estudia si las restricciones a esas herramientas reducen la elección de usuarios y favorecen al asistente Muse.",
+        "También valora medidas provisionales que obligarían a mantener abierto el acceso mientras examina el caso.",
+        "La investigación acaba de comenzar y todavía no establece que Meta haya infringido la ley."
+      ],
+      "sources": [
+        {
+          "name": "Autoridad británica de Competencia y Mercados",
+          "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+          "publishedAt": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "storyKey": "nodejs-parches-seguridad-diciembre-2026",
+      "category": "Seguridad",
+      "title": "Node.js publica actualizaciones de seguridad para tres ramas",
+      "sentences": [
+        "El proyecto Node.js ha publicado actualizaciones de seguridad para las ramas 22, 24 y 26 de su entorno de ejecución.",
+        "El boletín reúne correcciones para problemas de distinta gravedad y especifica las versiones afectadas en cada caso.",
+        "No todos los fallos afectan a todas las ramas, por lo que conviene comprobar qué versión ejecuta cada servicio.",
+        "La medida práctica es instalar la revisión corregida de la rama correspondiente y comprobar que el servicio sigue funcionando."
+      ],
+      "sources": [
+        {
+          "name": "Proyecto Node.js",
+          "url": "https://nodejs.org/es/blog/vulnerability/december-2026-security-releases",
+          "publishedAt": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "storyKey": "meta-edits-cloud-plus-diciembre-2026",
+      "category": "Audio y vídeo",
+      "title": "Edits estrena copia en la nube y un plan de pago con más espacio",
+      "sentences": [
+        "Meta añade dos opciones de almacenamiento en la nube a Edits, su editor de vídeo para móviles.",
+        "La opción gratuita ofrece diez gigabytes para respaldar proyectos y abrirlos desde otros dispositivos compatibles.",
+        "El plan de pago aumenta el espacio a 200 gigabytes y permite usar más veces las funciones de inteligencia artificial.",
+        "La compañía comunicó un precio de 4,99 dólares al mes, que no equivale a un precio confirmado en euros."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "storyKey": "tsmc-ingresos-noviembre-2026-resultados-diciembre",
+      "category": "Empresas",
+      "title": "La facturación de TSMC crece un 63,5 por ciento interanual en noviembre",
+      "sentences": [
+        "TSMC ha publicado sus cifras de noviembre, con cerca de 562.000 millones de dólares taiwaneses en ingresos consolidados.",
+        "El importe es un 63,5 por ciento mayor que en el mismo mes del año anterior.",
+        "En comparación con octubre, en cambio, los ingresos descendieron un 4,3 por ciento.",
+        "El dato corresponde a la facturación de toda la compañía y el parte mensual no la desglosa por tipo de chip."
+      ],
+      "sources": [
+        {
+          "name": "TSMC",
+          "url": "https://pr.tsmc.com/english/news/3361",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "storyKey": "esa-neuralagent-casas-gemelo-digital-diciembre-2026",
+      "category": "Ciencia",
+      "title": "La ESA ensayará cómo coordinar satélites mediante un gemelo digital",
+      "sentences": [
+        "La Agencia Espacial Europea y NeuralAgent colaborarán en la primera fase del proyecto CASAS para estudiar redes de satélites coordinadas.",
+        "El primer objetivo es construir una réplica digital para evaluar cómo encaminar señales en futuras redes de comunicaciones ópticas.",
+        "El trabajo combinará simulación y componentes reales para comprobar la continuidad del servicio ante fallos de equipos o enlaces.",
+        "Es una fase experimental que podría servir de base para pruebas en órbita, no el despliegue de una red operativa."
+      ],
+      "sources": [
+        {
+          "name": "Agencia Espacial Europea",
+          "url": "https://resilience.esa.int/archives/news/esa-neuralagent-accelerate-technology-development-for-dynamic-orbital-network-management-first-step-towards-future-resilient-ai-satellite-swarms",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "storyKey": "uber-charge-recarga-app-conductores-diciembre-2026",
+      "category": "Movilidad",
+      "title": "Uber integra la recarga de coches eléctricos en la app de sus conductores",
+      "sentences": [
+        "Uber ha presentado una función para localizar cargadores de vehículos eléctricos y comparar precios desde su aplicación para conductores.",
+        "La herramienta permite iniciar, seguir y pagar la sesión sin abrir otra aplicación ni crear otra cuenta.",
+        "El estreno en Estados Unidos comienza en tres ciudades de California con Electrify America.",
+        "Uber también anuncia una puesta en marcha en Francia con dos operadores; no indica una fecha para España."
+      ],
+      "sources": [
+        {
+          "name": "Uber",
+          "url": "https://www.uber.com/us/en/newsroom/introducing-charge-with-uber/",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "storyKey": "sunflower-correo-gmail-iphone-lanzamiento-diciembre-2026",
+      "category": "Apple",
+      "title": "Sunflower llega al iPhone como alternativa para organizar el correo de Gmail",
+      "sentences": [
+        "Sunflower ha llegado a la App Store con una vista de inicio que intenta destacar el correo más relevante.",
+        "En lugar de mostrar solo una lista por orden de llegada, usa preferencias de lectura para decidir qué mensajes poner delante.",
+        "Su función de respuesta asistida ayuda a redactar un mensaje a partir de lo que quiere comunicar el usuario.",
+        "Por ahora solo funciona con cuentas de Gmail, aunque sus responsables prevén ampliar la compatibilidad."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "storyKey": "playstation-wrapup-2026-resumen-anual-diciembre",
+      "category": "Videojuegos",
+      "title": "El resumen anual de PlayStation ya está disponible para los jugadores europeos",
+      "sentences": [
+        "Sony ha abierto en Europa su resumen anual para jugadores de PlayStation 4 y PlayStation 5.",
+        "La recopilación muestra juegos y géneros más jugados, además de las horas dedicadas a títulos de un jugador y multijugador.",
+        "Quienes completen la experiencia pueden obtener un avatar y una tarjeta para compartir sus estadísticas.",
+        "El resumen se puede consultar hasta el 8 de enero y se seguirá actualizando mientras esté disponible."
+      ],
+      "sources": [
+        {
+          "name": "PlayStation Blog en español",
+          "url": "https://blog.es.playstation.com/2026/12/08/revivid-vuestro-ano-de-gaming-con-playstation-wrap-up-2026-disponible-a-partir-de-esta-semana/",
+          "publishedAt": "2026-12-08"
+        }
+      ]
+    }
+  ]
+}
