@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-11",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "apple-homeview-273-apps-voz-diciembre-2026",
+      "category": "Apple",
+      "title": "Apple abre HomeView a las apps de conversación por voz",
+      "sentences": [
+        "HomeView 27.3 permite abrir aplicaciones de conversación por voz compatibles, como ChatGPT, Claude y Gemini.",
+        "Aparecen en la pantalla al conectarla a un iPhone con iOS 27.3 o posterior.",
+        "No es una tienda de apps para HomeView: la pantalla sirve de acceso a las aplicaciones del iPhone.",
+        "Siri también puede controlar varios accesorios y escenas de la casa con una sola petición."
+      ],
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/smartlife/gadgets/2026-12-11/apple-homeview-chatgpt-gemini-claude-no-siri.html",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "name": "Apple Support",
+          "url": "https://support.apple.com/en-us/127196",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "storyKey": "google-gemini-transcribe-1-live-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "Gemini ya puede transcribir grabaciones de hasta ocho horas",
+      "sentences": [
+        "Google ha presentado dos modelos para convertir voz en texto, uno para grabaciones y otro para conversaciones en directo.",
+        "Transcribe 1 admite audios de hasta ocho horas en 93 idiomas y puede marcar el instante de cada palabra.",
+        "Transcribe Live 1 admite 88 idiomas y está pensado para llamadas y asistentes de voz.",
+        "Los desarrolladores pueden probar ambos modelos en Google AI Studio o integrarlos mediante la API de Gemini."
+      ],
+      "sources": [
+        {
+          "name": "ADSLZone",
+          "url": "https://www.adslzone.net/noticias/ia/google-gemini-transcribe-modelos-ia-transcripcion/",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "storyKey": "anthropic-claude-duet-sin-lista-espera-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "Claude Duet sale de la fase de pruebas, pero aún no llega a España",
+      "sentences": [
+        "Anthropic ha quitado la lista de espera de Claude Duet para los planes Pro, Max, Ultra y Team en más de 150 países.",
+        "Es una aplicación independiente que puede consultar el correo y el calendario que conectes y preparar tareas sin que se las pidas una por una.",
+        "Puede dejar borradores listos sin enviarlos por su cuenta cuando necesitan tu aprobación.",
+        "España y el resto del Espacio Económico Europeo siguen fuera del despliegue, igual que Reino Unido y Suiza."
+      ],
+      "sources": [
+        {
+          "name": "Portaltic",
+          "url": "https://www.europapress.es/portaltic/sector/noticia-claude-duet-agente-personal-ia-anthropic-dedicado-trabajo-ya-disponible-lista-espera-20261211102740.html",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "storyKey": "huawei-pura-x-max-version-internacional-diciembre-2026",
+      "category": "Lanzamientos",
+      "title": "Huawei lleva su plegable panorámico Pura X Max fuera de China",
+      "sentences": [
+        "Huawei ha presentado la versión internacional del Pura X Max, un plegable con una pantalla interior de 7,7 pulgadas y formato más ancho de lo habitual.",
+        "El modelo internacional usa EMUI 16 y no trae los servicios de Google preinstalados.",
+        "El precio de referencia anunciado para la versión de 256 GB es de 1.849 euros.",
+        "Ese importe no confirma que vaya a venderse en España: por ahora no hay fecha ni precio local anunciados."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/moviles/huawei-pura-x-max-ficha-tecnica-caracteristicas-fotos/amp",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "name": "Huawei",
+          "url": "https://consumer.huawei.com/en/press/events/2026/huawei-innovative-product-launch-december-10/",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "storyKey": "silksong-sea-of-sorrow-estreno-diciembre-2026",
+      "category": "Videojuegos",
+      "title": "Ya está disponible Sea of Sorrow, la expansión gratis de Silksong",
+      "sentences": [
+        "Team Cherry ha lanzado Sea of Sorrow como una actualización gratuita de Hollow Knight: Silksong.",
+        "La expansión lleva a Hornet por el mar de Pharloom y añade islas, misiones, herramientas y enemigos.",
+        "Para acceder no hace falta comprar un complemento: basta con actualizar el juego a la última versión.",
+        "La aventura se abre a mitad del segundo acto, aunque la entrada hay que descubrirla jugando."
+      ],
+      "sources": [
+        {
+          "name": "3DJuegos",
+          "url": "https://www.3djuegos.com/juegos/hollow-knight-silksong/guias-y-trucos/a-que-hora-se-podra-jugar-dlc-silksong-sea-of-sorrow-estos-todos-horarios-clasificados-paises",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "name": "Team Cherry",
+          "url": "https://www.teamcherry.com.au/blog/sos-release",
+          "publishedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "storyKey": "palo-alto-panos-cve-2026-0342-parches",
+      "category": "Seguridad",
+      "title": "Palo Alto Networks publica parches para un fallo de PAN-OS bajo ataque",
+      "sentences": [
+        "Palo Alto Networks ha publicado actualizaciones para una vulnerabilidad en la autenticación SAML de PAN-OS.",
+        "El fallo puede interrumpir el servicio de determinados cortafuegos y el fabricante ya ha detectado intentos de explotación.",
+        "El centro canadiense de ciberseguridad recomienda aplicar las actualizaciones disponibles.",
+        "Las versiones corregidas dependen de la rama instalada, así que conviene comprobar la tabla del fabricante antes de actualizar."
+      ],
+      "sources": [
+        {
+          "name": "Palo Alto Networks",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "name": "Centro canadiense de ciberseguridad",
+          "url": "https://www.cyber.gc.ca/en/alerts-advisories/palo-alto-networks-security-advisory-av26-1253",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "storyKey": "gta-vi-juego-del-ano-the-game-awards-2026",
+      "category": "Videojuegos",
+      "title": "GTA VI gana el premio a juego del año y otros siete galardones",
+      "sentences": [
+        "Grand Theft Auto VI se llevó el premio a juego del año de The Game Awards 2026 en la gala celebrada en Los Ángeles.",
+        "Entre las distinciones del jurado también consiguió el premio a mejor narrativa.",
+        "Se llevó además el Players' Voice, elegido por el público, y cerró la noche con un total de ocho premios.",
+        "La mejor dirección artística fue para el remake de The Legend of Zelda: Ocarina of Time."
+      ],
+      "sources": [
+        {
+          "name": "Portaltic",
+          "url": "https://www.europapress.es/portaltic/videojuegos/noticia-grand-theft-auto-vi-alza-goty-the-game-awards-2026-suma-ocho-premios-20261211112516.html",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "name": "The Game Awards",
+          "url": "https://thegameawards.com/winners/game-of-the-year",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "storyKey": "google-search-live-respuestas-visuales-diciembre-2026",
+      "category": "Google",
+      "title": "Google añade imágenes a las conversaciones por voz de Search Live",
+      "sentences": [
+        "Google ha añadido respuestas visuales a Search Live, su modo de conversación por voz en la app de búsqueda.",
+        "El asistente puede mostrar imágenes que acompañan lo que está explicando, de modo que no tengas que pedirle que describa cada paso.",
+        "Los ejemplos de Google incluyen limpiar una chaqueta de ante o preparar una maleta.",
+        "Para usar el modo con la cámara, la compañía indica abrir el icono Live en la app de Google y activar el vídeo."
+      ],
+      "sources": [
+        {
+          "name": "Flow Magazine",
+          "url": "https://flowmag.com/search-live-de-google-ahora-te-responde-con-imagenes-en-pantalla-mientras-le-hablas/",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "name": "Google",
+          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+          "publishedAt": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "storyKey": "google-ai-ultra-gemini-agentes-externos-diciembre-2026",
+      "category": "Desarrollo",
+      "title": "Google prueba Gemini 4 en agentes de código ajenos a su plataforma",
+      "sentences": [
+        "Google ha abierto un piloto que permite usar una suscripción personal AI Ultra con agentes de programación de terceros.",
+        "La lista inicial incluye OpenCode, Amp y Pi, entre otras herramientas compatibles.",
+        "El uso se descuenta de una cuota separada de las de Gemini, Google AI Studio y Antigravity.",
+        "La prueba termina el 9 de enero de 2027, así que el acceso no es todavía una prestación permanente del plan."
+      ],
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "publishedAt": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "storyKey": "grafana-o11y-1-flash-pesos-abiertos-diciembre-2026",
+      "category": "Open source",
+      "title": "Grafana publica un modelo abierto para investigar métricas e incidencias",
+      "sentences": [
+        "Grafana Labs ha liberado los pesos de O11y-1 Flash, un modelo de 27.000 millones de parámetros especializado en observabilidad.",
+        "Está diseñado para que un agente localice datos de telemetría, escriba consultas y prepare un primer borrador de un panel.",
+        "Se ejecuta en infraestructura propia y los pesos tienen licencia Apache 2.0.",
+        "No forma parte de Grafana Cloud y la empresa recomienda revisar sus resultados antes de actuar."
+      ],
+      "sources": [
+        {
+          "name": "Grafana Labs",
+          "url": "https://grafana.com/whats-new/2026-12-10-introducing-grafana-o11y-1-flash--an-open-weight-model-for-observability/",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "storyKey": "amd-kria-ai-robotics-plataforma-pedidos-diciembre-2026",
+      "category": "Hardware",
+      "title": "AMD abre los pedidos de su plataforma Kria para desarrollar robots",
+      "sentences": [
+        "AMD ya acepta pedidos de Kria AI Robotics Developer Platform, un kit para desarrollar y probar sistemas robóticos.",
+        "Combina un procesador Ryzen AI Embedded X199, 128 GB de memoria unificada y una tarjeta con conexiones para cámaras y sensores.",
+        "El paquete de software de AMD se apoya en ROCm y ROS 2 e incluye herramientas de simulación y ejemplos.",
+        "La plataforma está pensada para ensayar en el mismo equipo tareas de percepción y de control del robot."
+      ],
+      "sources": [
+        {
+          "name": "AMD",
+          "url": "https://www.amd.com/en/blogs/2026/order-the-amd-kria-ai-robotics-developer-platform-now.html",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "storyKey": "time-dario-amodei-persona-ano-2026",
+      "category": "Empresas",
+      "title": "TIME elige al fundador de Anthropic como Persona del Año",
+      "sentences": [
+        "TIME ha elegido a Dario Amodei, cofundador y consejero delegado de Anthropic, como Persona del Año 2026.",
+        "La revista destaca su papel en el avance de los modelos de inteligencia artificial y en el debate sobre sus riesgos.",
+        "El perfil repasa su paso por Google y OpenAI antes de fundar la compañía que desarrolla Claude.",
+        "La elección distingue la influencia de Amodei en el sector, no el rendimiento de una versión concreta de Claude."
+      ],
+      "sources": [
+        {
+          "name": "RTVE",
+          "url": "https://stories.rtve.es/noticias/newstory/stories/la-revista-time-ha-elegido-a-dario-amodei-cofundador-y-consejero-delegado-de-anthropic-como-persona-del-ano-2026",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "name": "TIME",
+          "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "storyKey": "adobe-resultados-cuarto-trimestre-fiscal-2026",
+      "category": "Empresas",
+      "title": "Adobe cierra el ejercicio con un trimestre récord de ingresos",
+      "sentences": [
+        "Adobe facturó 6.870 millones de dólares en su cuarto trimestre fiscal, un 11 % más que un año antes.",
+        "Las suscripciones para profesionales creativos y de marketing aportaron 4.700 millones de dólares en ese trimestre.",
+        "La facturación de todo el ejercicio alcanzó 26.640 millones de dólares.",
+        "La facturación anual aumentó un 12 % respecto al ejercicio anterior, o un 11 % sin contar el efecto del tipo de cambio."
+      ],
+      "sources": [
+        {
+          "name": "Adobe (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "name": "MarketScreener España",
+          "url": "https://es.marketscreener.com/noticias/adobe-presenta-sus-resultados-del-cuarto-trimestre-y-del-ejercicio-completo-cerrado-el-27-de-noviemb-ce7850dbdc88f52d",
+          "publishedAt": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "storyKey": "kodak-vuelve-a-fabricar-microfilm-diciembre-2026",
+      "category": "Tecnología",
+      "title": "Kodak recupera el microfilm como copia de seguridad sin conexión",
+      "sentences": [
+        "Kodak volverá a fabricar microfilm para bibliotecas, administraciones y otras organizaciones que necesitan conservar documentos durante mucho tiempo.",
+        "La idea es mantener una copia física, ajena a la red, sin renunciar a buscar y consultar el archivo digital.",
+        "Kodak estima una vida útil de 500 años si la película se procesa y almacena según las normas de conservación.",
+        "La nueva gama se distribuirá a partir de 2027 a través de Genus, sin una fecha concreta de venta anunciada."
+      ],
+      "sources": [
+        {
+          "name": "Portaltic",
+          "url": "https://www.europapress.es/portaltic/gadgets/noticia-kodak-vuelve-fabricar-microfilmes-proteger-archivos-digitales-ciberataques-20261211105205.html",
+          "publishedAt": "2026-12-11"
+        }
+      ]
+    }
+  ]
+}
