@@ -114,6 +114,21 @@ test('ambiguous FCM errors never cause an automatic duplicate',async()=>{
  const db=memoryStore();let sends=0;const args={db,tokenDoc,date:'2026-11-01',articles:5,messaging:{send:async()=>{sends++;throw {code:'messaging/server-unavailable'};}}};
  assert.equal(await deliverOnce(args),'uncertain');assert.equal(await deliverOnce(args),'uncertain');assert.equal(sends,1);
 });
+test('daily notifications include the edition events alongside the personalized news count',async()=>{
+ const date='2026-11-01';
+ const messages=[];
+ const args={db:memoryStore(),tokenDoc,date,articles:2,eventCount:1,messaging:{send:async message=>messages.push(message.data)}};
+ assert.equal(await deliverOnce(args),'accepted');
+ assert.equal(await deliverOnce(args),'skipped');
+ assert.deepEqual(messages,[{title:'Ya tienes las noticias de hoy',body:'2 noticias resumidas en español. 1 evento en la agenda.',date}]);
+});
+test('daily notifications can announce events when the user has no matching news',async()=>{
+ const date='2026-11-01';
+ const messages=[];
+ const result=await deliverOnce({db:memoryStore(),tokenDoc,date,articles:0,eventCount:2,messaging:{send:async message=>messages.push(message.data)}});
+ assert.equal(result,'accepted');
+ assert.deepEqual(messages,[{title:'Ya tienes eventos en la agenda',body:'2 eventos en la agenda.',date}]);
+});
 test('Firestore rules allow exactly the canonical category catalog',async()=>{
  const [rules,catalogFile]=await Promise.all([
   readFile(new URL('../firestore.rules',import.meta.url),'utf8'),
