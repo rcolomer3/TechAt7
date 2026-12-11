@@ -531,22 +531,25 @@ main{max-width:1300px;margin:auto;padding:52px 48px 60px}.heading {
 
 .news-headline {
  display:grid;
- grid-template-columns:minmax(0,1fr) auto;
- align-items:center;
- gap:12px;
+ grid-template-columns:minmax(0,1fr) clamp(84px,38%,140px);
+ align-items:start;
+ gap:clamp(10px,2.5vw,16px);
  margin:14px 0 16px;
 }
 .news-card .news-headline h3 {
  margin:0;
  text-align:start;
  text-align-last:auto;
+ overflow-wrap:anywhere;
 }
 .news-headline img {
- width:clamp(56px,18vw,88px);
+ display:block;
+ width:100%;
  height:auto;
- aspect-ratio:1;
+ aspect-ratio:5/4;
  object-fit:cover;
- border-radius:12px;
+ border:1px solid var(--border);
+ border-radius:14px;
  background:var(--surface-soft);
 }
 
