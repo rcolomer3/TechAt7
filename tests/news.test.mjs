@@ -4,7 +4,7 @@ import {readFile} from 'node:fs/promises';
 import ts from 'typescript';
 const source=await readFile(new URL('../src/news.ts',import.meta.url),'utf8');
 const {outputText}=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}});
-const {newsDigests,brief,searchable,limitPerEdition,latestEditionDate,latestEditionKey,uniqueArticles,digestKey}=await import('data:text/javascript;base64,'+Buffer.from(outputText).toString('base64'));
+const {newsDigests,editionEvents,brief,searchable,limitPerEdition,latestEditionDate,latestEditionKey,uniqueArticles,digestKey}=await import('data:text/javascript;base64,'+Buffer.from(outputText).toString('base64'));
 const digests=['2026-11-02','2026-11-03','2026-10-31','2026-11-01'].map(date=>({date}));
 test('archive excludes today and future and defaults to all past dates newest first',()=>{
  assert.deepEqual(newsDigests(digests,'2026-11-02','Anteriores').map(d=>d.date),['2026-11-01','2026-10-31']);
@@ -16,6 +16,20 @@ test('today never falls back to yesterday; explore excludes future editions',()=
  assert.equal(newsDigests(digests,'2026-11-04','Hoy').length,0);
  assert.deepEqual(newsDigests(digests,'2026-11-02','Hoy').map(d=>d.date),['2026-11-02']);
  assert.equal(newsDigests(digests,'2026-11-02','Explorar').length,3);
+});
+test('today shows confirmed events from its own published editions in date order',()=>{
+ const today='2026-12-11';
+ const event=(eventKey,date,confirmed=true)=>({eventKey,date,confirmed,title:eventKey});
+ const edition=(date,events,status='published')=>({date,events,status});
+ assert.deepEqual(editionEvents([
+  edition('2026-12-10',[event('Solo ayer','2026-12-16')]),
+  edition(today,[event('Tercero','2027-01-03'),event('Segundo','2026-12-29'),event('Caducado','2026-12-10'),event('Sin confirmar','2026-12-12',false)]),
+  edition(today,[event('Primero',today),event('Segundo','2026-12-16')]),
+  edition(today,[event('Borrador','2026-12-14')],'ready'),
+ ],today).map(item=>[item.eventKey,item.date]),[
+  ['Primero',today],['Segundo','2026-12-16'],['Tercero','2027-01-03'],
+ ]);
+ assert.deepEqual(editionEvents([edition(today)],today),[]);
 });
 test('brief uses a complete first sentence and caps very long sentences',()=>{
  assert.equal(brief('Una noticia breve. Más contexto para ampliar.'),'Una noticia breve.');
