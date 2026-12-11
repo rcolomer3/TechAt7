@@ -9,7 +9,7 @@ import {useAppearance,AppearanceSettings} from './appearance';
 import {AccountSettings} from './account-settings';
 import {formatDateES,formatEditionDateES,formatPublicationTimeES} from './date-format';
 import {NotificationSettings} from './notifications';
-import {newsDigests,brief,searchable,limitPerEdition,latestEditionKey,latestEditionDate,uniqueArticles} from './news';
+import {newsDigests,editionEvents,brief,searchable,limitPerEdition,latestEditionKey,latestEditionDate,uniqueArticles} from './news';
 import {useSavedNews,savedKey,type SavedArticle} from './saved-news';
 import {useRadarPreferences} from './preferences';
 import {CategorySettings} from './category-settings';
@@ -175,7 +175,8 @@ function App(){
   }
  }
  useEffect(()=>{const contentReady=tab==='Guardadas'?saved.ready&&!saved.error:!loading&&!error;if(reading.ready&&contentReady&&!categories.includes(filter))reading.update({filter:'Todas'});},[reading.ready,tab,saved.ready,saved.error,loading,error,filter,categories.join('\u0000')]);
- const upcoming=data.events.filter(e=>e.confirmed&&e.date>=madridDate());
+ const upcoming=data.events.filter(e=>e.confirmed&&e.date>=today);
+ const eventsToday=tab==='Hoy'?editionEvents(visible,today):[];
  const changeTab=(t:typeof tabs[number])=>{
   if(t!==tab)setFiltersOpen(false);
   reading.update({tab:t,date:'',filter:'Todas'});
@@ -267,6 +268,21 @@ function App(){
    return <button type="button" aria-pressed={selected} className={selected?'chosen':''} key={category} onClick={()=>selectCategory(category)}>{category}</button>;
   })}{tab!=='Guardadas'&&<button type="button" className="filter-manage" aria-label="Elegir categorías que quiero leer" onClick={()=>changeTab('Ajustes')}><Icon name="settings"/><span>Categorías</span></button>}</div></div>}
  </>}</div>
+ {eventsToday.length>0&&<section className="edition-events" aria-labelledby="edition-events-heading">
+  <div className="edition-events-icon"><Icon name="calendar"/></div>
+  <div>
+   <h3 id="edition-events-heading">{eventsToday.length===1?'Nuevo en Eventos':'Nuevos en Eventos'}</h3>
+   <ul>
+    {eventsToday.slice(0,2).map(event=><li key={event.eventKey}>
+     <strong>{event.title}</strong>
+     <time dateTime={event.date}>{formatEditionDateES(event.date)}</time>
+    </li>)}
+   </ul>
+   <button type="button" onClick={()=>changeTab('Eventos')}>
+    {eventsToday.length>2?`Ver los ${eventsToday.length} eventos`:'Ver eventos'} <span aria-hidden="true">›</span>
+   </button>
+  </div>
+ </section>}
  {tab==='Ajustes'?<div className="settings-layout"><AppearanceSettings value={appearance} onChange={setAppearance}/><CategorySettings selected={categoryPrefs.categories} onToggle={categoryPrefs.toggle} onSetCategories={categoryPrefs.setCategories} dailyLimit={categoryPrefs.dailyLimit} onDailyLimit={categoryPrefs.setDailyLimit} saving={categoryPrefs.saving} error={categoryPrefs.error} cloud={configured}/><section className="settings-panel">
  <h2>Historial de noticias</h2>
  <label className="daily-limit">

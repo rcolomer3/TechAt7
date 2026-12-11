@@ -1,9 +1,18 @@
-import type {Digest} from './models';
+import type {Digest,DigestEvent} from './models';
 export function newsDigests(digests:Digest[], today:string, tab:string, date='') {
  const available=digests.filter(d=>d.date<=today).sort((a,b)=>b.date.localeCompare(a.date)||Number(!!a.extra)-Number(!!b.extra));
  if(tab==='Hoy')return available.filter(d=>d.date===today);
  if(tab==='Anteriores')return available.filter(d=>d.date<today&&(!date||d.date===date));
  return available;
+}
+export function editionEvents(editions:Digest[],today:string):DigestEvent[]{
+ const byKey=new Map<string,DigestEvent>();
+ for(const edition of editions){
+  if(edition.date!==today||edition.status!=='published')continue;
+  for(const event of edition.events??[])byKey.set(event.eventKey,event);
+ }
+ return [...byKey.values()].filter(event=>event.confirmed&&event.date>=today)
+  .sort((a,b)=>a.date.localeCompare(b.date)||a.title.localeCompare(b.title,'es'));
 }
 export function brief(summary:string){
  const text=summary.trim();
