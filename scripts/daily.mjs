@@ -122,9 +122,9 @@ async function publish({date,archive,prepare,optional,extra},report){
   for(const tokenDoc of tokens.docs){
    const uid=tokenDoc.ref.parent.parent?.id;
    const count=selections.get(uid);
-   if(count===0)continue;
+   if(count===0&&!events.length)continue;
    // A missing preference document keeps the legacy shared edition available.
-   const result=await deliverOnce({db,messaging,tokenDoc,date,articles:count??edition.articles.length});
+   const result=await deliverOnce({db,messaging,tokenDoc,date,articles:count??edition.articles.length,eventCount:events.length});
    report.notifications[result]++;
   }
   if(report.notifications.uncertain)throw new Error('Resultado incierto de un envío; no se reintenta automáticamente para evitar duplicados.');

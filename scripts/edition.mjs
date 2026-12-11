@@ -123,7 +123,7 @@ export function rejectRepeats(articles,previous){
 export function editionHash({date,articles,events}){
  return hash(JSON.stringify({date,articles,...(events?.length?{events}:{})}));
 }
-export async function deliverOnce({db,messaging,tokenDoc,date,articles}){
+export async function deliverOnce({db,messaging,tokenDoc,date,articles,eventCount=0}){
  const delivery=db.doc(`deliveries/${date}-${hash(tokenDoc.ref.path)}`);
  // Backwards compatibility with the former scheduled/manual split.
  if((await db.doc(`deliveries/${date}-scheduled-${hash(tokenDoc.ref.path)}`).get()).exists)return 'skipped';
@@ -136,8 +136,19 @@ export async function deliverOnce({db,messaging,tokenDoc,date,articles}){
   return 'uncertain';
  }
  try{
-  const countText=articles===1?'1 noticia resumida':`${articles} noticias resumidas`;
-  await messaging.send({token:tokenDoc.data().token,data:{title:'Ya tienes las noticias de hoy',body:`${countText} en español. Abre la edición.`,date},webpush:{headers:{TTL:'86400',Urgency:'normal'}}});
+  const title=articles===0?'Ya tienes eventos en la agenda':'Ya tienes las noticias de hoy';
+  const body=[];
+  if(articles>0){
+   const news=articles===1?'1 noticia resumida':`${articles} noticias resumidas`;
+   body.push(`${news} en español.`);
+  }
+  if(eventCount>0){
+   const events=eventCount===1?'1 evento':`${eventCount} eventos`;
+   body.push(`${events} en la agenda.`);
+  }else{
+   body.push('Abre la edición.');
+  }
+  await messaging.send({token:tokenDoc.data().token,data:{title,body:body.join(' '),date},webpush:{headers:{TTL:'86400',Urgency:'normal'}}});
  }catch(error){
   const invalid=['messaging/registration-token-not-registered','messaging/invalid-registration-token'].includes(error.code);
   await delivery.set({state:invalid?'invalid':'uncertain',code:error.code||'transport-error'},{merge:true});
