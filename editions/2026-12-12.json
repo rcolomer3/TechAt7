@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "openai-gpt-63-astra-audio-video-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "GPT-6.3 Astra analiza imagen y sonido de un mismo vídeo",
+      "sentences": [
+        "OpenAI ha anunciado GPT-6.3 Astra para tareas complejas de programación, análisis e investigación.",
+        "El modelo puede relacionar lo que se ve con lo que se oye en un vídeo, sin depender solo de una transcripción.",
+        "OpenAI está desplegando la comprensión de audio y vídeo en ChatGPT y Codex, además de ofrecer el modelo en la API.",
+        "La compañía también anuncia un aumento del límite de uso en ChatGPT para los planes Plus, Pro y Business respecto a GPT-6.2 Astra."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/es-419/index/introducing-gpt-6-3-astra/",
+          "publishedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "storyKey": "godot-48-estable-diciembre-2026",
+      "category": "Desarrollo",
+      "title": "Godot 4.8 estable añade soporte para XREAL Aura",
+      "sentences": [
+        "Godot ha publicado la versión estable 4.8 de su motor libre para videojuegos en dos y tres dimensiones.",
+        "La versión añade soporte para XREAL Aura y permite crear aplicaciones tanto en paneles como en espacios tridimensionales.",
+        "El editor de realidad extendida se puede usar para desarrollar y desplegar proyectos directamente en el dispositivo.",
+        "El proyecto ofrece descargas para Windows, macOS y Linux, con ediciones separadas para quienes usan C#.",
+        "Captura del editor: Juan Linietsky, Ariel Manzur y la comunidad de Godot (CC BY 3.0, https://creativecommons.org/licenses/by/3.0/)."
+      ],
+      "sources": [
+        {
+          "name": "Godot Engine",
+          "url": "https://godotengine.org/releases/4.8/",
+          "publishedAt": "2026-12-10"
+        }
+      ],
+      "image": {
+        "url": "https://docs.godotengine.org/en/4.8/_images/editor_intro_3d_viewport.webp",
+        "alt": "Vista en perspectiva de la cuadrícula y los tres ejes del editor 3D de Godot"
+      }
+    },
+    {
+      "storyKey": "cloudflare-dns-1111-retirada-belgica-2027",
+      "category": "Web y privacidad",
+      "title": "Cloudflare dejará de ofrecer su DNS público en Bélgica",
+      "sentences": [
+        "Cloudflare dejará de ofrecer su resolvedor DNS público 1.1.1.1 en Bélgica el 2 de enero de 2027, tras una orden judicial.",
+        "El servicio traduce los dominios que escribimos en el navegador en direcciones que pueden usar los equipos para conectarse.",
+        "Las consultas desde direcciones IP identificadas como belgas devolverán un error en lugar de una respuesta válida.",
+        "El cambio afecta al resolvedor público en Bélgica y no supone el cierre mundial de 1.1.1.1."
+      ],
+      "sources": [
+        {
+          "name": "RedesZone",
+          "url": "https://www.redeszone.net/noticias/seguridad/cloudflare-dns-1111-belgica-cierre-2027/",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "name": "Cloudflare",
+          "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "storyKey": "github-cierre-investigacion-incidente-mayo-diciembre-2026",
+      "category": "Seguridad",
+      "title": "GitHub confirma que su incidente de mayo incluyó datos de algunos clientes",
+      "sentences": [
+        "GitHub ha cerrado una revisión externa de la intrusión de mayo y eleva a unos 4.300 el número de repositorios internos copiados.",
+        "Según la empresa, algunos de esos repositorios contenían información facilitada por clientes, principalmente datos operativos y de contacto.",
+        "GitHub dice que los repositorios de los clientes no se vieron comprometidos y que avisó directamente a las empresas afectadas.",
+        "La compañía afirma que la mayoría de sus clientes no necesita tomar medidas adicionales."
+      ],
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "storyKey": "adobe-conector-muse-edicion-documentos-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "Adobe añade herramientas de imagen y PDF al asistente Muse",
+      "sentences": [
+        "Adobe ha lanzado un conector para que Muse, el asistente de Meta, pueda utilizar funciones de Photoshop, Lightroom, Express y Acrobat.",
+        "Entre los usos que muestra la compañía están preparar imágenes para redes sociales y convertir documentos en PDF con texto buscable.",
+        "Adobe también cita nuevas opciones de edición interactiva en Claude y un conector para Microsoft Copilot.",
+        "El asistente puede preparar un primer resultado que después se puede afinar en las aplicaciones de Adobe."
+      ],
+      "sources": [
+        {
+          "name": "Adobe",
+          "url": "https://blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "storyKey": "gemini-plugins-productividad-viajes-negocios-diciembre-2026",
+      "category": "Google",
+      "title": "Gemini agrupa herramientas en paquetes para viajes, trabajo y negocios",
+      "sentences": [
+        "Google ha añadido a la aplicación de Gemini tres paquetes que reúnen aplicaciones conectadas y habilidades según el tipo de tarea.",
+        "El de productividad puede preparar un resumen de reuniones, tareas y correos pendientes, mientras que el de viajes ayuda a preparar itinerarios.",
+        "El de negocios está orientado a pequeñas empresas y propone tareas como revisar resultados o preparar reuniones con clientes.",
+        "Los paquetes se activan de forma voluntaria desde la cuenta y se pueden invocar con una mención en el chat."
+      ],
+      "sources": [
+        {
+          "name": "Google Workspace",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "storyKey": "witcher-4-trailer-reparto-gaga-diciembre-2026",
+      "category": "Videojuegos",
+      "title": "El nuevo tráiler de The Witcher 4 confirma a Lady Gaga en el reparto",
+      "sentences": [
+        "CD Projekt Red ha estrenado un tráiler cinemático de The Witcher 4 en The Game Awards, centrado en la aventura de Ciri.",
+        "Lady Gaga interpreta a Aurelia Vanderhoff, la gobernadora de Cintra, y comparte reparto con Matthew Lewis y Travis Fimmel.",
+        "El estudio ha abierto las listas de deseos para consolas y PC, incluida la tienda Battle.net.",
+        "El lanzamiento está previsto para 2028 y todavía no tiene un día concreto anunciado."
+      ],
+      "sources": [
+        {
+          "name": "EFE",
+          "url": "https://efe.com/ciencia-y-tecnologia/2026-12-11/lady-gaga-videojuego-the-witcher-4-previsto-2028/",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "name": "CD Projekt Red",
+          "url": "https://www.cdprojekt.com/en/media/news/lady-gaga-matthew-lewis-and-travis-fimmel-join-the-witcher-4-cinematic-trailer-revealed-at-the-game-awards/",
+          "publishedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "storyKey": "kde-gear-2612-regalos-invierno-diciembre-2026",
+      "category": "Open source",
+      "title": "KDE Gear 26.12 renueva las aplicaciones del escritorio",
+      "sentences": [
+        "La comunidad KDE ha publicado Gear 26.12, la última actualización importante del año de su colección de aplicaciones.",
+        "Dolphin, el gestor de archivos, recupera una vista en columnas para recorrer carpetas sin perder de vista los niveles anteriores.",
+        "La publicación agrupa novedades de varias aplicaciones y no equivale a una nueva versión del escritorio Plasma.",
+        "La disponibilidad para cada usuario depende de cuándo incorpore los paquetes su distribución de Linux."
+      ],
+      "sources": [
+        {
+          "name": "KDE Blog",
+          "url": "https://www.kdeblog.com/lanzado-kde-gear-26-12-edicion-regalos-de-invierno.html",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "name": "Linuxiac",
+          "url": "https://linuxiac.com/kde-gear-26-12-app-suite-debuts-with-major-file-management-improvements/",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "storyKey": "f5-big-ip-apm-ai-parches-diciembre-2026",
+      "category": "Seguridad",
+      "title": "F5 pide actualizar BIG-IP APM y sus herramientas de seguridad de IA",
+      "sentences": [
+        "F5 ha advertido de fallos que han sido explotados en BIG-IP APM y en sus productos AI Guardrails y AI Red Team.",
+        "La compañía ha publicado actualizaciones o instrucciones de mitigación según el producto y la versión instalada.",
+        "Los responsables de esos sistemas deberían comprobar qué equipos están afectados y priorizar el parche indicado por el fabricante.",
+        "El aviso se refiere a productos concretos y no implica que toda instalación de F5 esté afectada."
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+          "publishedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "storyKey": "nvidia-vera-rubin-alquiler-exterior-diciembre-2026",
+      "category": "Hardware",
+      "title": "Nvidia plantea alquilar sus chips Vera Rubin fuera de Estados Unidos",
+      "sentences": [
+        "Jensen Huang anunció que Nvidia ofrecería sus últimos chips Vera Rubin a proveedores de nube de otros países mediante acuerdos de alquiler, según Reuters.",
+        "El plan incluye inspecciones físicas y tecnología para verificar la identidad y la ubicación del hardware.",
+        "El propósito declarado es reducir el riesgo de que los equipos se desvíen a destinos sujetos a restricciones de exportación.",
+        "La empresa asumiría más riesgo si el hardware pierde valor, al conservar su propiedad durante el alquiler."
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/",
+          "publishedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "storyKey": "amazon-neptune-memory-agentes-diciembre-2026",
+      "category": "Cloud",
+      "title": "AWS publica NeptuneMemory para compartir contexto entre agentes",
+      "sentences": [
+        "AWS ha lanzado NeptuneMemory, una herramienta de código abierto para conservar contexto de trabajo entre distintas sesiones de un agente.",
+        "Guarda decisiones y sus motivos en una base de datos de relaciones de Amazon Neptune Analytics que puede consultar un equipo.",
+        "La conexión usa el protocolo MCP y es compatible con herramientas como Codex, Claude Code y Kiro CLI.",
+        "El código tiene licencia Apache 2.0 y AWS cobra por los recursos de Neptune Analytics que se utilicen."
+      ],
+      "sources": [
+        {
+          "name": "AWS",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    }
+  ]
+}
