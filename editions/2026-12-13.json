@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-13",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "hm-hospitales-filtracion-datos-pacientes-diciembre-2026",
+      "category": "Seguridad",
+      "title": "HM Hospitales alerta a sus pacientes de una filtración de datos",
+      "sentences": [
+        "El grupo ha comunicado que se publicó en internet información personal y sanitaria de pacientes sin autorización.",
+        "Los datos descritos en el aviso incluyen documentos de identidad, información de contacto y datos de la historia clínica.",
+        "HM Hospitales afirma que tuvo constancia del incidente el 4 de diciembre y que sigue investigando su alcance.",
+        "Si recibes una petición inesperada de información o dinero en nombre del grupo, comprueba su autenticidad por los canales oficiales."
+      ],
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/economia/20261213/11707295/hm-hospitales-alerta-filtracion-datos-personales-salud-pacientes.html",
+          "publishedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "storyKey": "threads-friends-publicaciones-grupo-diciembre-2026",
+      "category": "Redes sociales",
+      "title": "Threads permite publicar solo para un grupo de amigos",
+      "sentences": [
+        "Meta ha anunciado una lista de amigos en Threads que permite limitar quién puede ver determinadas publicaciones.",
+        "La lista puede incluir hasta 50 personas, y ellas pueden ver las reacciones y las respuestas de esas publicaciones.",
+        "Puedes elegir esa audiencia para una publicación sin cambiar la visibilidad de las demás.",
+        "Es una forma de compartir con un círculo pequeño, no un sustituto de un mensaje privado cifrado."
+      ],
+      "sources": [
+        {
+          "name": "Kernel News",
+          "url": "https://kernel-news.com/tecnologia/threads-anuncia-friends-para-limitar-publicaciones-a-50-personas/",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+          "publishedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "storyKey": "the-duskbloods-fecha-switch-2-marzo-2027",
+      "category": "Videojuegos",
+      "title": "The Duskbloods llegará a Nintendo Switch 2 el 18 de marzo",
+      "sentences": [
+        "FromSoftware ha fijado para el 18 de marzo de 2027 el estreno mundial de su nuevo juego, exclusivo de Nintendo Switch 2.",
+        "El título apuesta por partidas multijugador en línea de hasta ocho personas y requerirá una suscripción a Nintendo Switch Online para jugar en línea.",
+        "Nintendo también ha anunciado una edición limitada de la consola con mandos rojos y motivos del juego.",
+        "La edición física se distribuirá como tarjeta llave, por lo que habrá que descargar el juego antes de estrenarlo."
+      ],
+      "sources": [
+        {
+          "name": "Vandal",
+          "url": "https://vandal.elespanol.com/noticia/2026345039/the-duskbloods-presenta-su-espectacular-edicion-coleccionista-con-figura-libro-de-arte-y-banda-sonora-en-vinilo/",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "name": "FromSoftware",
+          "url": "https://www.fromsoftware.jp/ww/pressrelease/20261211_theduskbloods_releasedate.html",
+          "publishedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "storyKey": "nasa-roman-insercion-orbital-l2-diciembre-2026",
+      "category": "Ciencia",
+      "title": "El telescopio Roman ya está en su órbita de trabajo",
+      "sentences": [
+        "La NASA confirmó que el telescopio espacial Nancy Grace Roman alcanzó su órbita operativa alrededor del punto de Lagrange L2 el 8 de diciembre.",
+        "Una maniobra de seis segundos bastó para completar la inserción y consumió menos de un kilogramo de combustible.",
+        "Desde allí, Roman podrá observar grandes zonas del cielo con menos interferencia térmica y necesitará ajustes pequeños para mantener la órbita.",
+        "La agencia prevé iniciar las operaciones científicas completas a más tardar el 1 de enero de 2027.",
+        "Crédito de la ilustración: NASA, Goddard Space Flight Center y Conceptual Image Lab."
+      ],
+      "sources": [
+        {
+          "name": "NASA Science",
+          "url": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
+          "publishedAt": "2026-12-11"
+        }
+      ],
+      "image": {
+        "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/spacecraft-illustrations/Roman2025_360Spin_Still.jpg",
+        "alt": "Ilustración del telescopio espacial Nancy Grace Roman"
+      }
+    },
+    {
+      "storyKey": "comision-europea-reto-ia-ciberseguridad-diciembre-2026",
+      "category": "Seguridad",
+      "title": "Bruselas destina 15 millones a un reto de ciberseguridad con IA",
+      "sentences": [
+        "La Comisión Europea ha lanzado un concurso para desarrollar herramientas que ayuden a corregir vulnerabilidades con inteligencia artificial.",
+        "El programa Europa Digital prevé 15 millones de euros para apoyar la iniciativa.",
+        "Mistral AI, el Instituto Austriaco de Tecnología y el instituto sueco KTH forman parte del consorcio organizador.",
+        "La competición valorará que las soluciones puedan pasar de las pruebas técnicas a un uso operativo."
+      ],
+      "sources": [
+        {
+          "name": "Comisión Europea",
+          "url": "https://digital-strategy.ec.europa.eu/es/news/commission-launches-challenge-ai-powered-cybersecurity",
+          "publishedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "storyKey": "california-orden-ia-apagado-emergencia-diciembre-2026",
+      "category": "Regulación",
+      "title": "California prepara un protocolo de apagado de emergencia para sistemas de IA",
+      "sentences": [
+        "Gavin Newsom ha firmado una orden que encarga a las agencias de California preparar medidas de seguridad para los sistemas de IA más avanzados.",
+        "Entre ellas figuran protocolos de apagado de emergencia y propuestas de evaluación por entidades independientes.",
+        "La orden pide estudiar límites a los sistemas capaces de crear versiones más potentes de sí mismos.",
+        "El trabajo servirá para preparar legislación: la orden no equivale por sí sola a una obligación general de apagar modelos."
+      ],
+      "sources": [
+        {
+          "name": "Gobierno de California",
+          "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+          "publishedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "storyKey": "posthog-filtracion-claves-servicios-ia-diciembre-2026",
+      "category": "Seguridad",
+      "title": "PostHog confirma la exposición de 329 claves de proveedores de IA",
+      "sentences": [
+        "La plataforma de analítica PostHog informó de un acceso no autorizado a sus sistemas internos entre el 6 y el 8 de diciembre.",
+        "La empresa cifra en 329 las claves de proveedores externos de IA expuestas tras haberse enviado sin ocultar a la plataforma.",
+        "PostHog dice que ha contactado con los proveedores para revocar las claves identificadas y ha escrito a los clientes afectados.",
+        "Quienes reciban un aviso sobre claves guardadas en los ajustes de observabilidad deben sustituirlas desde el proveedor correspondiente."
+      ],
+      "sources": [
+        {
+          "name": "PostHog",
+          "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+          "publishedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "storyKey": "firefox-profiler-pantallas-estrechas-diciembre-2026",
+      "category": "Desarrollo",
+      "title": "Firefox Profiler adapta su visor a pantallas estrechas",
+      "sentences": [
+        "Mozilla ha actualizado Firefox Profiler, su herramienta web para examinar el rendimiento de Firefox y de las páginas que ejecuta.",
+        "El visor se ajusta mejor a pantallas estrechas y acepta controles táctiles en los gráficos y en la selección de la línea temporal.",
+        "Las vistas de código formateado indican ahora dónde estaba cada línea en el archivo original.",
+        "Al compartir un perfil, el usuario puede decidir si incluye el código fuente, una opción que conviene revisar antes de enviarlo."
+      ],
+      "sources": [
+        {
+          "name": "Mozilla",
+          "url": "https://discourse.mozilla.org/t/firefox-profiler-deployment-december-11-2026/150740",
+          "publishedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "storyKey": "google-informe-fraude-ia-diciembre-2026",
+      "category": "Google",
+      "title": "Google advierte de timos con voces clonadas y falsos teléfonos de atención",
+      "sentences": [
+        "El informe de fraude de diciembre de Google identifica estafas que combinan mensajes de empresas falsas, números de asistencia fraudulentos y llamadas con voces clonadas.",
+        "La compañía advierte de que algunos números falsos se difunden en documentos que pueden aparecer al buscar ayuda para un viaje o una compra.",
+        "También señala el riesgo de escanear códigos QR de mensajes que se hacen pasar por bancos o empresas de reparto.",
+        "Ante una petición de datos o códigos de verificación, lo más seguro es abrir la web o la aplicación oficial por separado."
+      ],
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "name": "Google Australia",
+          "url": "https://blog.google/intl/en-au/company-news/outreach-initiatives/staying-ahead-of-ai-scams-this-summer/",
+          "publishedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "storyKey": "hyprlabs-roobot-presentacion-san-francisco-diciembre-2026",
+      "category": "Movilidad",
+      "title": "El cofundador de Zoox presenta un robot de reparto plegable",
+      "sentences": [
+        "Hyprlabs ha presentado en San Francisco Roobot, un robot de dos ruedas para repartir pedidos de restaurantes.",
+        "El vehículo está diseñado para moverse por calzadas, aceras e interiores y para superar bordillos.",
+        "Puede plegarse en una posición compacta para ocupar menos espacio al almacenarlo o cargarlo.",
+        "La empresa plantea cobrar al restaurante una comisión del 10 por ciento y no aplicar al cliente un recargo propio por el reparto."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+          "publishedAt": "2026-12-12T00:11:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "perseverance-recupera-radio-principal-diciembre-2026",
+      "category": "Ciencia",
+      "title": "Perseverance recupera su radio principal en Marte",
+      "sentences": [
+        "La NASA confirmó que el vehículo Perseverance volvió a utilizar normalmente su radio UHF principal tras completar comprobaciones adicionales.",
+        "El equipo ya había retomado parte de la actividad científica con la radio de respaldo operando a potencia limitada.",
+        "El regreso al enlace principal permite recuperar el volumen habitual de envío y recepción de datos.",
+        "La actualización llega después del fin de la misión Mars Odyssey, uno de los orbitadores que habían servido de enlace de comunicaciones."
+      ],
+      "sources": [
+        {
+          "name": "NASA Science",
+          "url": "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/",
+          "publishedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "storyKey": "cloudflare-renovacion-certificados-enero-2027",
+      "category": "Cloud",
+      "title": "Cloudflare renovará antes del 15 de enero sus certificados gestionados",
+      "sentences": [
+        "Cloudflare ha anunciado que volverá a emitir los certificados que administra para las conexiones entre los visitantes y su red antes del 15 de enero de 2027.",
+        "La medida anticipa cambios de confianza en Windows y en navegadores que dejarán de aceptar determinadas cadenas de certificación.",
+        "Los responsables de webs que usan los certificados gestionados por Cloudflare no tienen que hacer el cambio por su cuenta.",
+        "Quienes subieron un certificado propio deben comprobar si su cadena está afectada y si tendrán que sustituirlo antes del 23 de febrero."
+      ],
+      "sources": [
+        {
+          "name": "Cloudflare",
+          "url": "https://blog.cloudflare.com/pq-your-domain/",
+          "publishedAt": "2026-12-11"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventKey": "lanzamiento-the-duskbloods-switch-2",
+      "storyKey": "the-duskbloods-fecha-switch-2-marzo-2027",
+      "title": "Lanzamiento de The Duskbloods en Nintendo Switch 2",
+      "summary": "FromSoftware estrena su juego multijugador exclusivo de Nintendo Switch 2. Nintendo lanza el mismo día una edición limitada de la consola.",
+      "date": "2027-03-18",
+      "url": "https://www.fromsoftware.jp/ww/pressrelease/20261211_theduskbloods_releasedate.html",
+      "officialHost": "www.fromsoftware.jp",
+      "confirmed": true
+    }
+  ]
+}
