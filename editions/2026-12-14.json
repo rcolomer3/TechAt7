@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "gemini-agent-personal-chat-continuo-diciembre-2026",
+      "category": "Google",
+      "title": "El nuevo agente personal de Gemini empieza a desplegarse en cuatro países",
+      "sentences": [
+        "Google ha estrenado una pestaña Agente en Gemini que reúne los encargos y las conversaciones en un mismo hilo.",
+        "El asistente puede señalar correos urgentes y solapamientos del calendario, preparar borradores y ocuparse de recados en segundo plano.",
+        "El despliegue inicial es gratuito para usuarios elegibles de Estados Unidos, Canadá, Australia y Corea del Sur; España no figura en esa primera fase.",
+        "Por separado, las nuevas funciones de Gemini Live para el móvil empiezan a llegar donde el servicio ya está disponible."
+      ],
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "name": "Unite.AI en español",
+          "url": "https://www.unite.ai/es/google-begins-free-gemini-agent-rollout-in-four-countries/",
+          "publishedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "storyKey": "apple-watch-masimo-supremo-eeuu-recurso-diciembre-2026",
+      "category": "Apple",
+      "title": "El Supremo de EE. UU. no revisará el recurso de Apple por el Apple Watch",
+      "sentences": [
+        "El Tribunal Supremo estadounidense ha rechazado examinar el recurso de Apple en su disputa de patentes con Masimo por la medición del oxígeno en sangre.",
+        "La decisión deja intacto el fallo inferior que respaldó la orden de la Comisión de Comercio Internacional de Estados Unidos.",
+        "La orden afectó a las importaciones del Apple Watch Series 9 y Ultra 2 en 2023; la decisión de ahora no anuncia un nuevo veto.",
+        "Apple retiró inicialmente la función en los modelos afectados y después introdujo una versión modificada con autorización de las autoridades aduaneras estadounidenses.",
+        "Foto de FASTILY, recortada por Diego-fedora en Wikimedia Commons, sin cambios adicionales; licencia CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/."
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us-supreme-court-turns-down-apple-watch-import-ban-case-2026-12-14/",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "name": "Tribunal Supremo de Estados Unidos",
+          "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-316.html",
+          "publishedAt": "2026-12-14"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Apple_Watch_Series_9_%28cropped%29.jpg",
+        "alt": "Varios Apple Watch Series 9 con correas de colores en un expositor"
+      }
+    },
+    {
+      "storyKey": "vivo-s70-lanzamiento-china-diciembre-2026",
+      "category": "Android",
+      "title": "Vivo presenta en China el S70 y un modelo con batería de 8.000 mAh",
+      "sentences": [
+        "Vivo ha presentado en China dos móviles de la serie S70, con precios de partida de 3.399 y 3.999 yuanes.",
+        "El modelo superior combina el Snapdragon 8s de cuarta generación con una batería de 8.000 mAh de capacidad típica.",
+        "La marca ha puesto el foco en los retratos y las capturas con movimiento en 4K.",
+        "La presentación corresponde al mercado chino y no confirma precio ni disponibilidad en España."
+      ],
+      "sources": [
+        {
+          "name": "Sina Technology",
+          "url": "https://finance.sina.com.cn/tech/mobile/n/n/2026-12-14/doc-inkecisi2301769.shtml",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Vivo-launches-new-smartphone-with-8-000-mAh-battery-144-Hz-AMOLED-display-and-50-MP-selfie-camera.1478749.0.html",
+          "publishedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "storyKey": "onu-panel-riesgos-ia-derechos-infancia-diciembre-2026",
+      "category": "Regulación",
+      "title": "Un panel de la ONU identifica diez riesgos de la IA para la infancia",
+      "sentences": [
+        "El panel científico independiente sobre inteligencia artificial de Naciones Unidas ha publicado un informe sobre sus efectos en la infancia.",
+        "El documento señala diez riesgos, entre ellos la pérdida de privacidad, la exposición a contenidos dañinos y la dependencia emocional de asistentes que imitan a personas.",
+        "El análisis considera tanto a los niños que usan directamente estas herramientas como a quienes pueden verse afectados sin utilizarlas.",
+        "El panel contrasta la evidencia disponible con la Convención sobre los Derechos del Niño y advierte de que los riesgos no deben tratarse por separado."
+      ],
+      "sources": [
+        {
+          "name": "Naciones Unidas",
+          "url": "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-and-children",
+          "publishedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "storyKey": "atlas-copco-incidente-ciberseguridad-diciembre-2026",
+      "category": "Seguridad",
+      "title": "Atlas Copco desconecta aplicaciones tras detectar un incidente de seguridad",
+      "sentences": [
+        "El grupo industrial sueco Atlas Copco ha comunicado que investiga un incidente de ciberseguridad todavía activo.",
+        "Como medida de contención, está desconectando temporalmente aplicaciones accesibles desde internet.",
+        "La compañía dice que las pondrá de nuevo en línea de forma controlada cuando recupere su funcionamiento y verifique su integridad.",
+        "El comunicado inicial no detalla los sistemas concretos afectados ni confirma que se hayan filtrado datos."
+      ],
+      "sources": [
+        {
+          "name": "Atlas Copco Group",
+          "url": "https://www.atlascopcogroup.com/en/media/press-releases/2026/20261214-cyber",
+          "publishedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "storyKey": "doubao-nubia-retirada-control-apps-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "Doubao retira su función de controlar apps en dos móviles Nubia",
+      "sentences": [
+        "El equipo de Doubao anunció que desactivaría el agente integrado en el sistema del Nubia M153 y del NaviX Ultra.",
+        "El cambio elimina las funciones que permitían al asistente tocar botones y desplazarse por las aplicaciones en nombre del usuario.",
+        "Según la información publicada, la app Doubao y el asistente de voz siguen disponibles.",
+        "El aviso, que atribuye la retirada a un ajuste de funciones, remite a los compradores a los canales de atención de Nubia o de la tienda de ByteDance."
+      ],
+      "sources": [
+        {
+          "name": "TechNode",
+          "url": "https://technode.com/2026/12/14/bytedance-to-disable-app-control-features-on-doubao-ai-phones/",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "name": "Pandaily",
+          "url": "https://pandaily.com/doubao-phone-assistant-system-level-agent-service-offline-nubia",
+          "publishedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "storyKey": "linux-7-4-rc7-diciembre-2026",
+      "category": "Open source",
+      "title": "Linux publica la séptima versión de prueba del núcleo 7.4",
+      "sentences": [
+        "Linus Torvalds ha publicado Linux 7.4-rc7, una nueva versión candidata del núcleo y no la edición estable.",
+        "La lista de cambios incluye ajustes en el planificador y correcciones en distintos controladores.",
+        "Torvalds describió una semana de cambios reducidos y recomendó a los responsables de subsistemas no dejar trabajo pendiente para el final de diciembre.",
+        "La etiqueta de esta versión permite probar las correcciones antes de que llegue la edición estable."
+      ],
+      "sources": [
+        {
+          "name": "Linus Torvalds, vía LWN",
+          "url": "https://lwn.net/Articles/1113255/",
+          "publishedAt": "2026-12-13T22:29:21Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "databricks-opensharing-distribucion-global-beta-diciembre-2026",
+      "category": "Cloud",
+      "title": "Databricks prueba replicar los datos compartidos cerca de sus destinatarios",
+      "sentences": [
+        "Databricks ha incorporado a OpenSharing una función en beta para replicar conjuntos de datos compartidos en la región de cada destinatario.",
+        "Los destinatarios consultan una copia local en vez de leer siempre desde la región donde se encuentra el proveedor.",
+        "Según Databricks, así se evita que cada consulta del destinatario genere tráfico de salida entre regiones o nubes en origen.",
+        "La compañía distribuye las novedades por fases, por lo que la función puede tardar en aparecer en algunas cuentas."
+      ],
+      "sources": [
+        {
+          "name": "Databricks",
+          "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#replicate-shared-data-across-regions-and-clouds-with-opensharing-global-distribution-beta",
+          "publishedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "storyKey": "ampere-streaming-suscripciones-supera-tv-pago-diciembre-2026",
+      "category": "Audio y vídeo",
+      "title": "El streaming encamina su primer año por delante de la televisión de pago en suscripciones",
+      "sentences": [
+        "Ampere Analysis prevé que el vídeo por streaming genere 175.000 millones de dólares en suscripciones durante 2026.",
+        "La cifra supera los 164.000 millones que la misma consultora proyecta para la televisión de pago tradicional.",
+        "De cumplirse, sería la primera vez que el streaming supera a la televisión de pago con este criterio a escala global.",
+        "La previsión sube a 198.000 millones si se suma la publicidad en las plataformas; esa cantidad no forma parte de la comparación de suscripciones."
+      ],
+      "sources": [
+        {
+          "name": "Infobae",
+          "url": "https://www.infobae.com/entretenimiento/2026/12/14/el-streaming-supero-por-primera-vez-a-la-television-paga-en-ingresos-por-suscripciones-segun-un-estudio/",
+          "publishedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "storyKey": "windows-11-parche-diciembre-2026-fallo-instalacion-0x800f081f",
+      "category": "Microsoft",
+      "title": "Microsoft investiga un fallo de instalación del parche de diciembre de Windows 11",
+      "sentences": [
+        "Microsoft está investigando por qué algunos equipos con Windows 11 no consiguen instalar la actualización de seguridad de diciembre.",
+        "El fallo afecta a algunos equipos con la versión 24H2 o posterior y puede aparecer aunque Windows Update descargue el paquete correctamente.",
+        "La instalación de la actualización KB5135566 puede fallar cerca del final y mostrar el código 0x800f081f.",
+        "Este aviso se refiere a equipos que no completan la instalación, no a una retirada general de la actualización."
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+          "publishedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}
