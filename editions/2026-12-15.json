@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-15",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "apple-ios-27-3-lanzamiento-estable-diciembre-2026",
+      "category": "Apple",
+      "title": "Apple publica iOS 27.3 con una app Salud rediseñada",
+      "sentences": [
+        "Apple ya distribuye la versión definitiva de iOS 27.3 y las actualizaciones equivalentes de sus otros sistemas.",
+        "La app Salud incorpora una pestaña de información que reúne tendencias de descanso, ejercicio y otros indicadores, con resúmenes en dispositivos compatibles.",
+        "Apple amplía también la beta de Siri AI, pero en la Unión Europea sigue limitada a equipos compatibles con macOS y visionOS.",
+        "La actualización del iPhone está disponible en España, aunque eso no activa Siri AI en iOS en la Unión Europea."
+      ],
+      "sources": [
+        {
+          "name": "Xataka Móvil",
+          "url": "https://www.xatakamovil.com/apple/oficial-ios-27-3-novedades-mayores-actualizaciones-para-tu-iphone/amp",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "name": "Apple Newsroom",
+          "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "name": "Apple Newsroom",
+          "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
+          "publishedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "storyKey": "zte-nubia-neo-5-gt-special-edition-espana-diciembre-2026",
+      "category": "Android",
+      "title": "ZTE vende en España un móvil con ventilador y mando para jugar",
+      "sentences": [
+        "El nubia Neo 5 GT Special Edition llega a España a través de Vodafone con un precio recomendado de 499 euros para el conjunto con mando.",
+        "El teléfono lleva una pantalla AMOLED de 144 Hz, gatillos físicos y un sistema de refrigeración que combina líquido y un ventilador.",
+        "El mando nubia Gamepad 2 se conecta por USB-C y añade controles físicos para juegos compatibles.",
+        "La oferta se distingue por incluir el mando en el paquete, no solo por las prestaciones del teléfono."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press PortalTIC",
+          "url": "https://www.europapress.es/portaltic/videojuegos/noticia-zte-lanza-espana-nubia-neo-gt-special-edition-movil-gaming-refrigeracion-liquida-activa-pantalla-144hz-20261215105215.html",
+          "publishedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "storyKey": "esa-roma-aprueba-fondos-exploracion-espacial-diciembre-2026",
+      "category": "Ciencia",
+      "title": "La ESA aprueba 260 millones para preparar nuevas capacidades de exploración",
+      "sentences": [
+        "Los países miembros de la ESA han acordado en Roma reasignar 260 millones de euros para preparar proyectos de exploración.",
+        "Cien millones se dedicarán a estudios y tecnología para transportar astronautas con medios europeos, con Ariane 6 como referencia inicial.",
+        "Otros cien millones irán a proyectos robóticos lunares y sesenta a trabajos relacionados con dos módulos de servicio europeos de Artemis.",
+        "El acuerdo financia los primeros pasos y no aprueba todavía el desarrollo íntegro de un vehículo tripulado europeo.",
+        "Foto de la reunión ministerial en Roma: © ESA, publicada en la página oficial de IMM26."
+      ],
+      "sources": [
+        {
+          "name": "Agencia Espacial Europea",
+          "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
+          "publishedAt": "2026-12-15"
+        }
+      ],
+      "image": {
+        "url": "https://media.esa.int/global/public/common/image/2026/12/403126/image-thumb__403126__frame_card/103171.b794491a.webp",
+        "alt": "Delegaciones reunidas para la foto oficial de la reunión ministerial de la ESA en Roma"
+      }
+    },
+    {
+      "storyKey": "apple-mac-mini-ensamblaje-houston-diciembre-2026",
+      "category": "Apple",
+      "title": "Apple envía los primeros Mac mini ensamblados en Houston",
+      "sentences": [
+        "Apple ha empezado a enviar los primeros Mac mini cuyo ensamblaje final se ha realizado en su planta de Houston, Texas.",
+        "La compañía espera que esas unidades lleguen a clientes estadounidenses la semana siguiente al anuncio.",
+        "Los componentes siguen procediendo de distintos países, por lo que el anuncio se refiere al montaje final, no a una fabricación completamente local.",
+        "En las mismas instalaciones, Apple tiene un centro que imparte formación gratuita en procesos de fabricación avanzada."
+      ],
+      "sources": [
+        {
+          "name": "Apple Newsroom",
+          "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+          "publishedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "storyKey": "nyt-google-amplian-licencia-contenido-ia-diciembre-2026",
+      "category": "Empresas",
+      "title": "The New York Times amplía su acuerdo de contenidos con Google para productos de IA",
+      "sentences": [
+        "The New York Times Company ha anunciado una ampliación de su relación comercial con Google que incluye una licencia para usos de inteligencia artificial.",
+        "La licencia permite que determinados contenidos del grupo se utilicen en productos y servicios de IA de Google.",
+        "El anuncio se suma a los acuerdos con los que Google busca incorporar información de editores a sus herramientas.",
+        "La compañía editora no ha hecho públicas las condiciones económicas del acuerdo ampliado."
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/new-york-times-signs-expanded-ai-content-deal-with-google-2026-12-15/",
+          "publishedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "storyKey": "corea-del-sur-ia-para-todos-prueba-publica-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "Corea del Sur abre una prueba gratuita de un asistente de IA nacional",
+      "sentences": [
+        "Corea del Sur ha presentado un asistente de inteligencia artificial respaldado por su Gobierno y pensado como alternativa a los servicios extranjeros.",
+        "El proyecto, conocido como AI for All, reúne a empresas como SK Telecom, KT y Kakao.",
+        "La primera prueba pública está prevista del 15 al 30 de diciembre y no tiene coste para los participantes.",
+        "El ministerio utilizará ese periodo para recoger opiniones sobre la precisión, los sesgos y la seguridad del servicio."
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/",
+          "publishedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "storyKey": "cloudflare-convenio-capacidad-cpu-laboratorio-ia-diciembre-2026",
+      "category": "Cloud",
+      "title": "Cloudflare firma un acuerdo de más de 8.600 millones de dólares para infraestructura de IA",
+      "sentences": [
+        "Cloudflare ha anunciado un acuerdo de siete años con una empresa estadounidense de inteligencia artificial cuyo nombre no ha revelado.",
+        "La mayor parte del importe corresponde a capacidad de cálculo dedicada con procesadores de propósito general.",
+        "El resto cubre productos y servicios de software, además de la infraestructura reservada para este cliente.",
+        "Cloudflare estima que la parte de infraestructura exigirá alrededor de 2.300 millones de dólares en inversión adicional."
+      ],
+      "sources": [
+        {
+          "name": "Cloudflare",
+          "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "name": "SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm",
+          "publishedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "storyKey": "espana-fotovoltaica-control-tension-capacidad-diciembre-2026",
+      "category": "Tecnología",
+      "title": "Más de 16 GW de fotovoltaica ya pueden ayudar a regular la tensión de la red española",
+      "sentences": [
+        "España ha ampliado el número de centrales fotovoltaicas habilitadas para participar en el control de tensión de la red eléctrica.",
+        "Según los datos recogidos por Xataka, la potencia fotovoltaica que puede prestar el servicio supera los 16 gigavatios.",
+        "La medida permite que parte del trabajo que hacían centrales convencionales se reparta también entre plantas solares.",
+        "Estar habilitada no significa que una planta preste el servicio continuamente: sigue dependiendo de las necesidades de la red."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/energia/espana-quiere-que-sus-plantas-solares-ayuden-a-evitar-otro-apagon-paso-acabar-sobrecoste-electrico-casi-800-millones-euros",
+          "publishedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "storyKey": "palworld-side-by-side-1-1-diciembre-2026",
+      "category": "Videojuegos",
+      "title": "Palworld permite reclutar a los jefes de las torres con su actualización 1.1",
+      "sentences": [
+        "Pocketpair ha publicado Side by Side, la primera gran actualización de Palworld desde el estreno de la versión completa.",
+        "Las nuevas misiones permiten incorporar a los jefes de las torres como compañeros y amplían la historia.",
+        "El estudio ha añadido una dificultad extrema a determinados combates, además de muebles y veintidós apariencias para los Pals.",
+        "La gestión de las bases también cambia con una cola de producción y la posibilidad de cambiar varios Pals a la vez."
+      ],
+      "sources": [
+        {
+          "name": "Pocketpair",
+          "url": "https://www.pocketpair.jp/en/game-news/palworld-side-by-side-is-out-now/",
+          "publishedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "storyKey": "navitas-xfab-ampliacion-carburo-silicio-texas-diciembre-2026",
+      "category": "Hardware",
+      "title": "Navitas y X-FAB amplían su acuerdo para fabricar chips de potencia en Texas",
+      "sentences": [
+        "Navitas y X-FAB han ampliado su colaboración para incrementar la producción de componentes de carburo de silicio en Lubbock, Texas.",
+        "Navitas prevé coinvertir hasta cien millones de dólares junto con la inversión que aporte X-FAB.",
+        "El acuerdo está pensado para aumentar la capacidad de fabricación a lo largo de los próximos años, con 2030 como horizonte declarado.",
+        "Los componentes se destinan a gestionar energía en mercados de alta potencia, entre ellos la infraestructura de centros de datos de IA."
+      ],
+      "sources": [
+        {
+          "name": "X-FAB",
+          "url": "https://www.xfab.com/news/details/article/navitas-and-x-fab-announce-long-term-strategic-partnership-to-boost-us-domestic-sic-manufacturing",
+          "publishedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "storyKey": "ces-2027-programa-prioridades-cta-diciembre-2026",
+      "category": "Tecnología",
+      "title": "El CES 2027 prepara una feria centrada en robótica, movilidad y tecnología útil",
+      "sentences": [
+        "La organización del CES ha adelantado su enfoque para la feria de Las Vegas, que se celebrará del 6 al 9 de enero.",
+        "Su presidenta, Kinsey Fabrizio, destacó ante Europa Press la IA integrada en dispositivos y las posibles aplicaciones de las gafas inteligentes en accesibilidad.",
+        "La organización espera reunir a más de 1.200 empresas emergentes en el espacio Eureka Park.",
+        "Además de los dispositivos de consumo, la feria dedicará áreas a robótica, salud digital y tecnologías de movilidad."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press PortalTIC",
+          "url": "https://www.europapress.es/portaltic/sector/noticia-ces-2027-abrira-ano-tecnologico-promesa-ofrecer-tecnologia-resuelve-problemas-reales-20261215085952.html",
+          "publishedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "storyKey": "fitbit-air-doce-deportes-pulso-natacion-diciembre-2026",
+      "category": "Google",
+      "title": "Fitbit Air añade doce deportes y medición del pulso al nadar",
+      "sentences": [
+        "Google ha ampliado las actividades que puede seguir Fitbit Air, su pulsera de actividad sin pantalla.",
+        "La actualización incorpora doce perfiles deportivos nuevos, entre ellos baloncesto, béisbol y bádminton.",
+        "También añade datos de frecuencia cardíaca durante la natación y mejora la estimación de las calorías.",
+        "El cambio llega mediante software a la pulsera existente; no es necesario comprar otro modelo para obtener estos perfiles."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press PortalTIC",
+          "url": "https://www.europapress.es/portaltic/software/noticia-google-actualiza-pulsera-pantalla-fitbit-air-soporte-badminton-beisbol-baloncesto-otros-deportes-20261214153100.html",
+          "publishedAt": "2026-12-14"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventKey": "ces-las-vegas-2027",
+      "storyKey": "ces-2027-programa-prioridades-cta-diciembre-2026",
+      "title": "Apertura del CES 2027 en Las Vegas",
+      "summary": "La feria de electrónica de consumo abre sus puertas en Las Vegas y se celebra hasta el 9 de enero.",
+      "date": "2027-01-06",
+      "url": "https://www.ces.tech/attend/registration-notification",
+      "officialHost": "www.ces.tech",
+      "confirmed": true
+    }
+  ]
+}
