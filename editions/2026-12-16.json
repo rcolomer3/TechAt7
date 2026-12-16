@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-16",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "tesla-asistencia-tad-homologacion-union-europea-diciembre-2026",
+      "category": "Movilidad",
+      "title": "La UE extiende la homologación de la asistencia a la conducción de Tesla",
+      "sentences": [
+        "La Comisión Europea ha autorizado el uso de Tesla Assisted Driving en toda la Unión Europea tras una evaluación liderada por el regulador neerlandés RDW.",
+        "La homologación no convierte el coche en autónomo: el conductor sigue a cargo y debe poder intervenir de inmediato.",
+        "Tesla lo distribuirá mediante una actualización para vehículos con hardware HW4 o posterior.",
+        "La autorización europea no implica que la actualización esté disponible a la vez en todos los países."
+      ],
+      "sources": [
+        {
+          "name": "RDW",
+          "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving",
+          "publishedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "storyKey": "google-lyria-4-flow-music-referencias-audio-diciembre-2026",
+      "category": "Audio y vídeo",
+      "title": "Lyria 4 convierte una melodía tarareada en una pista editable",
+      "sentences": [
+        "Google ha incorporado Lyria 4 a Flow Music, su herramienta de creación musical con inteligencia artificial.",
+        "El modelo admite grabaciones de voz o instrumentos como referencia y puede convertir un tarareo en una interpretación instrumental.",
+        "También permite editar por separado elementos como la voz o los instrumentos sin volver a generar toda la canción.",
+        "Otra opción traduce la letra conservando la melodía, lo que facilita probar versiones en distintos idiomas."
+      ],
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+          "publishedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "storyKey": "openai-skydive-control-macos-voz-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "Skydive lleva el control por voz del Mac a la app de ChatGPT",
+      "sentences": [
+        "OpenAI ha presentado Skydive, una función de la app de ChatGPT para Mac que puede manejar el escritorio a partir de instrucciones habladas o escritas.",
+        "El usuario puede corregir el rumbo mientras el asistente trabaja y detenerlo en cualquier momento.",
+        "El despliegue inicial cubre Business Premium en todo el mundo y ChatGPT Pro fuera del Espacio Económico Europeo, Reino Unido y Suiza.",
+        "Los usuarios de Pro en España y los usuarios de Windows no forman parte del lanzamiento inicial anunciado."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI España",
+          "url": "https://openai.com/es-ES/index/meet-skydive/",
+          "publishedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "storyKey": "apple-ios-27-4-beta-certificados-tls-diciembre-2026",
+      "category": "Apple",
+      "title": "La primera beta de iOS 27.4 cambia cómo se comprueban los certificados",
+      "sentences": [
+        "Apple ha distribuido a desarrolladores la primera beta de iOS y iPadOS 27.4.",
+        "Las notas técnicas indican que durante una conexión TLS el dispositivo dejará de buscar automáticamente un certificado intermedio que el servidor no haya enviado.",
+        "Un servicio que dependa de esa descarga puede dejar de funcionar aunque antes se abriera con normalidad.",
+        "El cambio da a los administradores una razón para revisar que sus servidores entreguen la cadena de certificados completa."
+      ],
+      "sources": [
+        {
+          "name": "Apple Developer",
+          "url": "https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-27_4-release-notes",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "name": "Apple Developer",
+          "url": "https://developer.apple.com/news/releases/release-20261215f/",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/smartlife/smartphones/2026-12-16/ios-274-beta-1-oficial-novedades.html",
+          "publishedAt": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "storyKey": "backblaze-discos-q3-2026-capacidad-20tb-diciembre",
+      "category": "Hardware",
+      "title": "El 96 % de los discos nuevos de Backblaze ya son de 20 TB o más",
+      "sentences": [
+        "Backblaze ha publicado su informe del tercer trimestre, con datos de 369.682 discos duros usados para almacenar información en sus centros de datos.",
+        "La tasa de fallos anualizada que observó en ese trimestre fue del 1,30 %.",
+        "El 96 % de los discos incorporados tenía una capacidad de al menos 20 TB.",
+        "Las cifras describen la flota de Backblaze y no predicen por sí solas cuánto durará un disco concreto en un NAS doméstico."
+      ],
+      "sources": [
+        {
+          "name": "Backblaze",
+          "url": "https://www.backblaze.com/blog/backblaze-drive-stats-for-q3-2026/",
+          "publishedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "storyKey": "esa-metop-sg-b1-listo-lanzamiento-diciembre-2026",
+      "category": "Ciencia",
+      "title": "El satélite meteorológico MetOp-SG-B1 queda listo para el despegue",
+      "sentences": [
+        "La Agencia Espacial Europea ha confirmado que el satélite MetOp-SG-B1 ya está dentro de la cubierta protectora del cohete Ariane 6.",
+        "El lanzamiento desde la Guayana Francesa está previsto para la madrugada del 18 de diciembre, hora peninsular española.",
+        "Una vez en órbita, complementará al satélite MetOp-SG-A1, lanzado en agosto de 2025.",
+        "Los dos satélites aportarán mediciones complementarias de temperatura atmosférica, precipitación, nubes y viento para mejorar las previsiones."
+      ],
+      "sources": [
+        {
+          "name": "ESA",
+          "url": "https://www.esa.int/media/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/metop-sg-b1-encapsulated",
+          "publishedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "storyKey": "nasa-crew-13-dragon-cambio-puerto-diciembre-2026",
+      "category": "Ciencia",
+      "title": "La NASA cambiará la Dragon de la Crew-13 de puerto en la estación espacial",
+      "sentences": [
+        "La NASA prevé que el 21 de diciembre cuatro tripulantes trasladen su cápsula Dragon a otro puerto de la Estación Espacial Internacional.",
+        "La nave pasará del puerto delantero del módulo Harmony al que apunta hacia el espacio.",
+        "El traslado prepara el puerto delantero para futuras operaciones, entre ellas la misión Starliner-1 de Boeing.",
+        "La NASA programó el inicio de su retransmisión para las 12:00 en la España peninsular.",
+        "La fotografía de archivo corresponde a una maniobra de 2024 y su crédito es de la NASA."
+      ],
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+          "publishedAt": "2026-12-15"
+        }
+      ],
+      "image": {
+        "url": "https://www.nasa.gov/wp-content/uploads/2026/12/relocation.jpg",
+        "alt": "Una cápsula Dragon se aleja de la estación espacial durante una maniobra de 2024"
+      }
+    },
+    {
+      "storyKey": "oracle-parches-seguridad-diciembre-2026-cspu",
+      "category": "Seguridad",
+      "title": "Oracle publica sus parches de diciembre para bases de datos y aplicaciones",
+      "sentences": [
+        "Oracle ha publicado su actualización crítica de seguridad de diciembre para varias familias de productos empresariales.",
+        "El conjunto cubre, entre otros, Oracle Database Server, Fusion Middleware y E-Business Suite.",
+        "El fabricante enlaza un aviso con el detalle de los productos y versiones afectados.",
+        "Los equipos que administran varias instalaciones pueden usar ese aviso para identificar cuáles necesitan actualizar y evitar aplicar el paquete equivocado."
+      ],
+      "sources": [
+        {
+          "name": "Oracle",
+          "url": "https://blogs.oracle.com/security/december-2026-critical-security-patch-update-released",
+          "publishedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "storyKey": "fly-io-sprites-2-forks-discos-temporales-diciembre-2026",
+      "category": "Cloud",
+      "title": "Fly.io permite clonar entornos de desarrollo desde una instantánea",
+      "sentences": [
+        "Fly.io ha lanzado comercialmente Sprites 2.0, su servicio de entornos Linux bajo demanda.",
+        "Una instantánea puede servir como origen para crear varias copias independientes que heredan el disco y la configuración.",
+        "Eso permite probar varias ramas de un proyecto sin repetir la instalación ni modificar el entorno de partida.",
+        "También hay discos temporales de hasta 100 GB para compilaciones u otros trabajos cuyos datos no necesitan conservarse tras un reinicio en frío."
+      ],
+      "sources": [
+        {
+          "name": "Fly.io",
+          "url": "https://community.fly.io/t/sprites-2-0-is-generally-available/29346",
+          "publishedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "storyKey": "deepseek-v41-flash-1214-actualizacion-agentes-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "DeepSeek actualiza V4.1 Flash para tareas de varios pasos",
+      "sentences": [
+        "DeepSeek ha empezado a servir la revisión 1214 de V4.1 Flash en la web, la aplicación y su API.",
+        "Según la empresa, la actualización mejora la ejecución de tareas largas y hace llamadas a herramientas en paralelo para reducir las esperas.",
+        "DeepSeek afirma que combinó chips NVIDIA y Huawei Ascend 950DT durante el entrenamiento.",
+        "Los desarrolladores pueden seguir usando el identificador deepseek-flash sin cambios en la forma de llamar al modelo ni en el precio."
+      ],
+      "sources": [
+        {
+          "name": "DeepSeek",
+          "url": "https://api-docs.deepseek.com/updates/#date-2026-12-14",
+          "publishedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "storyKey": "google-gemini-decision-2-clasificacion-multimodal-diciembre-2026",
+      "category": "Desarrollo",
+      "title": "Gemini Decision 2 clasifica imágenes, audio y vídeo desde una API",
+      "sentences": [
+        "Google ha lanzado Gemini Decision 2, un modelo pensado para puntuar o clasificar entradas en lugar de redactar respuestas largas.",
+        "Admite texto, imágenes, audio, vídeo y documentos PDF de forma nativa.",
+        "Google lo ofrece en AI Studio mediante la API Gemini Decisions y en vista previa pública en su plataforma empresarial.",
+        "El precio anunciado es de 0,10 dólares por millón de tokens de entrada, sin coste por tokens de salida."
+      ],
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "publishedAt": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventKey": "esa-lanzamiento-metop-sg-b1",
+      "storyKey": "esa-metop-sg-b1-listo-lanzamiento-diciembre-2026",
+      "title": "Lanzamiento del satélite MetOp-SG-B1",
+      "summary": "Un Ariane 6 despegará desde la Guayana Francesa para poner en órbita el nuevo satélite meteorológico europeo.",
+      "date": "2026-12-18",
+      "url": "https://www.esa.int/media/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/metop-sg-b1-encapsulated",
+      "officialHost": "www.esa.int",
+      "confirmed": true
+    },
+    {
+      "eventKey": "nasa-crew-13-cambio-puerto-harmony",
+      "storyKey": "nasa-crew-13-dragon-cambio-puerto-diciembre-2026",
+      "title": "Traslado de la Dragon de Crew-13 en la estación espacial",
+      "summary": "La NASA retransmitirá el traslado de la cápsula al puerto de Harmony que mira hacia el espacio.",
+      "date": "2026-12-21",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+      "officialHost": "www.nasa.gov",
+      "confirmed": true
+    }
+  ]
+}
