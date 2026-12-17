@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "ue-tiktok-multa-diseno-adictivo-diciembre-2026",
+      "category": "Regulación",
+      "title": "La UE multa a TikTok con 1.910 millones por el diseño de su app",
+      "sentences": [
+        "La Comisión Europea ha impuesto a TikTok una multa de 1.910 millones de euros en aplicación del Reglamento de Servicios Digitales.",
+        "Bruselas concluyó que la plataforma no tuvo suficientemente en cuenta los riesgos del diseño de su app, en particular para menores y adultos vulnerables.",
+        "La decisión señala funciones como el desplazamiento infinito y considera insuficientes las herramientas actuales para limitar el tiempo de uso.",
+        "TikTok rechaza las conclusiones de la Comisión y ha anunciado que recurrirá la sanción."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/empresas-y-economia/comision-europea-multa-a-tiktok-1-910-millones-euros-diseno-adictivo-su-app",
+          "publishedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "storyKey": "aena-acceso-repositorios-documentales-diciembre-2026",
+      "category": "Seguridad",
+      "title": "Aena investiga una filtración en sus repositorios de documentos",
+      "sentences": [
+        "Aena ha comunicado que la investigación inicial apunta a un acceso externo no autorizado a varios repositorios de documentos.",
+        "La compañía detectó el incidente el 14 de diciembre y dice que ya informó a los colectivos afectados con recomendaciones de protección.",
+        "El volumen de información comprometida y el alcance definitivo siguen bajo investigación.",
+        "Aena notificó el incidente a la Policía Nacional, la Agencia Española de Protección de Datos y otros organismos competentes.",
+        "Foto de archivo de la T4: Nicole Ezell, dominio público, vía Wikimedia Commons."
+      ],
+      "sources": [
+        {
+          "name": "Aena",
+          "url": "https://www.aena.es/es/prensa/comunicado-de-prensa-de-aena-del-16-12-2026.html",
+          "publishedAt": "2026-12-16"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Madrid_airport_terminal.jpg",
+        "alt": "Fotografía de archivo del interior de la terminal T4 del aeropuerto de Madrid-Barajas"
+      }
+    },
+    {
+      "storyKey": "replit-adquisicion-cline-diciembre-2026",
+      "category": "Desarrollo",
+      "title": "Replit incorpora Cline y el asistente mantiene su código abierto",
+      "sentences": [
+        "El equipo de Cline ha anunciado su incorporación a Replit y confirma que el asistente sigue disponible con licencia Apache 2.0.",
+        "El servicio de pago de Cline dejó de admitir nuevas cuentas el 16 de diciembre y no renovará las suscripciones existentes el próximo mes.",
+        "Según el anuncio, los créditos y las suscripciones de ClinePass que ya estaban activos se podrán usar hasta el 15 de enero de 2027.",
+        "La herramienta también recomienda modelos que pueden ejecutarse en local y facilita su descarga y configuración sin una cuenta."
+      ],
+      "sources": [
+        {
+          "name": "Cline",
+          "url": "https://cline.bot/announcement",
+          "publishedAt": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "storyKey": "digi-espana-congelacion-tarifas-2027-diciembre-2026",
+      "category": "Tecnología",
+      "title": "Digi mantendrá sus tarifas en España durante 2027",
+      "sentences": [
+        "Digi ha confirmado que no subirá sus tarifas en España en 2027.",
+        "La operadora comunicó la decisión en su encuentro de fin de año con medios y la atribuye a su capacidad para absorber la inflación.",
+        "La noticia importa a quienes están revisando cuánto pagarán por la fibra y el móvil en enero.",
+        "El compromiso se refiere a 2027 y no equivale a una garantía de que los precios se mantendrán después."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/noticia-digi-congelara-tarifas-2027-suma-18-anos-subidas-precios-20261216132831.html",
+          "publishedAt": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "storyKey": "upv-alaire-lliria-simulacro-rescate-aereo-diciembre-2026",
+      "category": "Movilidad",
+      "title": "La UPV prueba en Llíria un aerotaxi para una evacuación simulada",
+      "sentences": [
+        "El proyecto ALAIRE, liderado por la Universitat Politècnica de València, recreó un incendio industrial en Llíria para probar la coordinación de un rescate.",
+        "Los bomberos usaron drones con cámaras térmicas y altavoces para localizar focos de calor y emitir avisos de evacuación.",
+        "Un dron de carga trasladó material de emergencia y un aerotaxi eléctrico simuló la evacuación aérea de una persona herida.",
+        "La demostración fue un ensayo y no significa que estos vehículos estén ya operativos en el servicio de emergencias."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/movilidad/valencia-pone-a-prueba-aerotaxi-piloto-para-rescatar-heridos",
+          "publishedAt": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "storyKey": "samsung-texas-ampliacion-tres-fabricas-diciembre-2026",
+      "category": "Hardware",
+      "title": "Samsung amplía su plan de inversión en chips en Texas",
+      "sentences": [
+        "Samsung Electronics anunció que planea invertir cerca de 96.000 millones de dólares adicionales en sus operaciones de semiconductores en Texas.",
+        "El compromiso total en el estado ascendería a un máximo de 133.000 millones de dólares.",
+        "Alrededor de 75.000 millones de la ampliación irían a tres plantas nuevas en Taylor.",
+        "Samsung prevé dedicarlas a chips lógicos con procesos de dos nanómetros o más avanzados y prestar apoyo al encapsulado avanzado."
+      ],
+      "sources": [
+        {
+          "name": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261217000351315",
+          "publishedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "storyKey": "microsoft-365-error-inicio-sesion-http-503-diciembre-2026",
+      "category": "Microsoft",
+      "title": "Microsoft investiga un fallo de inicio de sesión en Microsoft 365",
+      "sentences": [
+        "Microsoft confirmó que investigaba una incidencia que impedía a algunos usuarios iniciar sesión en varias aplicaciones de Microsoft 365.",
+        "Entre los síntomas comunicados estaba un error HTTP 503, que indica que el servicio no estaba disponible.",
+        "Al publicar el aviso inicial no se había confirmado la causa del fallo.",
+        "Es un incidente distinto de los problemas recientes de Azure, sin que se haya establecido una relación entre ellos."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/servicios/microsoft-365-vuelve-a-estar-caido-otra-vez",
+          "publishedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "storyKey": "mega-man-dual-override-fecha-abril-2027-diciembre-2026",
+      "category": "Videojuegos",
+      "title": "Mega Man: Dual Override ya tiene fecha de estreno en PS5 y PS4",
+      "sentences": [
+        "Capcom ha anunciado que Mega Man: Dual Override llegará a PS5 y PS4 el 23 de abril de 2027.",
+        "Las reservas ya están abiertas y la edición estándar cuesta 39,99 euros en PlayStation.",
+        "La edición estándar tendrá también formato físico para PS5, mientras que la edición física deluxe con caja metálica costará 49,99 euros.",
+        "La compañía comunicó la fecha durante el especial de aniversario de la serie."
+      ],
+      "sources": [
+        {
+          "name": "PlayStation.Blog",
+          "url": "https://blog.es.playstation.com/2026/12/16/mega-man-dual-override-se-lanza-el-23-de-abril-para-ps5-y-ps4/",
+          "publishedAt": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "storyKey": "movistar-plus-canales-navidad-diciembre-2026",
+      "category": "Audio y vídeo",
+      "title": "Movistar abre temporalmente más canales de televisión por Navidad",
+      "sentences": [
+        "Movistar ha activado una selección temporal de canales adicionales sin coste hasta el 11 de enero de 2027.",
+        "El acceso para clientes elegibles de miMovistar o Fusión es automático y los canales dependen del paquete habitual.",
+        "Los clientes que solo tengan fibra y móvil pueden acceder a más de 80 canales, según la información publicada sobre la promoción.",
+        "Entre los contenidos hay opciones de cine, series y deporte, pero no todos los clientes tienen la misma selección."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/telecomunicaciones/eres-cliente-movistar-hoy-puedes-ver-canales-gratis-futbol-cine-series-navidad",
+          "publishedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "storyKey": "sea-of-thieves-festival-of-giving-temporada-22-diciembre-2026",
+      "category": "Videojuegos",
+      "title": "Sea of Thieves estrena su festival navideño con viajes diarios",
+      "sentences": [
+        "Rare ha fijado el inicio del Festival of Giving de Sea of Thieves para el 17 de diciembre.",
+        "La celebración añade viajes diarios y recompensas cosméticas vinculadas a los encuentros con barcos participantes.",
+        "Los jugadores con rango Leyenda Pirata pueden repartir un objeto cosmético a otros jugadores mediante un gesto disponible por tiempo limitado.",
+        "Rare también ha anunciado el regreso del evento competitivo Sailor’s Scrap en enero, sin concretar el día en este anuncio."
+      ],
+      "sources": [
+        {
+          "name": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/12/16/its-the-most-plunder-ful-time-in-sea-of-thieves-season-22/",
+          "publishedAt": "2026-12-16"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventKey": "capcom-estreno-mega-man-dual-override",
+      "storyKey": "mega-man-dual-override-fecha-abril-2027-diciembre-2026",
+      "title": "Estreno de Mega Man: Dual Override",
+      "summary": "Capcom estrena la nueva entrega de Mega Man en PS5 y PS4 el 23 de abril de 2027.",
+      "date": "2027-04-23",
+      "url": "https://blog.es.playstation.com/2026/12/16/mega-man-dual-override-se-lanza-el-23-de-abril-para-ps5-y-ps4/",
+      "officialHost": "blog.es.playstation.com",
+      "confirmed": true
+    }
+  ]
+}
