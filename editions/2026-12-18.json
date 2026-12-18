@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-18",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "orange-sevilla-prueba-6ghz-5g-advanced-diciembre-2026",
+      "category": "Tecnología",
+      "title": "Orange supera los 6 Gbps en una prueba de red móvil en Sevilla",
+      "sentences": [
+        "Orange ha probado en La Cartuja equipos de red 5G Advanced diseñados para operar en la banda de 6 GHz.",
+        "El ensayo superó los 6 Gbps de velocidad agregada sumando transmisiones simultáneas en varias portadoras.",
+        "Con 200 MHz de espectro, la operadora registró velocidades pico superiores a 3,2 Gbps.",
+        "Es una prueba de la tecnología y no un anuncio de que el 6G esté disponible para clientes."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/telecomunicaciones/orange-se-ha-empenado-acelerar-llegada-6g-a-espana-primer-paso-ha-dado-sevilla",
+          "publishedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "storyKey": "anthropic-claude-quick-write-dictado-escritorio-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "Claude Desktop ya puede dictar texto en otras aplicaciones",
+      "sentences": [
+        "Anthropic está desplegando Quick Write, una función de Claude Desktop que escribe lo que dictas en el campo donde está el cursor.",
+        "La beta funciona en macOS, Windows y Linux con X11 y está llegando tanto al plan gratuito como a varios planes de pago.",
+        "Se activa en los ajustes de escritorio y el dictado comienza al mantener pulsada la tecla asignada.",
+        "En equipos administrados con una política de Claude, la función permanece desactivada hasta que un administrador la habilita."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/robotica-e-ia/claude-puede-escribir-ti-casi-cualquier-app-web-basta-mantener-pulsada-tecla-hablar",
+          "publishedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "storyKey": "webb-hebe-cumulos-estrellas-poblacion-iii-diciembre-2026",
+      "category": "Ciencia",
+      "title": "El Webb encuentra indicios de estrellas primordiales en la galaxia Hebe",
+      "sentences": [
+        "Las observaciones del telescopio espacial James Webb apuntan a que Hebe contiene una proporción elevada de estrellas parecidas a las primeras del universo.",
+        "La galaxia existía cuando el universo tenía unos 440 millones de años.",
+        "El equipo encontró dos cúmulos y estima que al menos la mitad de sus estrellas podrían pertenecer a la población III, compuesta principalmente por hidrógeno y helio.",
+        "Los investigadores compararon varias explicaciones alternativas para la emisión observada antes de llegar a esa conclusión.",
+        "Imagen: NASA, ESA, CSA, STScI, B.​Robertson (UC Santa Cruz), S.​Tacchella (Cambridge), H.​Übler (MPE), R.​Maiolino (Cambridge), B.​Johnson (CfA), M.​Rieke (University of Arizona), D.​Eisenstein (CfA), JADES Collaboration, GA-NIFS; CC BY 4.0, sin cambios."
+      ],
+      "sources": [
+        {
+          "name": "ESA/Webb",
+          "url": "https://esawebb.org/news/weic2623/",
+          "publishedAt": "2026-12-18"
+        },
+        {
+          "name": "ESA/Webb, imagen CC BY 4.0",
+          "url": "https://esawebb.org/images/weic2623a/",
+          "publishedAt": "2026-12-18"
+        }
+      ],
+      "image": {
+        "url": "https://cdn.esawebb.org/archives/images/screen/weic2623a.jpg",
+        "alt": "Imagen del Webb que sitúa la galaxia lejana Hebe junto a GN-z11"
+      }
+    },
+    {
+      "storyKey": "aeat-consultas-no-autorizadas-identidad-nif-diciembre-2026",
+      "category": "Seguridad",
+      "title": "Hacienda investiga consultas no autorizadas de nombres asociados al NIF",
+      "sentences": [
+        "La Agencia Tributaria informó de consultas masivas no autorizadas de identidades asociadas a NIF en su sede electrónica entre el 4 y el 9 de diciembre.",
+        "Según la Agencia, no se accedió a información tributaria, cuentas bancarias ni contraseñas a través de esas consultas.",
+        "El organismo bloqueó los accesos detectados y no ha concretado cuántas personas podrían estar afectadas.",
+        "Si llega un mensaje que use tu nombre y NIF como supuesta prueba de autenticidad, compruébalo entrando por tu cuenta en la sede oficial."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/seguridad/hacienda-ha-detectado-su-web-consultas-masivas-no-autorizadas-nombres-apellidos-usando-solo-nif",
+          "publishedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "storyKey": "lg-mrgb99-televisor-led-cian-ces-diciembre-2026",
+      "category": "Hardware",
+      "title": "LG añade un LED cian a su televisor Micro RGB de 116 pulgadas",
+      "sentences": [
+        "LG ha presentado el MRGB99, un televisor de 116 pulgadas que suma diodos cian a los rojos, verdes y azules de la retroiluminación.",
+        "El fabricante pretende conseguir un control más fino de los tonos situados entre el verde y el azul.",
+        "El modelo utiliza diodos más pequeños para aumentar su densidad y controlar con más precisión la iluminación.",
+        "LG lo mostrará del 4 al 8 de enero en The Preview, su exposición de Las Vegas."
+      ],
+      "sources": [
+        {
+          "name": "LG España",
+          "url": "https://www.lg.com/es/acerca-de-lg/comunicados-de-prensa/lg-electronics-presenta-el-primer-televisor-quad-color-micro-rgb-ai-con-tecnologia-ultra-density-rgb-color-y-quad-color-enhancer/",
+          "publishedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "storyKey": "mistral-cinco-nano-flash-nvidia-pesos-abiertos-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "Mistral presenta Nano y Flash, dos modelos de pesos abiertos",
+      "sentences": [
+        "Mistral ha presentado Mistral 5 Nano y Mistral 5 Flash, dos modelos de pesos abiertos cuyo preentrenamiento hizo junto a NVIDIA.",
+        "Ambos usan una arquitectura de mezcla de expertos que activa solo una parte del modelo con cada unidad de texto procesada.",
+        "Nano activa unos 7.000 millones de parámetros y Flash activa aproximadamente 24.000 millones.",
+        "Según la documentación de Mistral, Nano puede ejecutarse en una sola GPU NVIDIA H100."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer",
+          "publishedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "storyKey": "google-buscador-sin-ia-centros-escolares-diciembre-2026",
+      "category": "Google",
+      "title": "Google ofrecerá a los colegios una versión del buscador sin IA",
+      "sentences": [
+        "Google ha anunciado que los centros de primaria y secundaria podrán elegir una versión del buscador sin sus principales funciones de inteligencia artificial.",
+        "Esa versión no incluirá los resúmenes generados por IA, AI Mode ni Lens.",
+        "Los centros conservarán las pestañas de búsquedas web, imágenes, vídeos, noticias y libros.",
+        "Google dice que la opción llegará en los próximos meses a administradores escolares de todo el mundo, no como ajuste general para todas las cuentas."
+      ],
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+          "publishedAt": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "storyKey": "broadcom-vmware-avisos-parches-diciembre-2026",
+      "category": "Seguridad",
+      "title": "Broadcom publica parches para VMware ESX, vCenter y aplicaciones de escritorio",
+      "sentences": [
+        "Broadcom publicó actualizaciones de seguridad para varias herramientas de virtualización de VMware.",
+        "El aviso cubre versiones de ESX, vCenter, Workstation, Fusion y Remote Console.",
+        "Algunas vulnerabilidades incluidas están calificadas como críticas por Broadcom.",
+        "El proveedor detalla en su aviso las versiones corregidas para que los administradores comprueben qué actualización corresponde a cada instalación."
+      ],
+      "sources": [
+        {
+          "name": "Broadcom",
+          "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937",
+          "publishedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "storyKey": "micron-resultados-record-primer-trimestre-fiscal-2027-diciembre-2026",
+      "category": "Empresas",
+      "title": "Micron registra un récord trimestral de ingresos en el negocio de la memoria",
+      "sentences": [
+        "Micron ha publicado los resultados de su primer trimestre fiscal de 2027, que terminó el 3 de diciembre.",
+        "Los ingresos alcanzaron 63.610 millones de dólares, frente a los 54.230 millones del trimestre anterior.",
+        "La división de memoria para la nube aportó unos 20.900 millones y el negocio principal de centros de datos registró una cifra similar.",
+        "La compañía también destacó su expansión de fabricación en Estados Unidos, con proyectos en Idaho, Virginia y Nueva York."
+      ],
+      "sources": [
+        {
+          "name": "Micron",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+          "publishedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-lumiere-fotonica-conectividad-centros-datos-diciembre-2026",
+      "category": "Hardware",
+      "title": "STMicroelectronics reúne láseres y fotónica en una plataforma para centros de datos",
+      "sentences": [
+        "STMicroelectronics ha presentado ST Lumiere, una plataforma para diseñar conexiones ópticas de alta velocidad en centros de datos.",
+        "Reúne tecnologías de láser, fotónica de silicio, circuitos electrónicos y microcontroladores bajo una misma oferta.",
+        "La idea es facilitar el diseño de enlaces que transmitan información mediante luz en lugar de depender solo del cobre.",
+        "La empresa también anunció un acuerdo con Almae para reforzar su tecnología de láseres."
+      ],
+      "sources": [
+        {
+          "name": "STMicroelectronics",
+          "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html",
+          "publishedAt": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "storyKey": "xbox-free-play-days-18-diciembre-2026",
+      "category": "Videojuegos",
+      "title": "Xbox abre un fin de semana de pruebas con NBA 2K27 y otros juegos",
+      "sentences": [
+        "Xbox ha reunido varios juegos en una nueva edición de Free Play Days que incluye NBA 2K27 y Stellaris hasta el 20 de diciembre.",
+        "Parte del catálogo requiere una suscripción a Game Pass Ultimate, Premium o Essential.",
+        "Otros títulos como WWE 2K26 y PGA Tour 2K25 se pueden probar sin ese requisito.",
+        "Las dos colecciones clásicas de Mega Man están disponibles para todos los jugadores como pruebas de dos horas."
+      ],
+      "sources": [
+        {
+          "name": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/12/17/free-play-days-12-16-2026/",
+          "publishedAt": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventKey": "lg-the-preview-ces-2027",
+      "storyKey": "lg-mrgb99-televisor-led-cian-ces-diciembre-2026",
+      "title": "LG The Preview en Las Vegas",
+      "summary": "LG mostrará su televisor Micro RGB de 116 pulgadas con retroiluminación de cuatro colores durante su exposición del 4 al 8 de enero.",
+      "date": "2027-01-04",
+      "url": "https://www.lg.com/es/acerca-de-lg/comunicados-de-prensa/lg-electronics-presenta-el-primer-televisor-quad-color-micro-rgb-ai-con-tecnologia-ultra-density-rgb-color-y-quad-color-enhancer/",
+      "officialHost": "www.lg.com",
+      "confirmed": true
+    }
+  ]
+}
