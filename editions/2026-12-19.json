@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-19",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "samsung-xbox-gta6-smart-tv-espana-diciembre-2026",
+      "category": "Videojuegos",
+      "title": "GTA VI ya se puede jugar sin consola en televisores Samsung compatibles",
+      "sentences": [
+        "Grand Theft Auto VI ya se puede jugar en España desde la aplicación de Xbox de determinados televisores Samsung, sin instalar el juego en una consola.",
+        "Para jugar necesitas una cuenta de Xbox, un mando Bluetooth compatible y conexión a internet.",
+        "Si ya compraste el título en Xbox, no hace falta volver a pagarlo y puedes continuar con la misma partida.",
+        "Samsung recomienda una conexión de al menos 20 Mbps y advierte que no todos los modelos son compatibles."
+      ],
+      "sources": [
+        {
+          "name": "Samsung España",
+          "url": "https://news.samsung.com/es/samsung-lleva-grand-theft-auto-vi-a-sus-smart-tv-a-traves-de-xbox-cloud-gaming",
+          "publishedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "storyKey": "google-gemini-helium-lanzamiento-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "Google estrena Gemini Helium para tareas frecuentes y de varios pasos",
+      "sentences": [
+        "Google lanzó Gemini Helium, un modelo pensado para responder con menos demora y ejecutar tareas repetitivas de desarrollo a gran escala.",
+        "La compañía estima que reduce entre un 20 y un 30 por ciento el coste de sus pruebas internas de programación con el nivel de razonamiento medio.",
+        "El modelo tiene una ventana de contexto de un millón de tokens y está disponible en la API de Gemini y en Google AI Studio.",
+        "También empieza a llegar a la aplicación de Gemini, donde las cuentas gratuitas lo reciben mediante la selección automática del modelo."
+      ],
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/intl/es-419/noticias-de-la-empresa/tecnologia/introducing-gemini-helium/",
+          "publishedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "storyKey": "openai-dots-apple-watch-diciembre-2026",
+      "category": "Apple",
+      "title": "ChatGPT lleva los mensajes y llamadas con tu dot al Apple Watch",
+      "sentences": [
+        "La nueva aplicación de ChatGPT para Apple Watch permite leer mensajes del dot, responder por escrito o dictado y hacer llamadas de voz.",
+        "También permite añadir accesos directos a esas funciones en la esfera del reloj.",
+        "Pide un dot activo, watchOS 26 o posterior y la aplicación de ChatGPT actualizada en el iPhone enlazado.",
+        "Está disponible para cuentas elegibles Plus, Pro y Business, pero no abre las conversaciones normales de ChatGPT."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/products/release-notes/",
+          "publishedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "storyKey": "openai-live-12-voz-video-pantalla-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "ChatGPT incorpora Live 1.2 y permite compartir la cámara en las llamadas de voz",
+      "sentences": [
+        "OpenAI inició el despliegue de Live 1.2 en el modo de voz de ChatGPT y amplió las opciones para mostrarle lo que estás viendo.",
+        "Los planes Free y Go tienen acceso solo al audio en la web y en las aplicaciones de ordenador y móvil.",
+        "En Plus y Pro se puede compartir la cámara o la pantalla durante la conversación desde las aplicaciones de iOS y Android.",
+        "El despliegue añade también quince voces nuevas a los planes elegibles, incluidos Free y Go."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "publishedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "storyKey": "meta-muse-interests-publicidad-diciembre-2026",
+      "category": "Web y privacidad",
+      "title": "Meta prepara un ajuste para usar los intereses de Muse en sus anuncios",
+      "sentences": [
+        "Meta prepara un ajuste que permitirá a Muse compartir un resumen de intereses con Facebook e Instagram para personalizar anuncios.",
+        "Los usuarios actuales podrán activarlo y quienes se registren con otros perfiles vinculados a su cuenta lo tendrán activado por defecto.",
+        "El usuario podrá revisar y editar lo que se comparte, y Meta dice que excluirá información sensible como las creencias políticas.",
+        "El ajuste puede tener en cuenta conversaciones anteriores y Meta asegura que no lo usará para personalizar anuncios antes del 31 de marzo de 2027."
+      ],
+      "sources": [
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
+          "publishedAt": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "storyKey": "steam-modo-sin-conexion-inicio-diciembre-2026",
+      "category": "Videojuegos",
+      "title": "Steam permite activar el modo sin conexión cuando ya no tienes internet",
+      "sentences": [
+        "La actualización de Steam del 16 de diciembre permite activar el modo sin conexión aunque el dispositivo ya haya perdido el acceso a internet.",
+        "El cambio afecta al modo de Steam Deck y a la interfaz Big Picture en ordenadores.",
+        "Conviene abrir antes cada juego con conexión, porque algunos necesitan verificar la licencia en el dispositivo y otros lo exigen en cada inicio.",
+        "Steam también guarda localmente iconos de logros y actividad ya cargada para que sigan visibles fuera de línea."
+      ],
+      "sources": [
+        {
+          "name": "HD Tecnología",
+          "url": "https://www.hd-tecnologia.com/modo-sin-conexion-de-steam-sin-internet/",
+          "publishedAt": "2026-12-18"
+        },
+        {
+          "name": "TechSpot",
+          "url": "https://www.techspot.com/news/115031-steam-finally-players-switch-offline-mode-without-internet.html",
+          "publishedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "storyKey": "nasa-dragonfly-dragNS-espectrometro-integrado-titan-diciembre-2026",
+      "category": "Ciencia",
+      "title": "Dragonfly ya incorpora el instrumento que medirá de qué está hecho Titán",
+      "sentences": [
+        "La NASA confirmó que el equipo de Dragonfly integró a finales de noviembre un instrumento para medir la composición elemental de la superficie de Titán.",
+        "El instrumento combina mediciones de rayos gamma y neutrones para comparar los lugares donde aterrice la nave.",
+        "Esas mediciones ayudarán a elegir dónde profundizar en el análisis químico y a estudiar capas de hielo de agua bajo la superficie.",
+        "La misión prevé despegar en julio de 2028 y llegar a la luna de Saturno a finales de 2034.",
+        "La imagen de archivo fue tomada por Cassini, con crédito a NASA/JPL/Space Science Institute."
+      ],
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+          "publishedAt": "2026-12-18"
+        }
+      ],
+      "image": {
+        "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia06/pia06230/PIA06230.jpg?fit=clip&h=640&w=640",
+        "alt": "Titán en color natural, fotografiado por la sonda Cassini en 2005"
+      }
+    },
+    {
+      "storyKey": "nvidia-geforce-now-samsung-hdr10-gaming-adaptive-diciembre-2026",
+      "category": "Audio y vídeo",
+      "title": "GeForce NOW incorporará dos formatos HDR10+ en 2027",
+      "sentences": [
+        "Samsung y Nvidia anunciaron que llevarán HDR10+ Gaming y HDR10+ Adaptive al juego en la nube durante el primer semestre de 2027.",
+        "HDR10+ Gaming ajusta la imagen a las escenas de los juegos compatibles sin calibrar manualmente cada título.",
+        "HDR10+ Adaptive usa la iluminación de la habitación para ajustar el brillo y el contraste en pantallas compatibles.",
+        "La mejora no se activará en todos los juegos ni en todos los televisores, porque requiere soporte tanto del contenido como del equipo."
+      ],
+      "sources": [
+        {
+          "name": "Samsung",
+          "url": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now",
+          "publishedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "storyKey": "openai-estudio-supervision-codex-investigacion-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "Un estudio interno de OpenAI mide cuánto entienden los investigadores las decisiones de Codex",
+      "sentences": [
+        "OpenAI analizó cómo supervisan sus investigadores las decisiones que toma Codex durante experimentos asistidos por IA.",
+        "Al preguntarles por las decisiones que ellos mismos habían considerado más importantes, acertaron qué hizo el agente el 51 por ciento de las veces frente al 33 por ciento esperado al azar.",
+        "La empresa observó que Codex comunicó en su respuesta final menos de la mitad de las decisiones metodológicas o de mayor alcance analizadas en octubre y noviembre.",
+        "El informe distingue entre delegar la búsqueda de información y dejar que el agente decida qué se está midiendo o cómo interpretar el resultado."
+      ],
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research/",
+          "publishedAt": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "storyKey": "lg-ultragear-gx9-aibyme-sidestage-diciembre-2026",
+      "category": "Hardware",
+      "title": "LG presentará un monitor OLED que permite consultar a una IA sobre lo que hay en pantalla",
+      "sentences": [
+        "LG llevará al CES un monitor UltraGear de 45 pulgadas con panel OLED de 5120 por 2160 píxeles.",
+        "El modelo incorpora SideStage, una función para disponer de dos espacios de trabajo independientes en la misma pantalla.",
+        "También es compatible con AIbyME, un complemento opcional que puede consultar un asistente de IA sobre lo que estás viendo al solicitar ayuda.",
+        "LG anuncia un brillo máximo de hasta 1700 nits como especificación de pico del panel, no como brillo de uso continuo."
+      ],
+      "sources": [
+        {
+          "name": "LG Electronics",
+          "url": "https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027/",
+          "publishedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "storyKey": "samsung-bespoke-ces-frigorifico-camara-placa-ebullicion-diciembre-2026",
+      "category": "Domótica",
+      "title": "Samsung llevará al CES una placa que baja el calor antes de que rebose el agua",
+      "sentences": [
+        "Samsung anunció que mostrará una placa de inducción que reduce la potencia cuando detecta que el agua se acerca a la ebullición.",
+        "La función busca evitar que el líquido rebose cuando no estás pendiente de la olla.",
+        "También mostrará un frigorífico Bespoke con una cámara interior que actualiza la lista de alimentos compatibles a medida que entran y salen.",
+        "Son novedades anunciadas para el CES de enero y la presentación no equivale a una fecha de venta confirmada en España."
+      ],
+      "sources": [
+        {
+          "name": "Samsung",
+          "url": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027",
+          "publishedAt": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}
