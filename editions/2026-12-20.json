@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-20",
+  "language": "es",
+  "producer": "chatgpt",
+  "shortEdition": true,
+  "articles": [
+    {
+      "storyKey": "home-assistant-actualizacion-mantenimiento-2026-12-3",
+      "category": "Domótica",
+      "title": "Home Assistant corrige fallos en las integraciones de devolo, Emby y SmartTub",
+      "sentences": [
+        "Home Assistant publicó la versión 2026.12.3, una actualización de mantenimiento para su plataforma de domótica.",
+        "El parche corrige cómo se muestra el progreso de las actualizaciones de firmware en la integración con devolo Home Network.",
+        "También corrige el nombre alternativo que usa la integración con Emby cuando falta el nombre de una entidad.",
+        "La integración con SmartTub conserva los últimos datos disponibles si falla una consulta al servicio."
+      ],
+      "sources": [
+        {
+          "name": "Home Assistant",
+          "url": "https://github.com/home-assistant/core/releases/tag/2026.12.3",
+          "publishedAt": "2026-12-19"
+        }
+      ]
+    }
+  ]
+}
