@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-21",
+  "language": "es",
+  "producer": "chatgpt",
+  "shortEdition": true,
+  "articles": [
+    {
+      "storyKey": "dbeaver-2631-integracion-datadam-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "DBeaver añade DataDam para sincronizar proyectos y conectar asistentes a bases de datos",
+      "sentences": [
+        "DBeaver integró DataDam en la versión 26.3.1 de su herramienta para trabajar con bases de datos.",
+        "El servicio permite sincronizar los proyectos de DBeaver entre dispositivos y conectar asistentes de IA a las bases de datos mediante el protocolo MCP.",
+        "El chat de DBeaver ahora conserva la resolución original de las imágenes y reproduce los GIF animados.",
+        "El editor de SQL también avisa antes de abrir archivos que podrían superar la memoria disponible y ofrece abrirlos en otra aplicación."
+      ],
+      "sources": [
+        {
+          "name": "DBeaver",
+          "url": "https://github.com/dbeaver/dbeaver/releases/tag/26.3.1",
+          "publishedAt": "2026-12-20T18:45:41Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "n8n-25017-identificacion-ejecuciones-diciembre-2026",
+      "category": "Desarrollo",
+      "title": "n8n muestra quién inició una automatización en su lista de ejecuciones",
+      "sentences": [
+        "La versión 2.50.17 de n8n identifica al usuario que inició cada ejecución en la lista de flujos ejecutados.",
+        "La interfaz también reúne nombres y avatares en las cabeceras de ejecución y apila los avatares en la barra lateral.",
+        "La API transmite las ejecuciones que incluyen datos de la propia ejecución sin bloquear el proceso principal.",
+        "El editor conserva el filtro de credenciales compartidas con el usuario cuando vuelve a cargar la lista."
+      ],
+      "sources": [
+        {
+          "name": "n8n",
+          "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.17",
+          "publishedAt": "2026-12-21T08:20:29Z"
+        },
+        {
+          "name": "Registro de npm",
+          "url": "https://registry.npmjs.org/n8n/2.50.17",
+          "publishedAt": "2026-12-21T08:33:48.681Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "apache-arrow-27-parquet-flight-diciembre-2026",
+      "category": "Open source",
+      "title": "Apache Arrow 27 mejora la lectura de Parquet y la serialización en Python",
+      "sentences": [
+        "La Fundación Apache publicó Arrow 27, una nueva versión del proyecto para procesar datos en formato columnar.",
+        "El lector de Parquet en C++ libera los datos precargados de cada grupo de filas después de descodificarlo.",
+        "En Python, los tipos de valores de Arrow Flight se pueden serializar ahora con el módulo pickle.",
+        "El lanzamiento ofrece paquetes para Python, C# y varias distribuciones de Linux, entre ellas Debian y Ubuntu."
+      ],
+      "sources": [
+        {
+          "name": "Apache Arrow",
+          "url": "https://raw.githubusercontent.com/apache/arrow-site/main/_release/27.0.0.md",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "name": "Python Package Index",
+          "url": "https://pypi.org/project/pyarrow/27.0.0/",
+          "publishedAt": "2026-12-21T09:57:24.377179Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "windows-terminal-12535210-consumo-cpu-diciembre-2026",
+      "category": "Microsoft",
+      "title": "Windows Terminal corrige un problema de consumo elevado de CPU",
+      "sentences": [
+        "Microsoft publicó la actualización 1.25.3521.0 para corregir picos de uso de CPU cuando Windows Terminal actúa como programa de consola predeterminado.",
+        "El parche corrige avisos erróneos del modo de entrada Win32 cuando está activado el bloqueo de mayúsculas.",
+        "También soluciona una fuga de recursos al generar los elementos de un menú.",
+        "La aplicación amplía los tipos de enlaces para los que muestra una advertencia cuando el usuario interactúa con ellos."
+      ],
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://github.com/microsoft/terminal/releases/tag/v1.25.3521.0",
+          "publishedAt": "2026-12-19T00:02:31Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "vite-845-lightningcss-es2026-diciembre-2026",
+      "category": "Desarrollo",
+      "title": "Vite incorpora el objetivo ES2026 al procesamiento de estilos con Lightning CSS",
+      "sentences": [
+        "Vite añadió en la versión 8.4.5 compatibilidad con el objetivo de compilación ES2026 al procesar hojas de estilo con Lightning CSS.",
+        "La actualización conserva los parámetros de consulta que no tienen valor cuando el servidor recarga una hoja de estilo durante el desarrollo.",
+        "También habilita los mapas de código fuente en desarrollo para el complemento que gestiona las importaciones dinámicas con variables.",
+        "En Windows, el escáner de dependencias deja de procesar dos veces un archivo cuando ese mismo archivo es un punto de entrada."
+      ],
+      "sources": [
+        {
+          "name": "Vite",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5",
+          "publishedAt": "2026-12-21T08:22:18Z"
+        }
+      ]
+    }
+  ]
+}
