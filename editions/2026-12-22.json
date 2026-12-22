@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-22",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "xiaomi-redmi-projector-5-pro-2lcd-diciembre-2026",
+      "category": "Hardware",
+      "title": "Xiaomi estrena un proyector Redmi con dos paneles LCD y hasta 120 Hz",
+      "sentences": [
+        "Xiaomi ha lanzado en China una variante del Redmi Projector 5 Pro con dos paneles LCD desarrollados en colaboración con TCL CSOT.",
+        "Un panel se ocupa del rojo y el verde, y el otro del azul, para ampliar la gama de colores de la imagen.",
+        "El equipo proyecta en Full HD y admite una señal de vídeo de hasta 4K a 60 Hz o 1080p a 120 Hz.",
+        "Su precio de lanzamiento en China es de 2.599 yuanes y todavía no se ha confirmado su comercialización fuera del país."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/proyector-de-video/xiaomi-quiere-que-proyectores-baratos-se-vean-mejor-luz-ambiental-su-nuevo-redmi-apuesta-dos-paneles-lcd-120-hz",
+          "publishedAt": "2026-12-22T16:15:17Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "digi-bloqueo-llamadas-comerciales-prefijo-400-diciembre-2026",
+      "category": "Web y privacidad",
+      "title": "Digi confirma que sus clientes pueden bloquear gratis las llamadas comerciales",
+      "sentences": [
+        "Digi ha confirmado que sus clientes pueden activar gratis el bloqueo de llamadas comerciales en su línea móvil.",
+        "El ajuste está disponible en Mi Digi y se aplica a las llamadas identificadas con el prefijo 400.",
+        "También bloquea las comunicaciones comerciales de la propia operadora que emplean esa numeración.",
+        "Digi ya mostraba el prefijo 400 para identificar estas llamadas desde octubre y ahora ha explicado cómo gestionar su bloqueo."
+      ],
+      "sources": [
+        {
+          "name": "ADSLZone",
+          "url": "https://www.adslzone.net/noticias/operadores/digi-bloqueo-todas-llamadas-comerciales-app/",
+          "publishedAt": "2026-12-22T17:02:09+01:00"
+        }
+      ]
+    },
+    {
+      "storyKey": "samsung-exynos-2700-presentacion-diciembre-2026",
+      "category": "Hardware",
+      "title": "Samsung presenta el Exynos 2700 con dos núcleos de alto rendimiento",
+      "sentences": [
+        "Samsung ha presentado el Exynos 2700, un procesador móvil fabricado con su proceso de segunda generación de dos nanómetros.",
+        "El chip incorpora diez núcleos de CPU, dos de ellos Arm C2-Ultra, frente a un núcleo de esa gama en su antecesor.",
+        "Según el fabricante, la CPU puede rendir hasta un 19 % más y la unidad gráfica Xclipse 970 puede mejorar hasta un 33 % frente a la generación anterior.",
+        "Samsung también ha reorganizado la memoria y las rutas de datos de la unidad dedicada a IA para acelerar el procesamiento en el móvil."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/gadgets/noticia-samsung-impulsara-proxima-generacion-smartphones-nuevo-procesador-exynos-2700-enfocado-ia-agentica-20261222140635.html",
+          "publishedAt": "2026-12-22T14:06:35+01:00"
+        }
+      ]
+    },
+    {
+      "storyKey": "gm-onstar-asistente-cadillac-lyriq-2027-diciembre-2026",
+      "category": "Movilidad",
+      "title": "General Motors estrena su asistente OnStar en el Cadillac LYRIQ de 2027",
+      "sentences": [
+        "General Motors ha empezado a activar el nuevo asistente conversacional de OnStar en el Cadillac LYRIQ del año modelo 2027.",
+        "El sistema utiliza tecnología de Google Cloud y está integrado con funciones del coche como el climatizador y el entretenimiento.",
+        "GM indica que el asistente puede consultar el estado de la batería y orientar al conductor sobre la carga.",
+        "La arquitectura combina procesamiento en el vehículo y en la nube para continuar la conversación en zonas sin cobertura."
+      ],
+      "sources": [
+        {
+          "name": "Google Cloud",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "publishedAt": "2026-12-22T16:00:00Z"
+        },
+        {
+          "name": "General Motors",
+          "url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/dec/1222-onstar-ai.html",
+          "publishedAt": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "storyKey": "xbox-live-interrupcion-inicio-sesion-2026-12-22",
+      "category": "Videojuegos",
+      "title": "Una caída de Xbox Live afectó al inicio de sesión y al juego en línea",
+      "sentences": [
+        "Microsoft reconoció una interrupción en el inicio de sesión de Xbox Live que dificultó el acceso al juego en línea.",
+        "El panel de Xbox registró la incidencia en el apartado de cuenta y perfil a las 11:30, hora peninsular española.",
+        "El fallo afectó a funciones que requieren una cuenta tanto en consolas Xbox como en Windows, Android, iOS y la web.",
+        "El equipo de soporte comunicó una recuperación gradual y avisó de que algunos jugadores todavía podían experimentar problemas."
+      ],
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/tecnologia/2026-12-22/xbox-live-sufre-una-caida-global-que-impide-a-los-usuarios-iniciar-sesion.html",
+          "publishedAt": "2026-12-22T17:12:32+01:00"
+        },
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/videojuegos/xbox-live-sufre-caida-que-afecta-al-inicio-sesion-al-juego-online",
+          "publishedAt": "2026-12-22T15:31:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "nintendo-zelda-pelicula-primer-trailer-diciembre-2026",
+      "category": "Videojuegos",
+      "title": "Nintendo muestra el primer tráiler de la película de The Legend of Zelda",
+      "sentences": [
+        "Shigeru Miyamoto presentó el primer tráiler de la película de acción real de The Legend of Zelda en un Nintendo Direct.",
+        "El avance muestra escenas de Hyrule con Zelda usando un arco y Link empuñando la Espada Maestra.",
+        "La película es una coproducción de Nintendo y Sony Pictures dirigida por Wes Ball, con Benjamin Evan Ainsworth y Bo Bragason en los papeles principales.",
+        "Nintendo fija el estreno en cines estadounidenses para el 30 de abril de 2027."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/cine-y-tv/nintendo-muestra-primer-trailer-oficial-pelicula-the-legend-of-zelda",
+          "publishedAt": "2026-12-22T15:01:56Z"
+        },
+        {
+          "name": "Nintendo",
+          "url": "https://www.nintendo.com/us/nintendo-direct/12-22-2026/",
+          "publishedAt": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "storyKey": "samsung-hw-q1000j-barra-canales-inferiores-ces-2027",
+      "category": "Audio y vídeo",
+      "title": "La nueva barra de sonido de Samsung añade canales inferiores al audio envolvente",
+      "sentences": [
+        "Samsung ha presentado la HW-Q1000J, una barra de sonido de 13.2.4 canales con dos subwoofers.",
+        "Los subwoofers incorporan altavoces para emitir desde abajo efectos como pisadas e impactos, además de reproducir graves.",
+        "La barra permite sumar altavoces y subwoofers Wi-Fi compatibles incluso si el televisor es de otra marca.",
+        "Samsung mostrará el equipo en Las Vegas del 5 al 7 de enero y prevé lanzarlo en el primer semestre de 2027."
+      ],
+      "sources": [
+        {
+          "name": "Samsung Newsroom",
+          "url": "https://news.samsung.com/global/samsung-unveils-new-soundbar-lineup-ahead-of-ces-2027-led-by-flagship-hw-q1000j",
+          "publishedAt": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "storyKey": "cognition-devin-app-store-iphone-ipad-diciembre-2026",
+      "category": "Desarrollo",
+      "title": "Cognition lleva su asistente de programación Devin al iPhone y al iPad",
+      "sentences": [
+        "Cognition ha publicado en la App Store la aplicación de Devin para iPhone y iPad tras una beta con lista de espera.",
+        "Los desarrolladores pueden iniciar tareas de programación desde el móvil y revisar e incorporar cambios propuestos al código.",
+        "Devin ejecuta las tareas en la nube y puede enviar un aviso cuando necesita una decisión del desarrollador.",
+        "La aplicación admite conversaciones por voz y la versión para Android sigue en pruebas abiertas."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+          "publishedAt": "2026-12-22T16:41:50Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "ftc-roblox-demanda-controles-menores-diciembre-2026",
+      "category": "Regulación",
+      "title": "La FTC demanda a Roblox por sus afirmaciones sobre los controles parentales",
+      "sentences": [
+        "La Comisión Federal de Comercio de Estados Unidos, Pensilvania y Utah han presentado una demanda contra Roblox y su consejero delegado.",
+        "La demanda sostiene que la empresa ofreció a las familias garantías engañosas sobre su capacidad para controlar con quién podían comunicarse sus hijos.",
+        "El expediente se presentó en un tribunal federal de Utah y también incluye alegaciones sobre la privacidad de los menores.",
+        "Roblox discrepa de las acusaciones y afirma que ya exige una comprobación de edad para utilizar el chat."
+      ],
+      "sources": [
+        {
+          "name": "FTC",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+          "publishedAt": "2026-12-22T07:23:05-05:00"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+          "publishedAt": "2026-12-22T16:36:21Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "anthropic-claude-promocion-doble-uso-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "Claude contabiliza la mitad del uso durante su promoción navideña",
+      "sentences": [
+        "Anthropic ha lanzado una promoción que hace que cada interacción cuente la mitad para los límites de cinco horas y semanales de Claude.",
+        "La medida se aplica hasta el 3 de enero a las 16:00, hora del Pacífico, en los planes personales Pro, Max y Ultra elegibles y en ciertos planes de empresa.",
+        "El beneficio se aplica a la web, las aplicaciones de escritorio y móviles y Claude Code.",
+        "Los planes gratuitos, la API y el consumo a través de plataformas de terceros quedan fuera de la promoción."
+      ],
+      "sources": [
+        {
+          "name": "Hipertextual",
+          "url": "https://hipertextual.com/inteligencia-artificial/claude-duplica-limites-uso-navidad-2026/",
+          "publishedAt": "2026-12-21T22:25:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "uber-weride-pruebas-robotaxis-londres-diciembre-2026",
+      "category": "Movilidad",
+      "title": "Uber y WeRide amplían a Londres sus pruebas de vehículos autónomos",
+      "sentences": [
+        "Uber ha anunciado que WeRide empezará a cartografiar y probar vehículos autónomos en Londres.",
+        "WeRide prevé llevar su modelo GXR a la ciudad en las próximas semanas como parte de un programa piloto británico.",
+        "El anuncio se refiere a pruebas y llega mientras las autoridades británicas preparan los primeros permisos para servicios comerciales de robotaxi.",
+        "Las dos empresas ya utilizan vehículos autónomos de WeRide en la plataforma de Uber en Abu Dabi y Dubái."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+          "publishedAt": "2026-12-22T17:21:13Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "google-cloud-entrada-retirada-clics-busqueda-ia-diciembre-2026",
+      "category": "Google",
+      "title": "Google retira una entrada de Cloud que señalaba menos clics en las búsquedas con IA",
+      "sentences": [
+        "Google retiró una entrada de su blog de Cloud que afirmaba que muchas menos personas abrían las páginas citadas por los buscadores con IA.",
+        "La entrada explicaba que estos servicios leen y resumen las páginas antes de mostrar una respuesta directa.",
+        "Un portavoz afirmó que el texto se dirigía a clientes de Cloud, que generalizaba demasiado y que no representaba las directrices de Google Search.",
+        "La declaración original no aportaba una cifra que permitiera medir la caída para el conjunto de sitios web."
+      ],
+      "sources": [
+        {
+          "name": "MuyComputer",
+          "url": "https://www.muycomputer.com/2026/12/22/google-reconoce-que-la-ia-resta-trafico-a-las-webs-y-despues-borra-el-articulo/",
+          "publishedAt": "2026-12-22T16:14:37Z"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "publishedAt": "2026-12-22T13:27:18Z"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventKey": "samsung-the-first-look-ces-2027-exposicion",
+      "storyKey": "samsung-hw-q1000j-barra-canales-inferiores-ces-2027",
+      "title": "Samsung The First Look en Las Vegas",
+      "summary": "Samsung mostrará la barra HW-Q1000J y su sistema de audio modular en el espacio de exposición de The First Look, abierto del 5 al 7 de enero.",
+      "date": "2027-01-05",
+      "url": "https://news.samsung.com/global/samsung-unveils-new-soundbar-lineup-ahead-of-ces-2027-led-by-flagship-hw-q1000j",
+      "officialHost": "news.samsung.com",
+      "confirmed": true
+    },
+    {
+      "eventKey": "nintendo-zelda-pelicula-estreno-eeuu-2027",
+      "storyKey": "nintendo-zelda-pelicula-primer-trailer-diciembre-2026",
+      "title": "Estreno estadounidense de la película de The Legend of Zelda",
+      "summary": "Nintendo ha anunciado el estreno en cines de Estados Unidos de la adaptación de acción real dirigida por Wes Ball.",
+      "date": "2027-04-30",
+      "url": "https://www.nintendo.com/us/nintendo-direct/12-22-2026/",
+      "officialHost": "www.nintendo.com",
+      "confirmed": true
+    }
+  ]
+}
