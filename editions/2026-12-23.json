@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-23",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "eei-circuito-b-refrigeracion-paseos-diciembre-2026",
+      "category": "Ciencia",
+      "title": "La NASA programa una caminata espacial en Nochebuena para reparar la refrigeración de la EEI",
+      "sentences": [
+        "La Estación Espacial Internacional perdió uno de sus dos circuitos externos de refrigeración el 21 de diciembre por el fallo de una bomba.",
+        "La NASA informó de que la tripulación está a salvo y la estación sigue operativa con el otro circuito.",
+        "Los astronautas Anil Menon y Joshua Kutryk saldrán el 24 de diciembre a las 13:30, hora peninsular española, para preparar la sustitución de la bomba.",
+        "La estación ya tiene a bordo la pieza de repuesto y la NASA retransmitirá la primera caminata."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/espacio/estacion-espacial-internacional-tiene-problema-su-refrigeracion-dos-astronautas-tendran-que-trabajar-nochebuena-para-solucionarlo",
+          "publishedAt": "2026-12-23T16:30:26Z"
+        },
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+          "publishedAt": "2026-12-22T21:57:06Z"
+        }
+      ],
+      "image": {
+        "url": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg",
+        "alt": "Imagen de archivo de la Estación Espacial Internacional vista desde la cápsula Endeavour. Crédito: NASA.",
+        "credit": "NASA"
+      }
+    },
+    {
+      "storyKey": "vodafone-ast-spacemobile-permisos-espana-diciembre-2026",
+      "category": "Tecnología",
+      "title": "AST SpaceMobile comunica que tiene vía libre para operar con Vodafone España",
+      "sentences": [
+        "AST SpaceMobile ha comunicado al regulador estadounidense que obtuvo los permisos necesarios para operar un servicio móvil por satélite con Vodafone España.",
+        "El servicio utilizará parte de la banda de 700 MHz de Vodafone para conectar teléfonos móviles directamente a los satélites.",
+        "Según la comunicación, la empresa completó las evaluaciones de interferencias transfronterizas y prevé supervisar la red las veinticuatro horas.",
+        "La fecha de disponibilidad comercial sigue pendiente y Vodafone había situado el posible despliegue a partir de 2027."
+      ],
+      "sources": [
+        {
+          "name": "ADSLZone",
+          "url": "https://www.adslzone.net/noticias/operadores/vodafone-permisos-cobertura-movil-satelite-espana-ast-spacemobile/",
+          "publishedAt": "2026-12-23T11:55:31+01:00"
+        }
+      ]
+    },
+    {
+      "storyKey": "arc-browser-cierre-escritorio-diciembre-2026",
+      "category": "Web y privacidad",
+      "title": "Arc deja de funcionar en Windows y macOS y su desarrolladora remite a Dia",
+      "sentences": [
+        "The Browser Company cerró los servicios de Arc el 22 de diciembre y las versiones de escritorio dejaron de funcionar.",
+        "Al abrir Arc, los usuarios de Windows y macOS ven un aviso de despedida y un botón para descargar Dia.",
+        "Quienes todavía tengan Arc instalado pueden transferir a Dia los espacios, las pestañas y otros datos de navegación locales.",
+        "La versión de Arc Search para iOS sigue funcionando como navegador móvil, con el inicio de sesión y la sincronización desactivados."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/internet/noticia-the-browser-company-pone-fin-navegador-arc-sera-reemplazado-dia-windows-mac-20261223131649.html",
+          "publishedAt": "2026-12-23T13:16:49+01:00"
+        }
+      ]
+    },
+    {
+      "storyKey": "samsung-display-qd-oled-83-pulgadas-ces-2027",
+      "category": "Hardware",
+      "title": "Samsung Display prepara su primer panel QD-OLED de 83 pulgadas",
+      "sentences": [
+        "Samsung Display ha adelantado que mostrará en el CES su primer panel QD-OLED de 83 pulgadas.",
+        "El fabricante anuncia un pico de brillo de 5.200 nits en la nueva generación, frente a los 4.500 nits de la anterior.",
+        "La compañía atribuye la mejora a una menor separación entre las capas OLED azules y los puntos cuánticos, que reduce la pérdida de luz.",
+        "La gama mantendrá las opciones de 55, 65 y 77 pulgadas y Samsung Display prevé comenzar la producción en enero."
+      ],
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2355057/samsung-display-bigger-and-brighter-qd-oled-ces-2027/",
+          "publishedAt": "2026-12-23T11:47:23Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "spacex-starship-vuelo-16-primera-recuperacion-ambas-etapas",
+      "category": "Ciencia",
+      "title": "SpaceX recupera las dos etapas de Starship en una misma prueba por primera vez",
+      "sentences": [
+        "SpaceX recuperó el propulsor y la nave de Starship durante su decimosexta prueba de vuelo.",
+        "El propulsor regresó a las instalaciones de Starbase, en Texas, poco después del lanzamiento del lunes.",
+        "La nave dio la vuelta a la Tierra durante la noche y regresó el martes a la misma torre que había recuperado el propulsor.",
+        "La NASA calificó la recuperación como un avance para los sistemas reutilizables y recordó que SpaceX es uno de sus socios en el programa Artemis."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+          "publishedAt": "2026-12-22T20:30:12Z"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+          "publishedAt": "2026-12-23T15:34:47Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "grammarly-superhuman-acuerdo-autores-expert-review-diciembre-2026",
+      "category": "Regulación",
+      "title": "Superhuman acuerda pagar hasta 3,5 millones de dólares por la disputa sobre Grammarly",
+      "sentences": [
+        "Superhuman, la empresa matriz de Grammarly, ha acordado pagar entre tres y tres millones y medio de dólares para resolver una demanda colectiva de autores.",
+        "La demanda cuestionaba el uso de sus nombres para atribuir recomendaciones generadas por IA en la función Expert Review.",
+        "Grammarly había desactivado la función en marzo tras recibir críticas.",
+        "El acuerdo requiere aprobación judicial y obligaría a pedir permiso y compensar a los autores si se lanza una función similar en los próximos tres años."
+      ],
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/",
+          "publishedAt": "2026-12-23T07:12:08Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "windows-11-insider-26h1-braille-busqueda-diciembre-2026",
+      "category": "Microsoft",
+      "title": "Windows 11 prueba subtítulos en directo en pantallas braille",
+      "sentences": [
+        "Microsoft ha publicado una versión preliminar de Windows 11 en el canal Experimental 26H1 que permite leer subtítulos en directo mediante el Narrador y una pantalla braille actualizable.",
+        "La función deja avanzar al ritmo del usuario y volver a líneas anteriores del subtítulo.",
+        "La misma compilación permite reproducir audio estéreo de rango completo mientras se usa el micrófono de un dispositivo Bluetooth LE Audio.",
+        "El buscador de Windows también incorpora cálculos y conversiones de unidades en los resultados."
+      ],
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://blogs.windows.com/windows-insider/2026/12/21/announcing-experimental-26h1-build-for-21-december-2026/",
+          "publishedAt": "2026-12-21T18:03:18Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "cecotec-cremmaet-cube-stretta-lanzamiento-diciembre-2026",
+      "category": "Domótica",
+      "title": "Cecotec presenta una cafetera superautomática para encimeras estrechas",
+      "sentences": [
+        "Cecotec ha presentado la Cremmaet Cube Stretta, una familia de cafeteras compactas con molinillo de café en grano integrado.",
+        "El equipo cuenta con una bomba de 19 bares, calentamiento Thermoblock y un depósito de agua de 1,1 litros.",
+        "El panel táctil permite ajustar el volumen de la bebida en mililitros y el grupo de infusión se puede extraer para limpiarlo.",
+        "El modelo estándar ya figura disponible, mientras que la variante con vaporizador todavía no aparecía en stock al publicarse la noticia."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/otros-dispositivos/cecotec-lanza-cremmaet-cube-stretta-cafetera-superautomatica-que-cualquier-hueco-gracias-a-sus-16-5-cm-ancho",
+          "publishedAt": "2026-12-23T16:16:28Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "d-link-business-mobility-gan-mifi-diciembre-2026",
+      "category": "Hardware",
+      "title": "D-Link amplía su catálogo de movilidad con cargadores GaN y routers portátiles",
+      "sentences": [
+        "D-Link ha presentado una gama para trabajar en movilidad que reúne cargadores, baterías externas, bases de conexión y routers 4G y 5G.",
+        "El cargador de sobremesa más potente alcanza los 240 vatios y dispone de cuatro puertos USB-C y uno USB-A.",
+        "La gama incluye bases con Thunderbolt 4 y USB4 para ampliar las conexiones de un portátil.",
+        "Los routers portátiles de la familia permiten crear una red Wi-Fi 6 y funcionan con batería."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/gadgets/noticia-link-amplia-oferta-movilidad-empresarial-cargadores-gan-powerbanks-routers-mifi-20261223175907.html",
+          "publishedAt": "2026-12-23T17:59:07+01:00"
+        }
+      ]
+    },
+    {
+      "storyKey": "superpanther-etopas-600-pruebas-europa-diciembre-2026",
+      "category": "Movilidad",
+      "title": "SuperPanther acumula 70.000 kilómetros de pruebas de sus camiones eléctricos en Europa",
+      "sentences": [
+        "El fabricante SuperPanther ha evaluado sus camiones eléctricos de transporte pesado en rutas europeas que suman 70.000 kilómetros.",
+        "El eTopas 600 lleva una batería de 621 kWh y la empresa le atribuye unos 500 kilómetros de autonomía.",
+        "El camión puede alcanzar un pico de carga de 660 kW si se conecta con dos mangueras.",
+        "SuperPanther ensambla los vehículos en la planta de Steyr Automotive en Austria y declara que aspira a fabricar 1.000 unidades en 2027."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/movilidad/camion-electrico-promete-baterias-millon-kilometros-chino-ha-recorrido-70-000-kilometros-europa",
+          "publishedAt": "2026-12-23T16:00:28Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "slate-auto-inicio-produccion-indiana-diciembre-2026",
+      "category": "Movilidad",
+      "title": "Slate inicia la producción de su camioneta eléctrica en Indiana",
+      "sentences": [
+        "Slate Auto anunció que ha empezado a fabricar su camioneta eléctrica en la localidad estadounidense de Warsaw, en Indiana.",
+        "La empresa mantiene el objetivo de comenzar las entregas antes de que acabe el año.",
+        "La variante básica tiene dos plazas, una batería de litio-ferrofosfato y una autonomía anunciada de 329 kilómetros.",
+        "El precio de partida es de 24.950 dólares, a los que se añade un cargo de transporte de 1.450 dólares."
+      ],
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+          "publishedAt": "2026-12-23T14:41:35Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "roku-promociones-fox-recomendaciones-inicio-diciembre-2026",
+      "category": "Audio y vídeo",
+      "title": "Roku promociona servicios de Fox en las recomendaciones de su pantalla de inicio",
+      "sentences": [
+        "Algunos usuarios de Roku han empezado a ver promociones de servicios de Fox en la sección de recomendaciones de la pantalla de inicio.",
+        "Entre las ofertas aparecen periodos de prueba de Fox Nation y Fox One junto a los contenidos seleccionados por el sistema.",
+        "Las promociones se han observado después de que Fox completara la compra de Roku en noviembre.",
+        "Roku permite desactivar las recomendaciones de la pantalla de inicio desde la configuración."
+      ],
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+          "publishedAt": "2026-12-23T17:20:38Z"
+        },
+        {
+          "name": "Cord Cutters News",
+          "url": "https://cordcuttersnews.com/roku-is-now-using-its-home-screen-recommendations-to-push-fox-streaming-services-after-being-sold/",
+          "publishedAt": "2026-12-22T21:14:29Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "project-tournament-unreal-beta-publica-diciembre-2026",
+      "category": "Videojuegos",
+      "title": "Project Tournament lleva al navegador una reinterpretación de Unreal Tournament",
+      "sentences": [
+        "Un equipo independiente de Epic Games ha abierto la beta pública de Project Tournament, un juego de arena inspirado en Unreal Tournament de 1999.",
+        "El proyecto utiliza Unreal Engine 5.9 y recrea escenarios como Facing Worlds con nuevos modelos e iluminación.",
+        "La beta incluye capturar la bandera, combate a muerte e Instagib, con partidas multijugador o contra bots.",
+        "Puede probarse en Chrome y Edge mediante WebGPU y también ofrece versiones nativas para Windows y macOS."
+      ],
+      "sources": [
+        {
+          "name": "MuyComputer",
+          "url": "https://www.muycomputer.com/2026/12/23/unreal-tournament-vuelve-a-la-arena-veintisiete-anos-despues/",
+          "publishedAt": "2026-12-23T07:22:31Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "immortal-protocols-violet-phone-sel4-diciembre-2026",
+      "category": "Tecnología",
+      "title": "Violet Phone propone un móvil de 99 dólares con un sistema abierto para crear aplicaciones",
+      "sentences": [
+        "Immortal Protocols ha presentado Violet Phone, un dispositivo de 99 dólares que ejecuta un sistema de código abierto basado en el micronúcleo seL4.",
+        "El equipo viene con seis aplicaciones y permite instalar otras creadas para su plataforma.",
+        "El aparato aprovecha el hardware de un Motorola Moto G Play de 2024, con un procesador Snapdragon 680.",
+        "La conectividad celular se limita a datos LTE en la red de T-Mobile y el dispositivo carece de llamadas y mensajes de texto convencionales."
+      ],
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest/",
+          "publishedAt": "2026-12-23T16:00:54Z"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventKey": "nasa-expedicion-75-paseo-reparacion-circuito-b",
+      "storyKey": "eei-circuito-b-refrigeracion-paseos-diciembre-2026",
+      "title": "Caminata de la NASA para reparar la refrigeración de la EEI",
+      "summary": "Anil Menon y Joshua Kutryk prepararán la sustitución de la bomba averiada. La NASA prevé el inicio a las 13:30, hora peninsular española, con retransmisión desde las 12:00.",
+      "date": "2026-12-24",
+      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "officialHost": "www.nasa.gov",
+      "confirmed": true
+    }
+  ]
+}
