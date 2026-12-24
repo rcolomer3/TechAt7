@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-24",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "meta-gafas-venta-medida-cautelar-paises-bajos-diciembre-2026",
+      "category": "Web y privacidad",
+      "title": "Un tribunal de Ámsterdam suspende la venta de las gafas inteligentes de Meta",
+      "sentences": [
+        "Un tribunal de Ámsterdam ha ordenado suspender cautelarmente la venta de las gafas inteligentes de Meta en Países Bajos.",
+        "La medida alcanza a los modelos desarrollados con Ray-Ban y Oakley, y deja en manos de sus propietarios las unidades ya vendidas.",
+        "El tribunal considera que el diseño discreto y la luz de aviso dificultan que las personas sepan cuándo están siendo grabadas.",
+        "Meta rechaza esa valoración y ha anunciado que recurrirá la resolución."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/otros-dispositivos/paises-bajos-prohibe-gafas-inteligentes-meta-vulnerar-privacidad",
+          "publishedAt": "2026-12-24T16:44:00Z"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html",
+          "publishedAt": "2026-12-24T13:06:22Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "cultured-code-things-326-mcp-beta-diciembre-2026",
+      "category": "Desarrollo",
+      "title": "Things abre una beta para gestionar tareas desde asistentes de IA",
+      "sentences": [
+        "Cultured Code ha añadido compatibilidad con el protocolo MCP en Things 3.26 para que asistentes como ChatGPT y Claude puedan trabajar con listas de tareas.",
+        "La conexión es optativa y el servidor integrado en la aplicación del Mac puede acceder a los datos existentes cuando el usuario lo autoriza.",
+        "El servidor de Things Cloud se centra en crear tareas y proyectos y permite editar los elementos creados durante una conversación.",
+        "La integración está en beta pública y ambos servidores requieren configuración manual."
+      ],
+      "sources": [
+        {
+          "name": "Cultured Code",
+          "url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "publishedAt": "2026-12-24T15:00:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "tdtchannels-cloud-sincronizacion-preferencias-diciembre-2026",
+      "category": "Audio y vídeo",
+      "title": "TDTChannels prueba la sincronización de favoritos entre dispositivos Android",
+      "sentences": [
+        "La versión 2026.12.01 de TDTChannels Player incorpora una beta privada de TDTChannels Cloud para usuarios del plan Sin Anuncios.",
+        "El servicio sincroniza la configuración y los canales favoritos al iniciar sesión en dispositivos compatibles con Android, Android TV o Google TV.",
+        "La actualización añade un apartado de cuenta para consultar los datos de la suscripción.",
+        "El reproductor muestra el programa actual y el siguiente, además de detalles técnicos como la resolución y la tasa de bits."
+      ],
+      "sources": [
+        {
+          "name": "ADSLZone",
+          "url": "https://www.adslzone.net/noticias/tecnologia/tdtchannels-gran-actualizacion-ver-tdt/",
+          "publishedAt": "2026-12-24T17:06:08Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "digi-despliegue-espana-2152-nodos-diciembre-2026",
+      "category": "Tecnología",
+      "title": "El mapa del despliegue móvil de Digi registra más de 2.100 estaciones en España",
+      "sentences": [
+        "El mapa de Antenas Móviles registra 2.152 emplazamientos con señal de Digi en España, según el recuento publicado por ADSLZone.",
+        "En los últimos informes, Digi comunicó que ya contaba con más de 1.800 nodos activos.",
+        "La operadora se ha marcado como objetivo llegar a 5.000 antenas para su red móvil de cara a 2028.",
+        "Su plan a largo plazo contempla 10.000 estaciones base activas, propias o compartidas, para el verano de 2033."
+      ],
+      "sources": [
+        {
+          "name": "ADSLZone",
+          "url": "https://www.adslzone.net/noticias/operadores/digi-2100-antenas-red-movil/",
+          "publishedAt": "2026-12-24T12:02:50Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "openauto-018-radios-android-antiguas-diciembre-2026",
+      "category": "Android",
+      "title": "OpenAuto actualiza su receptor de Android Auto para pantallas antiguas",
+      "sentences": [
+        "OpenAuto 0.18 convierte radios y tabletas con Android 4.1 o posterior en pantallas para mostrar Android Auto desde un teléfono conectado.",
+        "El proyecto admite conexiones por USB o Wi-Fi y la nueva versión detecta más mandos de volante.",
+        "La actualización añade opciones para cambiar a colores nocturnos según el horario, la puesta de sol o el sensor de luz de la radio.",
+        "El desarrollador advierte de que ha probado estas novedades en emuladores y que la compatibilidad puede variar entre radios."
+      ],
+      "sources": [
+        {
+          "name": "ADSLZone",
+          "url": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/openauto-android-auto-pantallas-antiguas-android-41/",
+          "publishedAt": "2026-12-24T09:57:20Z"
+        },
+        {
+          "name": "OpenAuto",
+          "url": "https://github.com/JanRi3D/OpenAuto/releases/tag/v0.18.0",
+          "publishedAt": "2026-12-23T20:23:49Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "roblox-texas-acuerdo-seguridad-menores-diciembre-2026",
+      "category": "Regulación",
+      "title": "Roblox acuerda pagar 75 millones de dólares para cerrar la demanda de Texas",
+      "sentences": [
+        "La Fiscalía General de Texas ha anunciado un acuerdo de 75 millones de dólares con Roblox por su demanda sobre seguridad infantil presentada en 2025.",
+        "El acuerdo obliga a Roblox a reforzar la comprobación de edad y a restringir determinadas comunicaciones entre menores y adultos.",
+        "También exige ampliar los controles parentales y establecer límites de tiempo de pantalla predeterminados para menores de 13 años.",
+        "La plataforma se someterá a auditorías independientes para comprobar el cumplimiento de las medidas."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+          "publishedAt": "2026-12-24T15:40:17Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "fcc-restriccion-venta-marcas-drones-camaras-diciembre-2026",
+      "category": "Regulación",
+      "title": "La FCC amplía las restricciones de venta a drones y cámaras de varias marcas",
+      "sentences": [
+        "La Comisión Federal de Comunicaciones de Estados Unidos ha ampliado sus restricciones de importación y venta a productos que vincula con DJI.",
+        "La decisión afecta a cámaras Xtra, equipos de ocho marcas de drones y componentes de Guangzhou Xaircraft.",
+        "Los minoristas tienen sesenta días para retirar los equipos afectados de la venta, incluidos los que tenían autorización previa.",
+        "Los consumidores que ya adquirieron los dispositivos podrán seguir utilizándolos."
+      ],
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
+          "publishedAt": "2026-12-24T13:55:27Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "hugging-face-local-llm-leaderboard-lanzamiento-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "Hugging Face estrena una clasificación de modelos de IA para ejecutarlos en local",
+      "sentences": [
+        "Hugging Face ha anunciado una clasificación pública que compara modelos de pesos abiertos que pueden ejecutarse en equipos de consumo.",
+        "El servicio evalúa versiones comprimidas de los modelos y relaciona sus resultados con la memoria gráfica necesaria.",
+        "La primera versión de la clasificación combina con el mismo peso dos pruebas de tareas de agentes, DeepSWE y Terminal-Bench.",
+        "La tabla permite filtrar por hardware, memoria y motor de inferencia para identificar qué resultados corresponden a cada equipo."
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/portaltic/sector/noticia-hugging-face-presenta-local-llm-leaderboard-tabla-mejores-modelos-ia-local-ordenadores-consumo-20261223123438.html",
+          "publishedAt": "2026-12-23T12:34:38+01:00"
+        }
+      ]
+    },
+    {
+      "storyKey": "nvidia-overlay-galeria-capturas-rendimiento-diciembre-2026",
+      "category": "Tecnología",
+      "title": "Un usuario documenta consumo elevado al indexar capturas en NVIDIA App",
+      "sentences": [
+        "Un usuario del foro de GeForce ha documentado tiempos de uso elevado del procesador y escrituras repetidas en el SSD al utilizar la galería de NVIDIA App.",
+        "El equipo del usuario tenía unas 27.000 capturas y vídeos en la galería.",
+        "En ese caso, la aplicación tardó entre treinta y cuarenta minutos en reconstruir el índice cada vez que se activó el fallo.",
+        "La investigación atribuye el comportamiento a que la superposición vuelve a revisar los archivos de la galería cuando detecta un cambio en su registro."
+      ],
+      "sources": [
+        {
+          "name": "Hipertextual",
+          "url": "https://hipertextual.com/software/fallo-nvidia-cpu-ssd-windows/",
+          "publishedAt": "2026-12-23T20:01:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "xiaomi-18-pro-max-analisis-pantalla-trasera-diciembre-2026",
+      "category": "Hardware",
+      "title": "El Xiaomi 18 Pro Max lleva el visor de la cámara a su segunda pantalla",
+      "sentences": [
+        "Xataka ha publicado una prueba del Xiaomi 18 Pro Max, un teléfono con una pantalla AMOLED secundaria de 2,9 pulgadas junto a las cámaras traseras.",
+        "El panel posterior funciona como visor para autorretratos con la cámara principal y ofrece accesos a música, temporizadores y calendario.",
+        "La unidad analizada incorpora un procesador Snapdragon 8 Elite Extreme Gen 6 y 12 GB de memoria.",
+        "El teléfono cuenta con una batería de 7.050 mAh que superó los dos días con un uso moderado durante la prueba."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/analisis/xiaomi-18-pro-max-analisis-caracteristicas-precio-especificaciones",
+          "publishedAt": "2026-12-24T15:00:30Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "nasa-hubble-ds-tucanae-campo-magnetico-atmosfera-diciembre-2026",
+      "category": "Ciencia",
+      "title": "Hubble observa gas de un planeta que fluye hacia su estrella",
+      "sentences": [
+        "Las observaciones ultravioletas de Hubble detectaron hidrógeno procedente de la atmósfera del exoplaneta DS Tucanae A b en movimiento hacia su estrella.",
+        "El planeta tiene un tamaño parecido al de Neptuno y completa una órbita cada ocho días.",
+        "Los datos indican que parte del hidrógeno se mueve hacia la estrella a entre 100 y 400 kilómetros por segundo.",
+        "El equipo propone que el campo magnético estelar captura el gas que escapa del planeta y lo conduce hacia la estrella."
+      ],
+      "sources": [
+        {
+          "name": "NASA Science",
+          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+          "publishedAt": "2026-12-24T10:00:00Z"
+        }
+      ],
+      "image": {
+        "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg",
+        "alt": "Ilustración del gas que fluye de un exoplaneta hacia su estrella. Crédito: NASA, ESA y Ralf Crawford (STScI).",
+        "credit": "NASA, ESA y Ralf Crawford (STScI)"
+      }
+    },
+    {
+      "storyKey": "nasa-curiosity-record-operacion-superficie-marte-diciembre-2026",
+      "category": "Ciencia",
+      "title": "Curiosity supera el récord de tiempo operativo en la superficie de Marte",
+      "sentences": [
+        "El rover Curiosity alcanzó 5.112 días marcianos de operación y superó por uno el récord que mantenía Opportunity.",
+        "Curiosity aterrizó en el cráter Gale en 2012 y actualmente explora las laderas del monte Sharp.",
+        "Para celebrar el hito, el equipo compuso un autorretrato con imágenes captadas en diciembre desde un valle llamado Valle Grande.",
+        "El brazo del rover tomó 57 fotografías para el mosaico inicial y otra cámara añadió después el fondo que faltaba."
+      ],
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+          "publishedAt": "2026-12-23T16:02:41Z"
+        }
+      ],
+      "image": {
+        "url": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?resize=600,750",
+        "alt": "Autorretrato del rover Curiosity cubierto de polvo en Valle Grande, Marte. Crédito: NASA/JPL-Caltech/MSSS.",
+        "credit": "NASA/JPL-Caltech/MSSS"
+      }
+    },
+    {
+      "storyKey": "nasa-moonfall-prototipos-pruebas-jpl-diciembre-2026",
+      "category": "Ciencia",
+      "title": "La NASA prueba el software de vuelo de sus exploradores lunares MoonFall",
+      "sentences": [
+        "El Laboratorio de Propulsión a Chorro de la NASA ha construido prototipos de MoonFall y está probando su software de vuelo con un dron comercial.",
+        "La misión prevé enviar tres vehículos al entorno del polo sur de la Luna a finales de 2028.",
+        "Los vehículos realizarán saltos cortos para observar terrenos que resultan difíciles de alcanzar con astronautas o exploradores de superficie.",
+        "El equipo está preparando un sistema de diez cámaras para registrar la superficie durante los recorridos."
+      ],
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+          "publishedAt": "2026-12-23T17:00:09Z"
+        }
+      ],
+      "image": {
+        "url": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?resize=600,338",
+        "alt": "Ilustración de un vehículo MoonFall sobre la superficie lunar. Crédito: NASA/JPL-Caltech.",
+        "credit": "NASA/JPL-Caltech"
+      }
+    },
+    {
+      "storyKey": "esa-bepicolombo-protector-solar-atascado-mercurio-diciembre-2026",
+      "category": "Ciencia",
+      "title": "BepiColombo conserva un protector solar que debía desprenderse en Mercurio",
+      "sentences": [
+        "La Agencia Espacial Europea ha comunicado que el protector solar del orbitador europeo de BepiColombo sigue unido a la nave.",
+        "El equipo había programado su separación después de liberar el orbitador japonés, que está en su órbita científica.",
+        "La estructura puede obstaculizar parcialmente un instrumento que mide rayos X y partículas solares, mientras que las cámaras están en la cara opuesta.",
+        "Los ingenieros estudian el incidente y la agencia afirma que el orbitador europeo está en condiciones de continuar los siguientes pasos de la misión."
+      ],
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+          "publishedAt": "2026-12-23T19:00:10Z"
+        }
+      ]
+    }
+  ]
+}
