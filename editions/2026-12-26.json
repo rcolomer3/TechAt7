@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-26",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "anacron-paquete-debian-ubuntu-kali-correccion-diciembre-2026",
+      "category": "Seguridad",
+      "title": "Ubuntu, Debian y Kali publican correcciones para un paquete comprometido de Anacron",
+      "sentences": [
+        "Una revisión de seguridad de Google encontró una puerta trasera en un paquete de Anacron, la utilidad que recupera tareas programadas que no se ejecutaron con el equipo apagado.",
+        "El paquete afectado llegó a Ubuntu 26.10, Kali Rolling y las ramas de prueba e inestable de Debian.",
+        "Debian 13 estable y Ubuntu 26.04 LTS quedaron fuera porque no distribuyeron la versión comprometida.",
+        "Los proyectos afectados ya han publicado paquetes corregidos y los usuarios pueden obtenerlos mediante las actualizaciones de su distribución."
+      ],
+      "sources": [
+        {
+          "name": "MuyComputer",
+          "url": "https://www.muycomputer.com/2026/12/26/un-parche-para-anacron-colo-una-puerta-trasera-en-varias-distribuciones-linux/",
+          "publishedAt": "2026-12-26T12:08:22Z"
+        },
+        {
+          "name": "Ubuntu Security Notices",
+          "url": "https://ubuntu.com/security/notices/USN-9926-1",
+          "publishedAt": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "storyKey": "claude-inicios-sesion-guardados-beta-2026",
+      "category": "Inteligencia artificial",
+      "title": "Claude prueba guardar inicios de sesión para ejecutar tareas en sitios web",
+      "sentences": [
+        "Anthropic ha empezado a desplegar una beta que permite guardar inicios de sesión para que Claude acceda a determinados sitios durante una tarea.",
+        "La documentación de Anthropic indica que el acceso se activa por fases en los planes Pro, Max y Ultra.",
+        "Por defecto, el usuario confirma el inicio de sesión con una clave de acceso y puede dar permiso permanente para un sitio concreto.",
+        "Las contraseñas se almacenan cifradas y caducan a los 90 días de la última vez que se guardaron."
+      ],
+      "sources": [
+        {
+          "name": "MuyComputer",
+          "url": "https://www.muycomputer.com/2026/12/26/claude-ya-puede-guardar-tus-contrasenas-te-fias/",
+          "publishedAt": "2026-12-26T14:07:37Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "hornsea-3-primera-electricidad-mar-del-norte-2026",
+      "category": "Tecnología",
+      "title": "El parque eólico marino Hornsea 3 empieza a enviar electricidad a la red británica",
+      "sentences": [
+        "El parque eólico Hornsea 3, en el mar del Norte, ya ha producido electricidad y la ha enviado a la red británica, según Ørsted.",
+        "El proyecto alcanzará 2,9 gigavatios de potencia cuando estén operativos sus 197 aerogeneradores.",
+        "Las turbinas son de 15 megavatios y su electricidad pasa por estaciones convertidoras mar adentro antes de llegar a la red terrestre.",
+        "Ørsted espera aumentar la producción conforme se conecten más turbinas y prevé completar la puesta en marcha entre finales de 2027 y comienzos de 2028."
+      ],
+      "sources": [
+        {
+          "name": "Electrek",
+          "url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
+          "publishedAt": "2026-12-26T15:00:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "fermion-neutrino-2-modelo-compacto-2026",
+      "category": "Inteligencia artificial",
+      "title": "Fermion comprime un modelo de razonamiento de 26.400 millones de parámetros en 4,8 GB",
+      "sentences": [
+        "Fermion Research ha publicado Neutrino-2, una versión comprimida de Inkling 2 Mini que ocupa 4,8 GB en disco.",
+        "La empresa asegura que conserva el 98,8 % de la precisión del modelo de referencia en nueve pruebas propias.",
+        "Fermion midió hasta 102 tokens por segundo en un MacBook Air M5 de 16 GB con un componente adicional para acelerar la generación.",
+        "Tom’s Hardware recoge casos de usuarios que vieron al modelo repetir acciones, por lo que esos resultados no bastan para asegurar que funcione igual en tareas prolongadas."
+      ],
+      "sources": [
+        {
+          "name": "Tom’s Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+          "publishedAt": "2026-12-26T14:00:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "edge-70-plus-motorola-autonomia-prueba-xataka-2026",
+      "category": "Android",
+      "title": "Una prueba del Motorola Edge 70 Plus destaca la autonomía de su batería de 6.500 mAh",
+      "sentences": [
+        "Xataka probó el Motorola Edge 70 Plus y obtuvo casi dos días de uso con una carga, con sesiones de navegación, música y juegos.",
+        "El teléfono incorpora una batería de 6.500 miliamperios hora y admite carga por cable de 45 vatios.",
+        "Monta una pantalla de 6,8 pulgadas con bordes curvos y una frecuencia máxima de 144 hercios.",
+        "Su cámara principal de 200 megapíxeles dio buenos resultados en la prueba, aunque la configuración trasera carece de ultra gran angular y teleobjetivo."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/analisis/motorola-edge-70-plus-analisis-caracteristicas-precio-especificaciones",
+          "publishedAt": "2026-12-26T15:00:30Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "lepas-l6-chery-hibrido-prueba-espana-2026",
+      "category": "Movilidad",
+      "title": "El Lepas L6 híbrido enchufable llega a España con recarga rápida en corriente continua",
+      "sentences": [
+        "El Lepas L6 enchufable está disponible en España desde 36.900 euros antes de ayudas y descuentos, según la primera prueba de Xataka.",
+        "El sistema combina un motor de gasolina con dos eléctricos y puede mover las ruedas normalmente con tracción eléctrica.",
+        "La marca anuncia hasta 90 kilómetros de autonomía en modo eléctrico y una recarga en corriente continua de hasta 40 kilovatios.",
+        "El sistema multimedia incorpora una pantalla central de 13,2 pulgadas y es compatible con Android Auto y Apple CarPlay."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/movilidad/lepas-l6-super-hibrido-opiniones-primera-toma-contacto-fotos",
+          "publishedAt": "2026-12-26T12:00:35Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "android-auto-notificacion-captura-pantalla-diciembre-2026",
+      "category": "Android",
+      "title": "Android Auto añade a su notificación un botón para capturar la pantalla del coche",
+      "sentences": [
+        "La notificación que Android Auto muestra en el teléfono al conectarse al coche incorpora un botón de captura de pantalla.",
+        "Al expandir el aviso se puede guardar la imagen de la interfaz del coche desde el móvil.",
+        "La captura queda accesible en una carpeta de Android Auto en la galería y puede adjuntarse al informar de una incidencia.",
+        "ADSLZone recoge que la función se ha visto en la beta 18.3 y también en la versión estable 18.1 de un Pixel 8 Pro."
+      ],
+      "sources": [
+        {
+          "name": "ADSLZone",
+          "url": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/android-auto-boton-captura-pantalla-reportar-errores-google/",
+          "publishedAt": "2026-12-26T13:57:10Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "omarchy-4-6-3-zenbook-a16-snapdragon-x2-firmware",
+      "category": "Open source",
+      "title": "Omarchy instala Linux en un Zenbook con Snapdragon X2 y configura el hardware desde el inicio",
+      "sentences": [
+        "Phoronix probó Omarchy 4.6.3 en el ASUS Zenbook A16 con Snapdragon X2 Elite Extreme.",
+        "En la instalación limpia de ese equipo funcionaron la red inalámbrica, los gráficos y el sonido desde el primer arranque.",
+        "Una aportación al proyecto incorpora el firmware que utiliza ese portátil para el audio y la conexión inalámbrica.",
+        "La prueba evita depender de una partición de Windows para extraer firmware en ese modelo concreto, un paso habitual en algunos portátiles Snapdragon."
+      ],
+      "sources": [
+        {
+          "name": "Phoronix",
+          "url": "https://www.phoronix.com/review/omarchy-snapdragon-x2",
+          "publishedAt": "2026-12-26T14:39:09Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "mesa-27-gfxstream-retirada-venus-vulkan-2026",
+      "category": "Desarrollo",
+      "title": "Mesa 27 retira GFXSTREAM y conserva Venus para virtualizar Vulkan",
+      "sentences": [
+        "El equipo de Mesa ha retirado GFXSTREAM del código de la próxima versión 27.",
+        "El controlador, desarrollado por Google, reenviaba al equipo anfitrión las llamadas gráficas de un sistema invitado.",
+        "Los desarrolladores citaron la falta de mantenimiento y el solapamiento con Venus, que sigue disponible en Mesa.",
+        "La rama estable recibirá un aviso de obsolescencia para que quienes todavía usen GFXSTREAM puedan preparar la actualización."
+      ],
+      "sources": [
+        {
+          "name": "Phoronix",
+          "url": "https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM",
+          "publishedAt": "2026-12-25T20:45:15Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "linux-7-5-hid-bateria-hyperx-logitech-diciembre-2026",
+      "category": "Hardware",
+      "title": "Linux 7.5 incorpora controladores para consultar la batería de auriculares HyperX y Logitech",
+      "sentences": [
+        "El equipo del kernel incorporó nuevos controladores al desarrollo de Linux 7.5 para consultar el estado de algunos auriculares inalámbricos.",
+        "El controlador de HyperX informa de la batería y del estado de conexión y se ha probado con el Cloud III Wireless.",
+        "El nuevo controlador de Logitech lee el nivel de batería de los PRO X 2 Lightspeed mediante la interfaz que utiliza ese modelo.",
+        "Los cambios mejoran la información disponible en el sistema aunque los auriculares ya puedan reproducir audio con el controlador genérico."
+      ],
+      "sources": [
+        {
+          "name": "Phoronix",
+          "url": "https://www.phoronix.com/news/Linux-7.5-HID",
+          "publishedAt": "2026-12-26T11:15:55Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "eth-zurich-sonda-mecanica-suelo-prototipo-2026",
+      "category": "Ciencia",
+      "title": "Una sonda de la ETH de Zúrich avanza por la arena y mide la resistencia del suelo",
+      "sentences": [
+        "Investigadores de la ETH de Zúrich han mostrado una sonda que avanza por debajo de la arena sin usar una perforadora convencional.",
+        "El prototipo alterna dos anclajes mecánicos para sujetarse al terreno y empujar el cuerpo hacia delante.",
+        "Sus sensores miden las fuerzas durante el movimiento para ayudar a determinar cómo se comporta el suelo.",
+        "El equipo ha mostrado el mecanismo en arena de laboratorio y contempla usarlo para estudiar terrenos de acceso difícil y fondos marinos."
+      ],
+      "sources": [
+        {
+          "name": "Space.com",
+          "url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
+          "publishedAt": "2026-12-25T17:00:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "nanu-anyway-cartucho-musica-gameboy-kickstarter-2026",
+      "category": "Audio y vídeo",
+      "title": "El cartucho Anyway permitirá escuchar música desde una microSD en Game Boy",
+      "sentences": [
+        "El desarrollador independiente nanu ha abierto una campaña de financiación para un cartucho que convierte Game Boy y Game Boy Color en reproductores de música.",
+        "Anyway carga archivos MP3 y FLAC desde una microSD y puede mostrar la carátula del álbum en la pantalla de la consola.",
+        "El cartucho añade una salida de auriculares de 3,5 milímetros y también permite escuchar por el altavoz de la consola.",
+        "La aportación inicial ronda los 99 dólares y los responsables estiman que los envíos empezarán a finales de febrero de 2027."
+      ],
+      "sources": [
+        {
+          "name": "Tom’s Hardware",
+          "url": "https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game",
+          "publishedAt": "2026-12-26T12:40:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "thermalright-soporte-grafica-pantalla-ips-458-2026",
+      "category": "Hardware",
+      "title": "Thermalright presenta un soporte para tarjetas gráficas con pantalla integrada",
+      "sentences": [
+        "Thermalright ha presentado un soporte para evitar que las tarjetas gráficas pesadas se inclinen dentro del ordenador.",
+        "El accesorio incluye una base magnética y un brazo metálico que se ajusta entre 20 y 160 milímetros.",
+        "Su pantalla IPS vertical de 4,58 pulgadas puede mostrar datos de los componentes, imágenes y animaciones mediante el programa de Thermalright.",
+        "Se conecta por USB y se ha listado en Estados Unidos por 59,90 dólares."
+      ],
+      "sources": [
+        {
+          "name": "Tom’s Hardware",
+          "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
+          "publishedAt": "2026-12-26T17:30:00Z"
+        }
+      ]
+    }
+  ]
+}
