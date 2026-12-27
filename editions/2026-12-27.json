@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "vodafone-reino-unido-incidente-datos-diciembre-2026",
+      "category": "Seguridad",
+      "title": "Vodafone confirma que un incidente expuso datos de clientes en el Reino Unido",
+      "sentences": [
+        "Vodafone confirmó que un acceso no autorizado detectado el 22 de diciembre afectó a menos de 25.000 clientes en el Reino Unido.",
+        "La información varía según el cliente e incluye en algunos casos datos personales, datos de una cuenta bancaria o datos parciales de tarjetas.",
+        "La compañía retiró de servicio los sistemas afectados y avisó directamente a los clientes a los que pudo afectar el incidente.",
+        "Según los avisos de Vodafone, las contraseñas de banca en línea y los códigos PIN quedaron fuera de los datos expuestos."
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+          "publishedAt": "2026-12-27T17:18:49Z"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+          "publishedAt": "2026-12-27T16:40:59Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "rogers-canada-avisos-clientes-internet-television-diciembre-2026",
+      "category": "Seguridad",
+      "title": "Rogers alerta del acceso indebido a datos de clientes de internet y televisión",
+      "sentences": [
+        "La operadora canadiense Rogers notificó un incidente en una herramienta interna de atención a clientes de internet y televisión.",
+        "El sistema se utiliza para atender cuentas residenciales y de empresas en Ontario, Nuevo Brunswick y Terranova.",
+        "Entre los datos expuestos figuran nombres, direcciones, teléfonos, correos electrónicos y números de cuenta de Rogers.",
+        "Según Rogers, las contraseñas y los datos financieros quedaron fuera de la exposición, y el alcance total sigue sin conocerse."
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+          "publishedAt": "2026-12-27T15:37:46Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "samsung-display-qd-oled-1100hz-ces-2027",
+      "category": "Hardware",
+      "title": "Samsung Display llevará al CES un panel QD-OLED de 27 pulgadas capaz de alcanzar 1.100 Hz",
+      "sentences": [
+        "Samsung Display anunció que mostrará en el CES de Las Vegas un panel QD-OLED de 27 pulgadas con dos modos de funcionamiento.",
+        "Uno prioriza la resolución y alcanza 600 hercios, mientras que el otro sube la frecuencia de actualización hasta 1.100 hercios.",
+        "También presentará un panel de 31,5 pulgadas que funciona a 360 hercios en 4K y ofrece otros modos de 520 y 680 hercios.",
+        "La compañía prevé comercializar otro panel de 31,5 pulgadas con resolución 5K en la segunda mitad de 2027."
+      ],
+      "sources": [
+        {
+          "name": "Samsung Display",
+          "url": "https://global.samsungdisplay.com/31509",
+          "publishedAt": "2026-12-27"
+        },
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Samsung-unveils-world-s-first-1-100-Hz-QD-OLED-panel.1489188.0.html",
+          "publishedAt": "2026-12-27T11:29:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "sk-hynix-hbm4e-ocho-capas-32gb-produccion-2026",
+      "category": "Hardware",
+      "title": "SK hynix inicia la producción en serie de memorias HBM4E de 32 GB",
+      "sentences": [
+        "SK hynix anunció que ha empezado a fabricar en serie la memoria HBM4E destinada a aceleradores de inteligencia artificial.",
+        "La primera variante de producción combina ocho capas de memoria y suma 32 GB de capacidad por conjunto.",
+        "El fabricante declara una velocidad de más de 16 gigabits por segundo por pin y una mejora de más del 20 % en eficiencia energética frente a su HBM4.",
+        "La producción permite a sus clientes evaluar componentes antes de integrarlos y se suma a las muestras de 48 GB que ya había enviado."
+      ],
+      "sources": [
+        {
+          "name": "SK hynix",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "publishedAt": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "storyKey": "shotcut-27-1-alpha-vulkan-coproducer-2026",
+      "category": "Audio y vídeo",
+      "title": "Shotcut prueba una edición de vídeo que mantiene más trabajo en la tarjeta gráfica",
+      "sentences": [
+        "La versión alfa de Shotcut 27.1 introduce un modo Vulkan para acelerar el procesamiento en Windows, macOS y Linux.",
+        "La nueva cadena pasa por la tarjeta gráfica la decodificación, los filtros, la vista previa y la codificación compatibles, reduciendo las transferencias a la memoria del sistema.",
+        "También incorpora Coproducer, un asistente opcional que permite consultar la documentación y puede utilizar un modelo de IA local.",
+        "El equipo de Shotcut prevé publicar la versión estable a finales de enero de 2027."
+      ],
+      "sources": [
+        {
+          "name": "Shotcut",
+          "url": "https://github.com/mltframework/shotcut/releases/tag/v26.12.26",
+          "publishedAt": "2026-12-27T00:24:12Z"
+        },
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Free-video-editor-Shotcut-previews-end-to-end-GPU-acceleration-and-optional-local-AI.1489319.0.html",
+          "publishedAt": "2026-12-27T13:17:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "dav1d-1-6-concorde-decodificacion-multihilo-av1",
+      "category": "Open source",
+      "title": "dav1d 1.6 acelera la decodificación de vídeo AV1 en procesadores con muchos hilos",
+      "sentences": [
+        "VideoLAN ha publicado dav1d 1.6, una actualización de su decodificador abierto de vídeo AV1.",
+        "El nuevo planificador reduce los bloqueos entre tareas y los cambios de contexto cuando se utilizan muchos hilos.",
+        "Las cifras recogidas por Phoronix apuntan a una mejora aproximada del 12 % con 32 hilos y del 40 % con 64 en las pruebas indicadas.",
+        "El cambio beneficia a equipos que decodifican AV1 en el procesador cuando no utilizan aceleración por hardware."
+      ],
+      "sources": [
+        {
+          "name": "Phoronix",
+          "url": "https://www.phoronix.com/news/dav1d-1.6-Released",
+          "publishedAt": "2026-12-27T11:18:30Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "asahi-trackpad-virtualizacion-m3-informe-linux-7-4-2026",
+      "category": "Open source",
+      "title": "Asahi Linux mejora el panel táctil de los Mac y prepara la virtualización con chips M3",
+      "sentences": [
+        "El proyecto Asahi Linux informó de avances en la compatibilidad de los Mac con procesadores de Apple.",
+        "Uno de los cambios mejora el rechazo de la palma al usar el panel táctil y otro permite configurar su mecanismo háptico.",
+        "El equipo ha enviado al kernel parches para llevar a los chips M3 los ajustes que permiten ejecutar máquinas virtuales con aceleración.",
+        "El informe también recoge trabajo inicial para arrancar Linux en equipos con M5, con soporte todavía en desarrollo."
+      ],
+      "sources": [
+        {
+          "name": "Phoronix",
+          "url": "https://www.phoronix.com/news/Asahi-Linux-EOY2026",
+          "publishedAt": "2026-12-27T11:00:46Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "apitrace-15-captura-reproduccion-direct3d-12",
+      "category": "Desarrollo",
+      "title": "APITrace 15 ya puede registrar y reproducir llamadas de Direct3D 12",
+      "sentences": [
+        "APITrace 15 añade captura y reproducción de llamadas de Direct3D 12 a la herramienta abierta que usan los desarrolladores para investigar fallos gráficos.",
+        "La nueva versión conserva el orden de creación y destrucción de objetos en aplicaciones con varios hilos para reducir errores al reproducir las capturas.",
+        "En Windows también puede reproducir trazas de Direct3D 9 y 11 mediante Direct3D 12.",
+        "Cuando se produce un fallo durante la reproducción en Windows, los diagnósticos identifican la llamada que lo provocó."
+      ],
+      "sources": [
+        {
+          "name": "APITrace",
+          "url": "https://github.com/apitrace/apitrace/releases/tag/15.0",
+          "publishedAt": "2026-12-27T12:16:41Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "byd-jilin-estacion-numero-3000-carga-autopistas-diciembre-2026",
+      "category": "Movilidad",
+      "title": "BYD completa en Jilin su estación número 3.000 de recarga rápida en autopistas",
+      "sentences": [
+        "BYD terminó su estación número 3.000 de carga rápida en autopistas chinas en el área de servicio del lago Chagan, en la provincia de Jilin.",
+        "La empresa instala allí su tecnología de recarga de hasta 1.500 kilovatios para vehículos compatibles.",
+        "En una prueba de BYD en Mohe, cuatro coches pasaron del 20 al 97 % de batería en doce minutos tras permanecer al aire libre a treinta grados bajo cero.",
+        "El fabricante dice que quiere añadir otras 3.000 estaciones de este tipo a la red de autopistas durante 2027."
+      ],
+      "sources": [
+        {
+          "name": "Electrek",
+          "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/",
+          "publishedAt": "2026-12-27T16:36:40Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "nintendo-switch-2-baterias-reino-unido-irlanda-diciembre-2026",
+      "category": "Videojuegos",
+      "title": "Nintendo pone a la venta baterías de repuesto para su Switch 2 en Reino Unido e Irlanda",
+      "sentences": [
+        "Nintendo ha publicado fichas de venta para kits de sustitución de batería de una revisión europea de Switch 2 en sus tiendas de Reino Unido e Irlanda.",
+        "El kit de la consola figura a 37,99 libras en Reino Unido y a 44,99 euros en Irlanda.",
+        "También hay baterías para el mando Pro y referencias distintas para cada uno de los Joy-Con 2.",
+        "Antes de comprar conviene comprobar la referencia del dispositivo, porque los kits se anuncian para modelos concretos de la consola y sus mandos."
+      ],
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Nintendo-now-selling-Switch-2-console-and-controller-battery-replacements-at-steep-prices.1489087.0.html",
+          "publishedAt": "2026-12-27T03:37:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "xiaomi-power-bank-20000-45w-boost-venta-europea-2026",
+      "category": "Hardware",
+      "title": "La batería externa de Xiaomi de 20.000 mAh con cable integrado empieza a venderse en Europa",
+      "sentences": [
+        "Xiaomi ha empezado a vender la Power Bank 20000 45W Boost en varios mercados europeos, entre ellos Francia, Reino Unido y Rumanía.",
+        "El accesorio tiene un cable USB-C integrado, un segundo conector USB-C y un puerto USB-A.",
+        "El cable integrado y el puerto USB-C admiten hasta 45 vatios por separado y el puerto USB-A llega a 22,5 vatios.",
+        "La batería permite conectar hasta tres dispositivos a la vez y su precio anunciado en Francia es de 39,99 euros."
+      ],
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Xiaomi-s-new-20-000mAh-power-bank-with-added-safety-features-goes-on-sale-in-multiple-countries.1489158.0.html",
+          "publishedAt": "2026-12-27T15:31:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "godox-p300-impresora-termica-portatil-diciembre-2026",
+      "category": "Fotografía",
+      "title": "Godox presenta una impresora de bolsillo que saca fotos en escala de grises",
+      "sentences": [
+        "La Godox P300 es una impresora térmica portátil que imprime en dieciséis niveles de gris con una resolución de 300 puntos por pulgada.",
+        "Utiliza rollos de papel térmico y admite versiones adhesivas, etiquetas y papel fotográfico en gris.",
+        "Permite imprimir varias copias o dividir una imagen en partes para montarla después en un formato mayor.",
+        "Se recarga mediante USB-C, pesa unos 179 gramos y se ha anunciado en Estados Unidos por 49 dólares."
+      ],
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Godox-s-new-instant-printer-prints-in-grayscale-and-costs-49.1489222.0.html",
+          "publishedAt": "2026-12-27T11:20:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "retroid-pocket-flip-3-presentacion-reservas-diciembre-2026",
+      "category": "Videojuegos",
+      "title": "Retroid renueva su consola plegable con una pantalla AMOLED de 120 Hz",
+      "sentences": [
+        "La consola portátil Retroid Pocket Flip 3 incorpora una pantalla AMOLED de seis pulgadas y una frecuencia de 120 hercios.",
+        "Retroid emplea el procesador Qualcomm QCS8550 y equipa 12 GB de memoria en el modelo inicial.",
+        "La versión básica con 128 GB parte de 289 dólares y el fabricante ofrece variantes con 256 y 512 GB de almacenamiento.",
+        "La compañía prevé empezar a enviar las primeras unidades a finales de enero de 2027."
+      ],
+      "sources": [
+        {
+          "name": "Notebookcheck en español",
+          "url": "https://www.notebookcheck.org/Retroid-Pocket-Flip-3-se-lanza-con-12-GB-de-RAM-y-hasta-512-GB-de-almacenamiento-por-289.1489229.0.html",
+          "publishedAt": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "storyKey": "asus-rs720a-pcie-6-servidor-cables-mcio-mxio-2026",
+      "category": "Hardware",
+      "title": "Un servidor de Asus distribuye conexiones PCIe 6.0 por cables internos de cobre",
+      "sentences": [
+        "El servidor RS720A de Asus usa conectores compactos y cables internos de cobre para distribuir las conexiones PCIe 6.0 desde la placa base.",
+        "En la configuración descrita por Tom’s Hardware, el equipo enlaza 32 unidades SSD con procesadores AMD EPYC de la serie 9006.",
+        "Algunas conexiones también permiten instalar tarjetas de expansión mediante adaptadores separados de la placa principal.",
+        "Esta disposición permite variar la combinación de almacenamiento y tarjetas de red en diferentes configuraciones del servidor."
+      ],
+      "sources": [
+        {
+          "name": "Tom’s Hardware",
+          "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
+          "publishedAt": "2026-12-27T15:20:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "youtube-visibilidad-canal-enlaces-compartidos-mensajes-2026",
+      "category": "Web y privacidad",
+      "title": "YouTube permite ocultar los datos del canal al compartir enlaces desde la aplicación",
+      "sentences": [
+        "YouTube ha incorporado a su función de mensajes una opción para controlar si se muestran los datos del canal al compartir un enlace desde la aplicación.",
+        "Según la ayuda de Google, las personas elegibles que reciben un enlace pueden responder dentro de YouTube con la configuración predeterminada.",
+        "El ajuste de visibilidad del canal para enlaces compartidos se encuentra en los controles de privacidad de la cuenta.",
+        "Cambiarlo permite seguir enviando vídeos sin compartir los datos del canal para iniciar un chat."
+      ],
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2353644/youtube-messaging-feature-doxxing-risk-change-channel-visibility-setting/",
+          "publishedAt": "2026-12-27T17:15:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "walmart-sams-club-pagos-app-google-apple-diciembre-2026",
+      "category": "Tecnología",
+      "title": "Walmart empieza a mostrar Google Pay y Apple Pay en las compras de su aplicación",
+      "sentences": [
+        "Usuarios de Estados Unidos ya ven Google Pay en el pago de la aplicación de Walmart para Android, según comprobó 9to5Google.",
+        "La misma opción se ha visto en Chrome y en la aplicación de Sam’s Club para Android.",
+        "Apple Pay empieza a aparecer para usuarios de iPhone como parte del mismo despliegue de pagos web y móviles.",
+        "Walmart espera completar la incorporación a comienzos de 2027 y el acceso puede variar entre cuentas durante el despliegue."
+      ],
+      "sources": [
+        {
+          "name": "9to5Google",
+          "url": "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/",
+          "publishedAt": "2026-12-27T12:00:00Z"
+        }
+      ]
+    }
+  ]
+}
