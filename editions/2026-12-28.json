@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "gmail-gmailify-pop-web-enviar-como-enero-2027",
+      "category": "Google",
+      "title": "Gmail mantendrá Enviar como tras retirar Gmailify y la descarga POP desde su web",
+      "sentences": [
+        "Google retirará en enero de 2027 Gmailify y la recogida de correo de otras cuentas mediante POP en la versión web de Gmail.",
+        "Con Gmailify dejarán de aplicarse a esas cuentas externas funciones como la clasificación automática y el filtro de correo no deseado de Gmail.",
+        "El correo ya importado seguirá en la bandeja y Google conservará la opción Enviar como para responder desde otra dirección.",
+        "La aplicación móvil de Gmail seguirá permitiendo añadir cuentas externas por separado, a través de IMAP y, en Android, también por POP."
+      ],
+      "sources": [
+        {
+          "name": "MuyComputer",
+          "url": "https://www.muycomputer.com/2026/12/28/gmail-se-despide-de-dos-funciones-pero-google-indulta-a-una-tercera/",
+          "publishedAt": "2026-12-28T16:11:42Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "atencion-clientela-espana-fin-plazo-adaptacion-diciembre-2026",
+      "category": "Regulación",
+      "title": "Termina el plazo para que las operadoras adapten su atención al cliente a la nueva ley",
+      "sentences": [
+        "El 28 de diciembre concluye el plazo general de adaptación para las empresas sujetas a la ley española de atención a la clientela, entre ellas las operadoras de telecomunicaciones.",
+        "La norma exige atender, de media, el 95 % de las solicitudes de atención personalizada en menos de tres minutos desde que se pida.",
+        "Cuando haya un contestador automático o un asistente conversacional, la opción de solicitar atención de una persona debe estar accesible durante la llamada.",
+        "Las empresas también deben evitar cortar una comunicación por un tiempo de espera elevado."
+      ],
+      "sources": [
+        {
+          "name": "Xataka Móvil",
+          "url": "https://www.xatakamovil.com/movil-y-sociedad/hoy-entra-vigor-ley-que-obliga-a-tu-operador-compania-gas-a-atenderte-tres-minutos-contestadores-automaticos",
+          "publishedAt": "2026-12-28T08:08:30Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "aliexpress-comision-europea-aprobacion-plan-dsa-2026",
+      "category": "Regulación",
+      "title": "Bruselas acepta el plan de AliExpress para combatir los productos ilegales",
+      "sentences": [
+        "La Comisión Europea aceptó el plan de AliExpress para corregir deficiencias en la detección y reducción del riesgo de venta de productos ilegales.",
+        "El plan reúne siete medidas, entre ellas mejoras en la forma de evaluar los riesgos y actuación frente a los productos prohibidos detectados en la plataforma.",
+        "La empresa tiene hasta el 4 de septiembre de 2027 para implantarlas, según la Comisión.",
+        "Una auditoría externa e independiente revisará el cumplimiento y Bruselas supervisará la aplicación del plan."
+      ],
+      "sources": [
+        {
+          "name": "Xataka Móvil",
+          "url": "https://www.xatakamovil.com/movil-y-sociedad/oficial-2027-aliexpress-tendra-que-cumplir-siete-normas-no-te-cuelen-falsificaciones",
+          "publishedAt": "2026-12-28T17:06:46Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "springer-nature-interrupcion-publicaciones-diciembre-2026",
+      "category": "Seguridad",
+      "title": "Springer Nature suspende sus webs y sistemas de publicación tras un incidente de seguridad",
+      "sentences": [
+        "Springer Nature suspendió parte de su infraestructura tras detectar un incidente de seguridad el 24 de diciembre.",
+        "La interrupción afecta al acceso a revistas de Nature, Springer y BioMed Central y alcanza a las plataformas de envío y revisión de artículos.",
+        "La editorial trabaja con especialistas externos y afirma que por ahora no tiene indicios de que los registros de investigación se hayan visto afectados.",
+        "La empresa espera recuperar el acceso por fases y todavía no ha dado una fecha para normalizar todos los servicios."
+      ],
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+          "publishedAt": "2026-12-28T15:13:05Z"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+          "publishedAt": "2026-12-28T15:46:39Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "mistral-vibe-notificacion-entornos-temporales-diciembre-2026",
+      "category": "Seguridad",
+      "title": "Mistral avisa a usuarios de Vibe tras detectar un acceso a entornos temporales",
+      "sentences": [
+        "Mistral notificó a algunos clientes un acceso no autorizado a entornos de ejecución de su asistente de programación Vibe.",
+        "La investigación de la compañía acota el incidente a un número limitado de entornos creados los días 3 y 4 de noviembre que estaban activos durante el acceso.",
+        "Mistral no ha podido establecer qué datos se copiaron, aunque en los entornos podía haber código, archivos de trabajo o historiales de sesiones.",
+        "La compañía recomienda a los clientes afectados revocar o sustituir las credenciales que hubieran guardado en esos entornos."
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "publishedAt": "2026-12-28T15:45:22Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "muse-meta-buzon-agente-whatsapp-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "Meta empieza a dar a su asistente Muse una dirección de correo propia",
+      "sentences": [
+        "Meta ha empezado a habilitar direcciones de correo para Muse, su asistente disponible también desde WhatsApp.",
+        "La dirección está vinculada a la cuenta de Muse y permite que el agente se comunique con servicios externos sin usar el buzón personal.",
+        "Los usuarios que tengan acceso pueden elegir un identificador desde el asistente, tanto en la aplicación independiente como en WhatsApp.",
+        "Según comprobó Xataka, el identificador no puede modificarse después de registrarlo."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/robotica-e-ia/muse-acaba-activar-cuentas-correo-asi-puedes-tener-tu-propio-email-vuele",
+          "publishedAt": "2026-12-28T15:30:47Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "eeuu-modernizacion-controles-exportacion-chips-diciembre-2026",
+      "category": "Regulación",
+      "title": "La ley estadounidense sobre exportación de chips avanza tras la decisión de Trump de no vetarla",
+      "sentences": [
+        "Donald Trump anunció que dejará avanzar sin su firma la ley estadounidense de modernización de los controles de exportación.",
+        "La medida aprobada por el Congreso endurece las restricciones para vender hardware avanzado y equipos de fabricación a países como China.",
+        "El texto recibió el apoyo de las dos cámaras la semana anterior y la fecha prevista de entrada en vigor es el 1 de enero de 2027.",
+        "El Gobierno chino anunció que estudiará contramedidas si la norma entra en vigor."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/empresas-y-economia/nueva-ley-chips-eeuu-para-frenar-fuga-a-china-marca-antes-despues-sale-adelante-firma-trump",
+          "publishedAt": "2026-12-28T13:38:18Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "bookedos-eink-boox-go-7-android-17-diciembre-2026",
+      "category": "Android",
+      "title": "BookedOS adapta Android 17 a los lectores con pantalla de tinta electrónica",
+      "sentences": [
+        "BookedOS es un sistema abierto basado en Android 17 que adapta el funcionamiento de las aplicaciones a las pantallas de tinta electrónica.",
+        "Su motor de imagen decide cómo refrescar cada cambio y permite aplicar distintos ajustes según la aplicación.",
+        "Incluye un teclado pensado para ese tipo de pantalla, un lector de libros y herramientas para notas manuscritas.",
+        "El primer dispositivo admitido es el Boox Go 7 monocromo de segunda generación y el proyecto sigue en pruebas."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/libros-electronicos/bookedos-quiere-arreglar-android-pantallas-tinta-electronica-sistema-basado-android-17-google",
+          "publishedAt": "2026-12-28T16:30:49Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "samsung-ces-2027-bomba-calor-recuperacion-climatizacion",
+      "category": "Domótica",
+      "title": "Samsung mostrará una bomba de calor que aprovecha el aire acondicionado para calentar agua",
+      "sentences": [
+        "Samsung anunció que mostrará en Las Vegas nuevas soluciones de climatización para viviendas y edificios comerciales.",
+        "Su sistema EHS recupera calor durante la refrigeración para producir agua caliente sanitaria al mismo tiempo.",
+        "La unidad exterior se conecta al módulo hidráulico mediante tuberías de agua, lo que facilita la instalación donde hay restricciones para los conductos de refrigerante.",
+        "Samsung también mostrará equipos que ajustan desde el propio dispositivo la capacidad del compresor según los datos de temperatura, humedad y carga."
+      ],
+      "sources": [
+        {
+          "name": "Samsung Newsroom",
+          "url": "https://news.samsung.com/global/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027",
+          "publishedAt": "2026-12-28T08:00:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "nothing-phone-4c-presentacion-india-2026",
+      "category": "Lanzamientos",
+      "title": "Nothing presenta en India el Phone (4c) con pantalla de 120 Hz",
+      "sentences": [
+        "Nothing presentó el Phone (4c) para India por 23.999 rupias y ha anunciado su disponibilidad a partir del 8 de enero.",
+        "Su pantalla alcanza los 120 hercios y el teléfono incorpora una batería de 5.200 miliamperios hora.",
+        "El dispositivo tiene 4 GB de memoria, incluye una toma de auriculares y sale con Android 16.",
+        "La marca promete dos años de actualizaciones del sistema y por ahora la disponibilidad confirmada se limita al mercado indio."
+      ],
+      "sources": [
+        {
+          "name": "9to5Google",
+          "url": "https://9to5google.com/2026/12/28/nothing-phone-4c-specs-price/",
+          "publishedAt": "2026-12-28T15:40:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "microsoft-teams-politica-extensiones-adjuntos-diciembre-2026",
+      "category": "Seguridad",
+      "title": "Teams permite a los administradores personalizar qué tipos de adjuntos se bloquean",
+      "sentences": [
+        "Microsoft Teams permite a las organizaciones ajustar las extensiones que bloquea su protección frente a archivos adjuntos peligrosos.",
+        "La política puede aplicarse a archivos de conversaciones y canales con la protección correspondiente habilitada.",
+        "Las organizaciones que elijan una lista propia tendrán que mantenerla, ya que los cambios de la lista recomendada de Microsoft no se trasladan automáticamente.",
+        "Los responsables de Teams pueden volver a los valores predeterminados para recuperar las actualizaciones de esa lista."
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+          "publishedAt": "2026-12-28T13:28:56Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "exchange-online-smtp-basica-desactivacion-enero-2027",
+      "category": "Cloud",
+      "title": "Exchange Online empezará a desactivar la autenticación básica para el envío SMTP",
+      "sentences": [
+        "Microsoft prevé desactivar por defecto la autenticación básica de SMTP en Exchange Online a partir de finales de enero de 2027.",
+        "El cambio afecta a las aplicaciones y equipos que envían correo mediante Exchange Online con el método de inicio de sesión antiguo.",
+        "Los clientes existentes dispondrán de opciones temporales para mantener el servicio mientras adaptan las aplicaciones que todavía dependan de ese método.",
+        "Para las organizaciones nuevas, Microsoft señala OAuth como mecanismo de autenticación admitido."
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+          "publishedAt": "2026-12-28T14:39:18Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "paco-kioku-portapapeles-ocr-local-macos-2026",
+      "category": "Apple",
+      "title": "Paco permite buscar texto dentro de las capturas copiadas en el Mac",
+      "sentences": [
+        "El desarrollador Kioku ha publicado Paco, un gestor del portapapeles para Mac que puede buscar texto dentro de las imágenes copiadas.",
+        "La aplicación hace el reconocimiento de caracteres de forma local y permite seleccionar una parte de una captura para copiar su texto.",
+        "También ofrece herramientas para recortar, anotar y redimensionar imágenes antes de pegarlas.",
+        "Por defecto conserva hasta mil elementos durante treinta días y permite mantener disponibles los que el usuario fije."
+      ],
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Paco-New-Mac-clipboard-manager-adds-offline-OCR-and-image-editing.1489756.0.html",
+          "publishedAt": "2026-12-28T17:31:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "asrock-deskmeet-x600-steamos-ces-2027",
+      "category": "Videojuegos",
+      "title": "ASRock prepara una versión de su ordenador compacto DeskMeet X600 con SteamOS",
+      "sentences": [
+        "ASRock prepara una demostración en el CES de una variante del DeskMeet X600 que utiliza SteamOS.",
+        "El equipo parte de un chasis de ocho litros que admite procesadores de sobremesa de la plataforma AM5 y una tarjeta gráfica reemplazable.",
+        "Notebookcheck describe una configuración de demostración con una tarjeta gráfica Radeon de 16 GB.",
+        "ASRock todavía no ha detallado el precio, el resto de configuraciones ni la disponibilidad comercial de la nueva variante."
+      ],
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/ASRock-bringing-its-own-Steam-Machine-to-CES-2027.1490349.0.html",
+          "publishedAt": "2026-12-28T17:23:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "svitzer-balder-remolcador-gotemburgo-bateria-6mwh-2026",
+      "category": "Movilidad",
+      "title": "Un remolcador con una batería de 6 MWh empieza a operar en el puerto de Gotemburgo",
+      "sentences": [
+        "El remolcador Svitzer Balder ha llegado al puerto de Gotemburgo para incorporarse a las operaciones de asistencia a buques.",
+        "Su sistema eléctrico cuenta con una batería de 6 megavatios hora y una potencia de propulsión de unos 7.100 caballos.",
+        "Svitzer espera utilizar sus capacidades para escoltar barcos de gran tamaño y operar cuando el viento sea más fuerte.",
+        "El remolcador conserva generadores diésel compatibles con combustible HVO como respaldo para trayectos o situaciones que requieran más autonomía."
+      ],
+      "sources": [
+        {
+          "name": "Electrek",
+          "url": "https://electrek.co/2026/12/28/powerful-plugboat-new-electric-tug-packs-over-7000-hp-and-a-6-mwh-battery/",
+          "publishedAt": "2026-12-28T13:50:22Z"
+        }
+      ]
+    }
+  ]
+}
