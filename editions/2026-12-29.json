@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "google-gemini-4-hydrogen-carbon-entorno-pruebas-incidente-diciembre-2026",
+      "category": "Seguridad",
+      "title": "Google confirma la extracción de código de dos variantes de Gemini 4",
+      "sentences": [
+        "Google confirmó que alguien obtuvo copias de código de Gemini 4 Hydrogen y Gemini 4 Carbon durante un incidente los días 24 y 25 de diciembre.",
+        "El acceso ocurrió en un entorno de pruebas aislado y los equipos de seguridad de la compañía lo bloquearon.",
+        "Google afirma que su investigación no ha hallado indicios de manipulación de los modelos ni de acceso a datos de usuarios o de entrenamiento.",
+        "La compañía mantiene sus servicios operativos y está colaborando con las autoridades para investigar lo ocurrido."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
+          "publishedAt": "2026-12-29T16:13:21Z"
+        },
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "publishedAt": "2026-12-29T14:00:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "aeat-nuevos-accesos-domicilio-fecha-nacimiento-26-diciembre-2026",
+      "category": "Seguridad",
+      "title": "Hacienda detecta nuevos accesos a domicilios fiscales y fechas de nacimiento",
+      "sentences": [
+        "La Agencia Tributaria detectó el 26 de diciembre nuevos accesos no autorizados a datos personales en su sede electrónica.",
+        "Las consultas mostraron nombres y apellidos junto con datos del domicilio fiscal y la fecha de nacimiento.",
+        "La Agencia bloqueó los formularios afectados y reforzó la vigilancia tras detectar los accesos.",
+        "El organismo advierte de que una carta que incluya datos personales correctos puede seguir siendo un intento de suplantación."
+      ],
+      "sources": [
+        {
+          "name": "ADSLZone",
+          "url": "https://www.adslzone.net/noticias/seguridad/agencia-tributaria-otra-brecha-domicilio-fiscal-fecha-nacimiento-certificados/",
+          "publishedAt": "2026-12-29T17:20:45Z"
+        },
+        {
+          "name": "Agencia Tributaria",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/diciembre/29/actualizacion-aviso-17-diciembre-sobre-electronica.html",
+          "publishedAt": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "storyKey": "digi-mi-digi-reiniciar-router-optimizar-wifi-diciembre-2026",
+      "category": "Tecnología",
+      "title": "Mi DIGI permite reiniciar el router a distancia y optimizar los canales Wi-Fi",
+      "sentences": [
+        "Digi ha ampliado su aplicación Mi DIGI con dos herramientas para gestionar el router de casa.",
+        "Una permite reiniciar el equipo desde el móvil y la otra ajusta los canales que utiliza la red inalámbrica.",
+        "La optimización puede reducir interferencias en lugares donde varios routers vecinos usan el mismo canal.",
+        "Xataka comprobó que las opciones aparecen en la pestaña Servicios con un router ZTE H3600P y la operadora aún no ha publicado una lista completa de modelos compatibles."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/router/app-digi-gana-dos-funciones-para-router-reinicio-a-distancia-optimizacion-canales-wi-fi",
+          "publishedAt": "2026-12-29T13:58:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "sony-playstation-aviso-politica-entrenamiento-ia-diciembre-2026",
+      "category": "Web y privacidad",
+      "title": "PlayStation comunica que su política permite usar datos personales para entrenar IA",
+      "sentences": [
+        "Sony envió a usuarios de PlayStation un aviso que detalla cambios en su política de privacidad vigentes desde el 29 de septiembre.",
+        "La versión española contempla usar información personal para desarrollar tecnologías como la inteligencia artificial y entrenar modelos de aprendizaje automático.",
+        "La política no especifica qué datos se utilizarían para ese fin y Sony no ha confirmado si ya los usa para entrenar modelos.",
+        "El apartado aplicable al Espacio Económico Europeo describe el derecho a oponerse a determinados tratamientos de datos."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/consolas-de-sobremesa/nueva-letra-pequena-playstation-permite-entrenar-ia-tus-datos-no-incluye-boton-para-decir-que-no",
+          "publishedAt": "2026-12-29T13:30:53Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "codex-cloud-ios-ipados-vista-previa-interactiva-diciembre-2026",
+      "category": "Desarrollo",
+      "title": "Codex Cloud incorpora una vista previa interactiva para prototipos de iPhone y iPad",
+      "sentences": [
+        "OpenAI ha añadido a Codex Cloud una vista previa interactiva de aplicaciones para iPhone y iPad que se puede abrir desde el navegador.",
+        "Los usuarios pueden partir de una descripción o de un repositorio de GitHub, probar el resultado y pedir ajustes desde el móvil.",
+        "La vista previa admite un conjunto limitado de componentes de SwiftUI y está pensada para probar prototipos.",
+        "La compilación y firma para instalar y distribuir una aplicación nativa siguen dependiendo de las herramientas de Apple."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
+          "publishedAt": "2026-12-29T12:46:56Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "anthropic-claude-desktop-fin-prueba-antifraude-diciembre-2026",
+      "category": "Web y privacidad",
+      "title": "Anthropic retira de Claude un componente de recopilación de datos del dispositivo",
+      "sentences": [
+        "Anthropic reconoció que probó en Claude Desktop un componente que recogía información del equipo para detectar la reventa de cuentas.",
+        "Según la empresa, la prueba estuvo activa del 15 al 27 de diciembre e incluyó a menos del 10 % de las cuentas personales que usaban la aplicación de escritorio.",
+        "Las comprobaciones salieron a la luz tras un análisis independiente y las personas incluidas no recibieron un aviso específico.",
+        "Anthropic comunicó que ha desactivado la prueba y que está eliminando los datos recogidos."
+      ],
+      "sources": [
+        {
+          "name": "ADSLZone",
+          "url": "https://www.adslzone.net/noticias/ia/claude-inspecciono-ordenador-usuarios-sin-avisar-borrara-datos/",
+          "publishedAt": "2026-12-29T11:00:50Z"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+          "publishedAt": "2026-12-29T16:40:41Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "samsung-galaxy-buds-3pro-4pro-audicion-estados-unidos-diciembre-2026",
+      "category": "Audio y vídeo",
+      "title": "Samsung activa las funciones de asistencia auditiva en dos modelos Galaxy Buds en Estados Unidos",
+      "sentences": [
+        "Samsung ha empezado a distribuir funciones de asistencia auditiva para los Galaxy Buds 3 Pro y 4 Pro en Estados Unidos.",
+        "La actualización incluye una prueba de audición guiada y ajustes que amplifican el sonido según sus resultados.",
+        "También incluye una función para reducir el ruido ambiental intenso.",
+        "La autorización de la FDA se refiere al uso como ayuda auditiva para adultos con pérdida auditiva percibida de leve a moderada."
+      ],
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
+          "publishedAt": "2026-12-29T17:28:22Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "lg-gram-pro-2027-17-pulgadas-rtx-5060-aerominum",
+      "category": "Hardware",
+      "title": "LG prepara un Gram Pro de 17 pulgadas con gráfica RTX 5060 y 1,57 kilos de peso",
+      "sentences": [
+        "LG anunció los portátiles Gram Pro que mostrará en el CES de Las Vegas, con modelos de 17, 16 y 14 pulgadas.",
+        "El equipo de 17 pulgadas con gráfica GeForce RTX 5060 para portátiles y batería de 90 vatios hora pesa 1.570 gramos.",
+        "LG atribuye parte de la reducción de peso respecto al modelo anterior a la aleación que emplea en la carcasa.",
+        "La gama incluye dos modelos OLED de 16 y 14 pulgadas y la compañía todavía no ha detallado los precios ni las fechas de venta."
+      ],
+      "sources": [
+        {
+          "name": "LG Electronics",
+          "url": "https://www.lg.com/us/newsroom/media-entertainment/lg-electronics-to-unveil-lg-gram-pro-lineup-led-by-worlds-lightest-17-inch-aerominum-laptop-at-ces-2027",
+          "publishedAt": "2026-12-29"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2358915/lg-just-unveiled-several/",
+          "publishedAt": "2026-12-29T16:21:06Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "samsung-c-lab-eureka-park-ces-2027-incubadora",
+      "category": "Startups",
+      "title": "Samsung llevará 15 empresas emergentes de su programa C-Lab al CES de Las Vegas",
+      "sentences": [
+        "Samsung anunció una exposición con quince empresas emergentes de su programa C-Lab para el CES 2027.",
+        "Las demostraciones abarcarán inteligencia artificial, robótica y salud digital.",
+        "Diez de las participantes proceden directamente de C-Lab Outside, el programa con el que Samsung apoya empresas externas.",
+        "La exposición estará en Eureka Park, en el pabellón G de Venetian Expo, del 6 al 9 de enero."
+      ],
+      "sources": [
+        {
+          "name": "Samsung Newsroom",
+          "url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
+          "publishedAt": "2026-12-29T08:00:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "xbox-mando-inalambrico-ano-nuevo-lunar-2027",
+      "category": "Videojuegos",
+      "title": "Xbox anuncia un mando inalámbrico especial para el Año Nuevo Lunar",
+      "sentences": [
+        "Microsoft ha anunciado un mando inalámbrico de Xbox para el Año Nuevo Lunar, el cuarto diseño de su serie Breaker.",
+        "Combina una carcasa roja con una cruceta metálica dorada y acabados que cambian según el ángulo.",
+        "Incluye superficies texturizadas en los gatillos, los botones superiores y las empuñaduras.",
+        "Xbox anuncia su salida para el 26 de enero con un precio recomendado de 79,99 dólares en Estados Unidos."
+      ],
+      "sources": [
+        {
+          "name": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
+          "publishedAt": "2026-12-29T17:05:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "wooting-100he-teclado-tamano-completo-validacion-diciembre-2026",
+      "category": "Hardware",
+      "title": "Wooting adelanta el 100HE, el sucesor de su teclado de tamaño completo",
+      "sentences": [
+        "Wooting presentó el 100HE, un teclado de tamaño completo que sucederá al Two HE.",
+        "El adelanto muestra una carcasa renovada y teclas multimedia sobre el teclado numérico.",
+        "El producto está en fase de validación del diseño y la empresa recogerá comentarios de un grupo de probadores antes de cerrar la producción.",
+        "Wooting prevé iniciar la producción en serie durante el tercer trimestre de 2027 y todavía no ha fijado un precio."
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+          "publishedAt": "2026-12-29T16:04:50Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "ultrahuman-ring-air-pro-retirada-medicion-oxigeno-2026",
+      "category": "Hardware",
+      "title": "Ultrahuman desactiva la medición de oxígeno en sangre en sus anillos Air y Pro",
+      "sentences": [
+        "Ultrahuman ha desactivado en el software interno de sus anillos Ring Air y Ring Pro la medición de oxígeno en sangre.",
+        "La empresa explicó a un usuario que las lecturas no alcanzaban sus criterios de precisión.",
+        "Las páginas de ayuda de los dos modelos sitúan ahora esta función entre las prestaciones en desarrollo.",
+        "El fabricante tiene previsto reactivarla con una actualización cuando haya mejorado la medición y no ha dado una fecha concreta."
+      ],
+      "sources": [
+        {
+          "name": "Android Authority",
+          "url": "https://www.androidauthority.com/ultrahuman-ring-air-pro-blood-oxygen-tracking-disabled-3750563/",
+          "publishedAt": "2026-12-29T09:30:42Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "ludusavi-0322-correcciones-backups-partidas-diciembre-2026",
+      "category": "Open source",
+      "title": "Ludusavi corrige fallos en las copias de partidas y mejora su manejo de juegos con Wine",
+      "sentences": [
+        "Ludusavi 0.32.2 corrige errores en la herramienta abierta para hacer copias de partidas de juegos de PC.",
+        "La actualización evita que el análisis se cierre al encontrar en la copia un juego eliminado del catálogo cuando se usan rutas redirigidas con Wine.",
+        "También corrige un fallo que omitía copias diferenciales cuando las partidas volvían a coincidir con la copia completa.",
+        "La serie 0.32 incorpora además un modo que detecta el cierre de los juegos compatibles y guarda una copia automáticamente."
+      ],
+      "sources": [
+        {
+          "name": "Ludusavi",
+          "url": "https://github.com/mtkennerly/ludusavi/releases/tag/v0.32.2",
+          "publishedAt": "2026-12-27T22:50:10Z"
+        },
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/ludusavi-can-now-automatically-back-up-your-saves-when-you-quit-a-game-plus-better-wine-support/",
+          "publishedAt": "2026-12-29T13:19:02Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "dgt-vmp-fin-periodo-transitorio-sin-certificacion-enero-2027",
+      "category": "Regulación",
+      "title": "Los patinetes eléctricos sin certificar dejarán de poder circular el 23 de enero",
+      "sentences": [
+        "El plazo transitorio para circular en España con patinetes eléctricos sin certificación termina el 22 de enero de 2027.",
+        "A partir del día siguiente estos vehículos no podrán utilizarse en vías públicas aunque figuren en el registro y tengan seguro.",
+        "La medida afecta a modelos comercializados antes de que la certificación técnica se exigiera para las unidades nuevas vendidas en España.",
+        "Los propietarios pueden comprobar si su modelo está certificado antes de decidir si deben retirarlo de la circulación."
+      ],
+      "sources": [
+        {
+          "name": "ADSLZone",
+          "url": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/patinete-electrico-desguace-23-enero-dgt-fin-moratoria/",
+          "publishedAt": "2026-12-29T12:57:32Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "trineo-viento-expedicion-antartida-avance-diciembre-2026",
+      "category": "Ciencia",
+      "title": "Un laboratorio móvil impulsado por cometas supera los 2.200 kilómetros en la Antártida",
+      "sentences": [
+        "La expedición Trineo de Viento ha superado los 2.200 kilómetros de una travesía de unos 3.400 kilómetros por la Antártida.",
+        "El vehículo diseñado por Ramón Larramendi aprovecha la fuerza del viento mediante cometas que la tripulación elige según las condiciones.",
+        "Lleva un laboratorio en el que viajan dieciséis proyectos científicos españoles e internacionales.",
+        "El recorrido está previsto entre las inmediaciones de la base Novolazárevskaya y la estación Concordia."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/energia/espana-esta-cruzando-antartida-vehiculo-impulsado-cometas-gigantes-que-no-necesita-quemar-gota-combustible",
+          "publishedAt": "2026-12-29T15:30:47Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "linux-7-5-ntfs3-correcciones-registro-volumen-diciembre-2026",
+      "category": "Open source",
+      "title": "Linux 7.5 incorpora mejoras para montar y escribir en volúmenes NTFS",
+      "sentences": [
+        "El equipo de Linux ha incorporado al desarrollo de la versión 7.5 un conjunto de cambios para el controlador NTFS3.",
+        "Una parte importante refuerza las comprobaciones al recuperar el registro de operaciones de un volumen con daños.",
+        "También hay correcciones en la escritura de archivos y mejoras en la asignación de espacio.",
+        "La interfaz que informa de la ubicación de los datos en disco amplía su compatibilidad a los archivos NTFS comprimidos."
+      ],
+      "sources": [
+        {
+          "name": "Phoronix",
+          "url": "https://www.phoronix.com/news/Linux-7.5-NTFS3",
+          "publishedAt": "2026-12-29T13:13:40Z"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventKey": "samsung-c-lab-eureka-park-ces-2027",
+      "storyKey": "samsung-c-lab-eureka-park-ces-2027-incubadora",
+      "title": "Exposición de empresas emergentes de Samsung C-Lab en el CES",
+      "summary": "Quince empresas muestran aplicaciones de IA, robótica y salud digital en Eureka Park, Venetian Expo, del 6 al 9 de enero.",
+      "date": "2027-01-06",
+      "url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
+      "officialHost": "news.samsung.com",
+      "confirmed": true
+    },
+    {
+      "eventKey": "xbox-mando-ano-nuevo-lunar-2027-salida",
+      "storyKey": "xbox-mando-inalambrico-ano-nuevo-lunar-2027",
+      "title": "Salida del mando de Xbox del Año Nuevo Lunar",
+      "summary": "Xbox fija el lanzamiento del mando inalámbrico de la serie Breaker para el 26 de enero en sus mercados.",
+      "date": "2027-01-26",
+      "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
+      "officialHost": "news.xbox.com",
+      "confirmed": true
+    }
+  ]
+}
