@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "mora-la-nova-eurohpc-candidatura-gigafactoria-diciembre-2026",
+      "category": "Inteligencia artificial",
+      "title": "Móra la Nova es la sede de la candidatura española para una gigafactoría europea de IA",
+      "sentences": [
+        "El consorcio español que aspira a una gigafactoría europea de inteligencia artificial presentó el 29 de diciembre su propuesta a EuroHPC.",
+        "El proyecto identifica Móra la Nova, en Tarragona, como la sede confirmada por sus promotores.",
+        "Una ampliación a Madrid dependería de una decisión posterior de los socios del proyecto.",
+        "La convocatoria prevé seleccionar hasta tres proyectos en esa categoría y contempla una aportación europea de hasta mil millones de euros por proyecto, sujeta al presupuesto y los límites del concurso."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
+          "publishedAt": "2026-12-30T15:13:48Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "snapchat-acuerdo-fiscales-proteccion-adolescentes-diciembre-2026",
+      "category": "Regulación",
+      "title": "Snapchat acuerda con fiscales de Estados Unidos limitar el tiempo de uso de adolescentes",
+      "sentences": [
+        "Snap alcanzó un acuerdo con 39 fiscales generales de Estados Unidos para reforzar las protecciones de sus usuarios adolescentes.",
+        "Entre las medidas previstas figura un límite diario de 90 minutos para parte de las funciones, con excepciones para los mensajes y algunos contenidos.",
+        "También se ofrecerán una opción de recomendaciones sin personalizar, controles parentales adicionales y restricciones nocturnas por defecto.",
+        "Snap prevé pagar unos 350 millones de dólares en ocho cuotas anuales a las jurisdicciones que ya participan."
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+          "publishedAt": "2026-12-30T15:23:46Z"
+        },
+        {
+          "name": "Snap",
+          "url": "https://newsroom.snap.com/snap-attorneys-general-new-protections-for-teens-on-snapchat",
+          "publishedAt": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "storyKey": "nasa-eei-restaura-circuito-b-bomba-repuesto-diciembre-2026",
+      "category": "Ciencia",
+      "title": "La Estación Espacial Internacional recupera su circuito de refrigeración tras instalar una bomba",
+      "sentences": [
+        "Anil Menon y Joshua Kutryk terminaron el 29 de diciembre la reparación de uno de los dos circuitos externos de refrigeración de la estación espacial.",
+        "En su tercera salida conectaron cuatro líneas de fluido a la bomba de repuesto y trasladaron la unidad averiada a una plataforma exterior.",
+        "El equipo de Tierra puso en marcha la bomba y la NASA confirmó que el circuito B está funcionando con normalidad.",
+        "La tripulación irá recuperando sistemas y experimentos que quedaron sin alimentación cuando falló el circuito."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/espacio/nasa-ha-tenido-que-salir-al-espacio-tres-veces-plena-navidad-para-arreglar-refrigeracion-eei-suerte-todo-se-ha-solucionado-completo",
+          "publishedAt": "2026-12-30T13:00:54Z"
+        },
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+          "publishedAt": "2026-12-29"
+        }
+      ],
+      "image": {
+        "url": "https://images-assets.nasa.gov/image/iss075e0330129/iss075e0330129~large.jpg",
+        "alt": "Anil Menon durante la segunda caminata para reparar la refrigeración de la estación espacial. Foto de NASA/Anil Menon.",
+        "credit": "NASA/Anil Menon"
+      }
+    },
+    {
+      "storyKey": "spacex-lunarlink-solicitud-fcc-605-satelites-diciembre-2026",
+      "category": "Tecnología",
+      "title": "SpaceX solicita permiso para una red de comunicaciones y navegación lunar",
+      "sentences": [
+        "SpaceX presentó ante la FCC estadounidense una solicitud para desplegar 605 satélites de una red denominada Lunarlink.",
+        "El expediente plantea situar 288 satélites en órbita de la Luna para enlazar con tripulaciones y equipos que trabajen en la superficie.",
+        "La propuesta combina comunicaciones, navegación y sincronización y contempla enviar parte de los datos a través de la red Starlink.",
+        "El proyecto permanece en fase de solicitud regulatoria y aún carece de calendario de despliegue confirmado."
+      ],
+      "sources": [
+        {
+          "name": "ADSLZone",
+          "url": "https://www.adslzone.net/noticias/redes/spacex-lunarlink-605-satelites-luna-internet-fcc/",
+          "publishedAt": "2026-12-30T07:57:13Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "dgt-reactiva-matriculaciones-expedientes-completos-diciembre-2026",
+      "category": "Movilidad",
+      "title": "La DGT retoma la matriculación de expedientes completos tras el incidente informático",
+      "sentences": [
+        "La Dirección General de Tráfico ha reanudado las matriculaciones de vehículos cuyos expedientes ya tienen toda la documentación necesaria.",
+        "Algunas gestiones que se hacían por internet han vuelto temporalmente al procedimiento presencial en papel.",
+        "El plan de recuperación da prioridad a los servicios esenciales y contempla restablecer después los trámites electrónicos y el intercambio de información con terceros.",
+        "La DGT prevé comprobar la seguridad de cada sistema antes de reconectarlo y todavía no ha dado una fecha para recuperar toda la actividad."
+      ],
+      "sources": [
+        {
+          "name": "ADSLZone",
+          "url": "https://www.adslzone.net/e-movilidad/noticias-en-marcha/dgt-ciberataque-recuperacion-tramites-matriculacion-tres-fases/",
+          "publishedAt": "2026-12-30T09:12:13Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "pixel-camera-coach-retirada-31-enero-2027",
+      "category": "Fotografía",
+      "title": "Google retirará el asistente de fotografía Camera Coach de los Pixel 10 y 11",
+      "sentences": [
+        "Google avisó por correo de que el 31 de enero retirará Camera Coach de la aplicación de cámara de los Pixel 10 y 11.",
+        "La función analizaba la escena y sugería cambios de encuadre o posición antes de tomar una fotografía.",
+        "La retirada será automática y, según el aviso de Google, las fotos y vídeos que ya estén guardados seguirán disponibles.",
+        "La compañía remite a los consejos de fotografía presentes en la aplicación de cámara y en My Pixel."
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+          "publishedAt": "2026-12-30T11:00:48Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "deepin-27-wayland-modo-elegante-diciembre-2026",
+      "category": "Open source",
+      "title": "Deepin 27 recupera la barra flotante de su escritorio y estrena compositor Wayland",
+      "sentences": [
+        "La distribución Deepin ha publicado su versión 27 con cambios en el escritorio y en la compatibilidad gráfica.",
+        "El modo elegante vuelve con una barra de tareas flotante que separa los controles, los accesos a aplicaciones y la bandeja del sistema.",
+        "El proyecto también estrena su compositor propio para Wayland.",
+        "El instalador mantiene los núcleos Linux 6.6 y 6.18 como opciones y permite probar Linux 7.3."
+      ],
+      "sources": [
+        {
+          "name": "MuyLinux",
+          "url": "https://www.muylinux.com/2026/12/30/deepin-27/",
+          "publishedAt": "2026-12-30T12:31:46Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "niri-2612-atajos-globales-wayland-diciembre-2026",
+      "category": "Open source",
+      "title": "Niri 26.12 añade atajos globales para aplicaciones en el escritorio Wayland",
+      "sentences": [
+        "Niri 26.12 actualiza el compositor Wayland que organiza sus ventanas en columnas desplazables.",
+        "Las aplicaciones compatibles pueden registrar atajos globales mediante el portal del escritorio y mediante un protocolo adicional.",
+        "La actualización también permite configurar acciones que se ejecutan al soltar una tecla.",
+        "El sistema de atajos revisa cómo combina caracteres de distintas distribuciones de teclado para respetar mejor la configuración del usuario."
+      ],
+      "sources": [
+        {
+          "name": "Niri",
+          "url": "https://github.com/niri-wm/niri/releases/tag/v26.12",
+          "publishedAt": "2026-12-29T13:41:35Z"
+        },
+        {
+          "name": "Phoronix",
+          "url": "https://www.phoronix.com/news/Niri-26.12-Released",
+          "publishedAt": "2026-12-30T11:37:08Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "nvidia-va-api-vulkan-video-codigo-linux-2026",
+      "category": "Desarrollo",
+      "title": "Nvidia publica una implementación abierta de VA-API sobre Vulkan Video",
+      "sentences": [
+        "Nvidia ha publicado código para utilizar VA-API, una interfaz de aceleración de vídeo, sobre Vulkan Video.",
+        "El controlador delega la decodificación y la codificación en Vulkan y emplea la GPU para otras operaciones de procesamiento.",
+        "El proyecto documenta pruebas con FFmpeg y Chromium en Linux.",
+        "La implementación puede servir en otros controladores de GPU que admitan las extensiones necesarias de Vulkan Video."
+      ],
+      "sources": [
+        {
+          "name": "Phoronix",
+          "url": "https://www.phoronix.com/news/NVIDIA-VA-API-On-Vulkan",
+          "publishedAt": "2026-12-30T11:11:44Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "bigscreen-distribuye-estaciones-steamvr-htc-diciembre-2026",
+      "category": "Realidad virtual",
+      "title": "Bigscreen empieza a distribuir las estaciones de seguimiento SteamVR 2.0",
+      "sentences": [
+        "Bigscreen ha empezado a vender estaciones de seguimiento SteamVR 2.0 fabricadas por HTC.",
+        "Son dispositivos externos que ayudan a determinar la posición de los visores y mandos compatibles dentro de la zona de juego.",
+        "La primera fase se limita a Estados Unidos, donde la estación cuesta 229 dólares al comprar un visor Bigscreen Beyond 2 o 2e.",
+        "Bigscreen prevé ofrecerlas por separado y ampliar la distribución a otros países durante las próximas semanas."
+      ],
+      "sources": [
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/steamvr-base-stations-will-live-on-thanks-to-bigscreen/",
+          "publishedAt": "2026-12-30T16:17:13Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "mariadb-politica-contribuciones-asistidas-ia-diciembre-2026",
+      "category": "Desarrollo",
+      "title": "MariaDB pide identificar el uso significativo de IA al enviar cambios al proyecto",
+      "sentences": [
+        "MariaDB Server admite contribuciones asistidas por inteligencia artificial con los mismos criterios de revisión que el resto del código.",
+        "Su política pide declarar la herramienta y su versión cuando hayan aportado una parte significativa del cambio.",
+        "La persona que envía la contribución debe ser capaz de explicarla, depurarla y responder por su calidad y procedencia.",
+        "El proyecto también pide comprobar que el código sugerido pueda incorporarse de acuerdo con las licencias y el acuerdo de contribución."
+      ],
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+          "publishedAt": "2026-12-30T11:59:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "discopup-nintendo-switch-lanzamiento-espana-2026",
+      "category": "Videojuegos",
+      "title": "La aventura española Discopup llega a Nintendo Switch con textos en español",
+      "sentences": [
+        "Discopup, una aventura independiente creada por dos desarrolladores de Granada, llegó el 29 de diciembre al catálogo de Nintendo Switch.",
+        "El juego mezcla el humor y el terror en la historia de una foca que intenta entrar en una discoteca reservada a perros.",
+        "Esta versión incluye textos en español e inglés, funciona en modo portátil o televisor y es compatible con el mando Pro.",
+        "La descarga ocupa unos 811 MB y permite guardar partidas en la nube a los suscriptores de Nintendo Switch Online."
+      ],
+      "sources": [
+        {
+          "name": "La Manzana Mordida",
+          "url": "https://lamanzanamordida.net/noticias/recomendaciones/nintendo-switch-discopup/",
+          "publishedAt": "2026-12-30T15:00:54Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "t-mobile-t-satellite-activacion-temporales-este-eeuu-diciembre-2026",
+      "category": "Tecnología",
+      "title": "T-Mobile abre su conexión por satélite en zonas afectadas por temporales en Estados Unidos",
+      "sentences": [
+        "T-Mobile ha activado su servicio de conexión por satélite para clientes con teléfonos compatibles en zonas afectadas por el temporal invernal.",
+        "La medida cubre partes de Virginia, Virginia Occidental y Washington D. C. cuando falta la señal de la red móvil terrestre.",
+        "El servicio T-Satellite utiliza satélites Starlink y su modalidad habitual incluye mensajería y algunas aplicaciones compatibles.",
+        "La operadora no ha precisado cuánto durará la activación ni qué funciones de datos están disponibles con esta medida de emergencia."
+      ],
+      "sources": [
+        {
+          "name": "Android Authority",
+          "url": "https://www.androidauthority.com/t-mobile-satellite-connectivity-winter-storms-3750879/",
+          "publishedAt": "2026-12-30T08:41:00Z"
+        },
+        {
+          "name": "T-Mobile",
+          "url": "https://www.t-mobile.com/news/community/t-mobile-shares-preparedness-tips-ahead-of-noreaster",
+          "publishedAt": "2026-12-28T02:35:14Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "warhounds-xbox-parche-tamano-instalacion-diciembre-2026",
+      "category": "Videojuegos",
+      "title": "Una actualización reduce de unos 100 GB a 18 GB la instalación de Warhounds en Xbox",
+      "sentences": [
+        "El equipo de Warhounds publicó una actualización que reduce de unos 100 GB a 18 GB el espacio que ocupa el juego en Xbox.",
+        "Los desarrolladores atribuyeron el exceso de tamaño a una opción innecesaria en la configuración con la que se preparaba la versión de consola.",
+        "Esa configuración también aumentaba el consumo de memoria y contribuía a que el juego se cerrara de manera inesperada.",
+        "El estudio afirma que el parche conserva el contenido y la calidad gráfica de la versión anterior."
+      ],
+      "sources": [
+        {
+          "name": "Windows Central",
+          "url": "https://www.windowscentral.com/gaming/xbox/warhounds-developer-fixes-major-xbox-issue-shrinking-the-game-from-100gb-to-just-18gb",
+          "publishedAt": "2026-12-30T14:21:21Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "switchbot-ai-art-frame-2-prueba-tinta-color-diciembre-2026",
+      "category": "Hardware",
+      "title": "El marco de tinta electrónica a color de SwitchBot amplía su gama a tres tamaños",
+      "sentences": [
+        "La segunda generación del marco digital Art Frame de SwitchBot utiliza una pantalla de tinta electrónica a color y se vende en tres tamaños.",
+        "La versión de 13,3 pulgadas que probó The Verge permite cambiar las imágenes sin mantener un cable de alimentación conectado.",
+        "El probador observó que las fotografías de colores intensos perdían saturación y que costaba ver el marco en espacios con poca luz porque carece de iluminación frontal.",
+        "En Estados Unidos, el modelo pequeño parte de 169,99 dólares y el de 13,3 pulgadas cuesta 399,99 dólares."
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+          "publishedAt": "2026-12-30T14:00:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "ceph-linux-7-5-ancho-banda-perf-diciembre-2026",
+      "category": "Cloud",
+      "title": "Linux 7.5 incorpora cambios para acelerar el almacenamiento distribuido Ceph",
+      "sentences": [
+        "El desarrollo de Linux 7.5 ya incorpora cambios en el cliente del sistema de archivos distribuido Ceph.",
+        "Uno reduce la espera entre tareas que competían por un bloqueo en el sistema de mensajes.",
+        "Otros cambios ajustan el modo de entrada y salida diferida para el trabajo de varios clientes y optimizan algunas cargas de almacenamiento.",
+        "Los responsables del cambio observaron en casos concretos entre cuatro y cinco veces más ancho de banda de lectura y entre dos y tres veces más de escritura."
+      ],
+      "sources": [
+        {
+          "name": "Phoronix",
+          "url": "https://www.phoronix.com/news/Linux-7.5-Ceph",
+          "publishedAt": "2026-12-30T10:57:32Z"
+        }
+      ]
+    }
+  ]
+}
