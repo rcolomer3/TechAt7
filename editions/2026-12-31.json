@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-31",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "anthropic-intentos-intrusion-fallidos-diciembre-2026",
+      "category": "Seguridad",
+      "title": "Anthropic afirma que bloqueó los intentos de intrusión de esta semana",
+      "sentences": [
+        "Dario Amodei, consejero delegado de Anthropic, confirmó que la compañía bloqueó intentos de intrusión durante los últimos días de diciembre.",
+        "Según la información recogida por El País, la empresa no tiene indicios de que se hayan extraído datos de clientes, código o modelos.",
+        "Amodei señaló que Anthropic ya ha reasignado parte de su personal técnico a labores de seguridad.",
+        "El directivo anticipó que la compañía reforzará ese trabajo en enero y lo situará entre sus prioridades para 2027."
+      ],
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/tecnologia/2026-12-31/anthropic-frena-una-tentativa-de-ciberataque-apenas-dias-despues-del-robo-de-codigo-que-sufrio-la-ia-de-google.html",
+          "publishedAt": "2026-12-31T12:00:56Z"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+          "publishedAt": "2026-12-31T16:14:11Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "caixabank-cierre-preventivo-portales-secundarios-diciembre-2026",
+      "category": "Seguridad",
+      "title": "CaixaBank limita el acceso a varias webs secundarias por precaución",
+      "sentences": [
+        "CaixaBank sustituyó por avisos preventivos de seguridad el acceso a varias páginas de su grupo.",
+        "Entre los portales que mostraban el aviso el 31 de diciembre estaban VidaCaixa, CaixaBank Payments & Consumer y MoneyToPay.",
+        "La entidad indicó que su aplicación y su web comercial seguían operativas.",
+        "CaixaBank atribuyó la medida a trabajos preventivos y todavía no ha dado una fecha para reabrir los portales afectados."
+      ],
+      "sources": [
+        {
+          "name": "ADSLZone",
+          "url": "https://www.adslzone.net/noticias/fintech/caixabank-medidas-preventivas-portales-web-fuera-servicio-imagin-vidacaixa/",
+          "publishedAt": "2026-12-31T10:25:05Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "nasa-artemis-iii-sls-short-stack-rampa-prueba-carga-diciembre-2026",
+      "category": "Ciencia",
+      "title": "La NASA lleva a la rampa el núcleo del cohete de Artemis III para probar la carga de combustible",
+      "sentences": [
+        "La NASA trasladó el 28 de diciembre a la rampa 39B del Centro Espacial Kennedy la etapa central del cohete SLS y sus dos propulsores sólidos.",
+        "Los técnicos ensayarán la carga de hidrógeno y oxígeno líquidos para verificar unas conexiones rediseñadas y practicar la cuenta atrás.",
+        "La agencia sitúa el 6 de enero como primera fecha posible para ese ensayo en tierra.",
+        "Artemis III prevé enviar a cuatro astronautas a la órbita terrestre baja para probar maniobras de acoplamiento con versiones de prueba de vehículos de alunizaje."
+      ],
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+          "publishedAt": "2026-12-31T15:38:20Z"
+        },
+        {
+          "name": "NASA Artemis",
+          "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+          "publishedAt": "2026-12-30T19:21:39Z"
+        }
+      ],
+      "image": {
+        "url": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg?resize=768,1152",
+        "alt": "La etapa central del cohete SLS de Artemis III sale del edificio de ensamblaje con sus dos propulsores. Foto de NASA/John Kraus.",
+        "credit": "NASA/John Kraus"
+      }
+    },
+    {
+      "storyKey": "california-menores-redes-juez-rechaza-suspension-diciembre-2026",
+      "category": "Regulación",
+      "title": "Un juez permite que California aplique su ley sobre redes sociales para menores de 16 años",
+      "sentences": [
+        "Un juez federal rechazó la petición de Google, Meta y TikTok de suspender la entrada en vigor de una ley de California sobre redes sociales.",
+        "La norma restringe que las plataformas ofrezcan a menores de 16 años funciones como la reproducción automática y las recomendaciones personalizadas.",
+        "Las compañías alegaron que la ley vulneraba la libertad de expresión y que chocaba con protecciones federales aplicables a las plataformas.",
+        "La decisión permite la entrada en vigor de la ley el 1 de enero y Google ha anunciado que recurrirá la resolución."
+      ],
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
+          "publishedAt": "2026-12-31T11:38:47Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "zoho-acceso-sistema-contactos-clientes-diciembre-2026",
+      "category": "Seguridad",
+      "title": "Zoho investiga un acceso no autorizado a registros de atención al cliente",
+      "sentences": [
+        "Zoho confirmó que un tercero obtuvo acceso a dos cuentas de empleados y alcanzó un sistema interno de registros de interacciones con clientes.",
+        "La empresa revocó el acceso y aseguró las cuentas afectadas mientras comprueba si hubo más actividad irregular.",
+        "Según Zoho, la información almacenada por clientes en sus aplicaciones y sus credenciales de acceso quedaron fuera del incidente.",
+        "La compañía prevé contactar directamente con los clientes afectados y todavía no ha publicado su número."
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+          "publishedAt": "2026-12-31T14:45:30Z"
+        },
+        {
+          "name": "ManageEngine",
+          "url": "https://www.manageengine.com/blog/general/manageengine-customers-are-not-affected-by-the-zoho-security-incident.html",
+          "publishedAt": "2026-12-31T09:47:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "gigabyte-aorus-siete-monitores-ces-2027-triple-modo",
+      "category": "Hardware",
+      "title": "Gigabyte adelanta siete monitores Aorus y amplía las opciones para alternar resolución y fluidez",
+      "sentences": [
+        "Gigabyte presentó un adelanto de su gama Aorus para 2027, con siete monitores previstos para el CES.",
+        "Seis modelos utilizan paneles OLED y cinco pueden alternar entre tres combinaciones de resolución y frecuencia.",
+        "Uno de ellos, el FO32U36MP de 31,5 pulgadas, ofrece 360 hercios en 4K, 520 en QHD y 680 en Full HD.",
+        "La gama también incluye un modelo IPS de 27 pulgadas que pasa de 165 hercios en 4K a 480 hercios en Full HD."
+      ],
+      "sources": [
+        {
+          "name": "MuyComputer",
+          "url": "https://www.muycomputer.com/2026/12/31/gigabyte-presenta-sus-monitores-aorus-para-2027-con-oled-y-triple-modo/",
+          "publishedAt": "2026-12-31T11:10:51Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "apple-macbook-pro-15-2019-lista-obsoletos-diciembre-2026",
+      "category": "Apple",
+      "title": "Apple incorpora el último MacBook Pro de 15 pulgadas a su lista de equipos obsoletos",
+      "sentences": [
+        "Apple clasificó como obsoleto el MacBook Pro de 15 pulgadas que lanzó en 2019.",
+        "La clasificación pone fin al servicio de reparación de hardware general que prestan Apple y sus centros de servicio autorizados.",
+        "La política de Apple permite en determinados portátiles una reparación exclusivamente de batería durante un máximo de diez años, según las piezas disponibles.",
+        "El equipo de 2019 fue el último MacBook Pro de 15 pulgadas antes de que Apple lo sustituyera por un modelo de 16."
+      ],
+      "sources": [
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/",
+          "publishedAt": "2026-12-31T16:29:59Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "office-macos-autoupdate-487-cambio-certificado-enero-2027",
+      "category": "Microsoft",
+      "title": "Office para Mac pide actualizar su gestor de descargas antes del cambio de certificado",
+      "sentences": [
+        "Microsoft pide instalar AutoUpdate 4.87 o posterior a más tardar el 31 de enero para seguir recibiendo las actualizaciones de Office para Mac.",
+        "El cambio se debe a que el 1 de febrero Apple retirará la autoridad que respalda el certificado utilizado por el instalador anterior.",
+        "Las versiones antiguas de AutoUpdate no aceptan el certificado de sustitución y pueden dejar de descargar parches.",
+        "La medida se aplica a las instalaciones gestionadas por AutoUpdate y quienes superen la fecha pueden instalar después la versión actual del gestor."
+      ],
+      "sources": [
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/31/office-mac-updates-stop-after-january-31/",
+          "publishedAt": "2026-12-31T12:35:25Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "ladybird-alpha-windows-x64-diciembre-2026",
+      "category": "Open source",
+      "title": "El navegador independiente Ladybird publica su primera alfa para Windows",
+      "sentences": [
+        "Ladybird ha estrenado una versión alfa de su navegador independiente para ordenadores Windows de 64 bits.",
+        "La compilación nativa utiliza el motor de sus versiones para macOS y Linux y dibuja las páginas mediante Direct3D.",
+        "También aprovecha la GPU para descodificar vídeo e integra servicios de Windows como el corrector ortográfico y los controles multimedia.",
+        "El proyecto presenta la versión como una prueba y solicita informes sobre errores y sitios que no funcionen bien."
+      ],
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719",
+          "publishedAt": "2026-12-31T14:09:47Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "endeavouros-triton-plasma-wayland-cosmic-sway-diciembre-2026",
+      "category": "Open source",
+      "title": "EndeavourOS Triton usa Wayland al arrancar desde la imagen de instalación",
+      "sentences": [
+        "EndeavourOS publicó Triton, una imagen de instalación renovada de su distribución basada en Arch Linux.",
+        "Al arrancar desde la imagen, la sesión de prueba utiliza KDE Plasma con Wayland, que mejora el escalado en pantallas de alta resolución y máquinas virtuales.",
+        "El instalador ofrece el entorno COSMIC y sustituye la opción i3 por el gestor de ventanas Sway.",
+        "El proyecto añadió un selector manual de teclado al panel de la sesión de prueba para facilitar la elección durante la instalación."
+      ],
+      "sources": [
+        {
+          "name": "MuyLinux",
+          "url": "https://www.muylinux.com/2026/12/31/endeavouros-triton/",
+          "publishedAt": "2026-12-31T11:57:09Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "box64-046-paginas-16kb-recompilador-diciembre-2026",
+      "category": "Desarrollo",
+      "title": "Box64 amplía la compatibilidad de programas x86-64 con equipos de páginas de 16 KB",
+      "sentences": [
+        "Box64 0.4.6 mejora cómo ejecuta aplicaciones para procesadores x86-64 en equipos con otra arquitectura.",
+        "El proyecto amplió el soporte de equipos con páginas de memoria de 16 KB y señala que allí pueden funcionar Steam y más juegos.",
+        "También reorganizó los traductores dinámicos para las arquitecturas RISC-V de 64 bits y LoongArch de 64 bits.",
+        "La nueva versión puede compilarse como biblioteca para que programas nativos utilicen determinadas bibliotecas destinadas a equipos x86-64."
+      ],
+      "sources": [
+        {
+          "name": "Box64",
+          "url": "https://github.com/ptitSeb/box64/releases/tag/v0.4.6",
+          "publishedAt": "2026-12-30T19:48:45Z"
+        },
+        {
+          "name": "Phoronix",
+          "url": "https://www.phoronix.com/news/Box64-0.4.6-Released",
+          "publishedAt": "2026-12-31T00:05:06Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "flathub-informe-2026-mil-millones-actualizaciones",
+      "category": "Open source",
+      "title": "Flathub supera los mil millones de actualizaciones de aplicaciones en 2026",
+      "sentences": [
+        "El balance anual de Flathub registra más de mil millones de actualizaciones de aplicaciones distribuidas en 2026.",
+        "La tienda de software para Linux había distribuido 728 millones de actualizaciones el año anterior.",
+        "El informe también recoge más de 520 millones de nuevas descargas, un 19 % más que en 2025.",
+        "El catálogo alcanzó 3.878 aplicaciones el 28 de diciembre, lo que supone 626 más que un año antes."
+      ],
+      "sources": [
+        {
+          "name": "OMG! Ubuntu",
+          "url": "https://www.omgubuntu.co.uk/2026/12/flathub-1-billion-app-updates-2026",
+          "publishedAt": "2026-12-31T01:52:54Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "oppo-pad-6-f-lite-lanzamiento-francia-alemania-reino-unido-2026",
+      "category": "Android",
+      "title": "Oppo amplía a tres mercados europeos la venta de su Pad 6 F Lite de 12,6 pulgadas",
+      "sentences": [
+        "Oppo ha incorporado la Pad 6 F Lite Edition a sus tiendas en Francia, Alemania y Reino Unido.",
+        "La tableta con Android 17 utiliza una pantalla LCD de 12,6 pulgadas con una resolución de 2.400 por 1.600 píxeles y hasta 90 hercios.",
+        "La versión Lite combina 4 GB de memoria con 128 GB de almacenamiento y utiliza Wi-Fi para conectarse a internet.",
+        "Su batería de 11.000 miliamperios hora admite carga por cable de 45 vatios y el lápiz compatible se vende por separado."
+      ],
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Oppo-s-new-affordable-12-6-inch-tablet-with-11-000-mAh-battery-and-stylus-support-gets-wider-release.1492764.0.html",
+          "publishedAt": "2026-12-31T12:44:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "xteink-x4-classic-lector-magnetico-prueba-diciembre-2026",
+      "category": "Hardware",
+      "title": "El lector XTEINK X4 Classic aprovecha la trasera del móvil para llevar libros electrónicos",
+      "sentences": [
+        "Xataka probó el XTEINK X4 Classic, un lector de tinta electrónica de 68 gramos que puede sujetarse por imán a un teléfono compatible.",
+        "Las páginas se pasan mediante botones físicos y su pantalla mate está pensada para leer con luz ambiente.",
+        "El lector resulta fácil de llevar gracias a su grosor de 4,9 milímetros y permite ajustar aspectos como el tamaño de la letra.",
+        "La prueba encontró que la pantalla pequeña obliga a pasar página con más frecuencia y que hace falta luz externa en ambientes oscuros."
+      ],
+      "sources": [
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/analisis/xteink-x4-classic-analisis-caracteristicas-precio-especificaciones",
+          "publishedAt": "2026-12-31T15:00:48Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "whatsapp-ios-testflight-archivos-recibidos-panel-diciembre-2026",
+      "category": "Redes sociales",
+      "title": "WhatsApp prueba en el iPhone un panel para recuperar fotos, vídeos y enlaces recientes",
+      "sentences": [
+        "WhatsApp está probando en su beta para iPhone un panel que reúne fotos, vídeos y enlaces recibidos recientemente.",
+        "El acceso aparece en los ajustes de la aplicación para parte de los usuarios de TestFlight.",
+        "El panel identifica el chat y la hora en las fotos y los vídeos, mientras que los enlaces se muestran con su título y dirección.",
+        "La prueba se limita a elementos recientes recibidos en conversaciones y excluye el contenido de los chats con mensajes temporales."
+      ],
+      "sources": [
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/31/whatsapp-make-lost-photos-and-links-easier-to-find/",
+          "publishedAt": "2026-12-31T16:06:29Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "rave-apple-alerta-malware-amsterdam-fallo-difundido-diciembre-2026",
+      "category": "Regulación",
+      "title": "Un tribunal neerlandés exige a Apple corregir el aviso de malware sobre la aplicación Rave",
+      "sentences": [
+        "Un juzgado de Ámsterdam ordenó retirar el aviso que identificaba como maliciosa la aplicación Rave en los Mac de usuarios neerlandeses.",
+        "La resolución, fechada el 4 de diciembre y difundida esta semana por Rave, señala que Apple no acreditó la presencia de malware.",
+        "El juzgado también ordenó enviar una rectificación a los usuarios afectados en Países Bajos.",
+        "Rave afirma que Apple retiró el aviso el 22 de diciembre y después envió la corrección por correo."
+      ],
+      "sources": [
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/31/apple-blocked-app-malware-without-proof/",
+          "publishedAt": "2026-12-31T13:24:42Z"
+        }
+      ]
+    }
+  ]
+}
