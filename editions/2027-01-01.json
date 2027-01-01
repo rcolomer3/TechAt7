@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "language": "es",
+  "producer": "chatgpt",
+  "articles": [
+    {
+      "storyKey": "plaud-acceso-grabaciones-aws-aviso-fin-2026",
+      "category": "Seguridad",
+      "title": "Plaud confirma el acceso indebido a grabaciones y transcripciones de clientes",
+      "sentences": [
+        "Plaud ha confirmado que un tercero accedió a determinadas grabaciones, transcripciones y resúmenes generados con inteligencia artificial de algunos clientes.",
+        "La empresa detectó actividad irregular el 15 de diciembre en una parte de su almacenamiento en AWS y determinó el alcance sobre los archivos el 31 de diciembre.",
+        "Plaud afirma que cerró el acceso y avisó por correo a las personas afectadas, aunque sigue estudiando cómo identificar los archivos concretos para cada cliente.",
+        "La compañía dice que hasta ahora no ha encontrado pruebas de un uso indebido de los datos expuestos."
+      ],
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "publishedAt": "2027-01-01T16:50:29Z"
+        },
+        {
+          "name": "Plaud",
+          "url": "https://security.plaud.ai/notice",
+          "publishedAt": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "storyKey": "nasa-ley-autorizacion-2026-firma-diciembre",
+      "category": "Ciencia",
+      "title": "La nueva ley de la NASA respalda una base lunar y el uso de la estación espacial hasta 2032",
+      "sentences": [
+        "Estados Unidos promulgó el 30 de diciembre la ley de autorización de la NASA, que fija prioridades y autoriza niveles de financiación para el ejercicio fiscal de 2027.",
+        "La norma respalda la vuelta de astronautas a la superficie lunar y el objetivo de instalar los primeros elementos de una base antes de que termine 2030.",
+        "También prolonga hasta 2032 la política estadounidense de utilizar la Estación Espacial Internacional y apoya trasladar actividades de investigación a futuras estaciones comerciales.",
+        "La NASA quiere lanzar en 2027 la primera misión de su programa Moon Base para empezar a desplegar infraestructura en la Luna."
+      ],
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa/",
+          "publishedAt": "2027-01-01T03:02:03Z"
+        }
+      ],
+      "image": {
+        "url": "https://www.nasa.gov/wp-content/uploads/2026/12/geology-utilization-terrain-type-3.png?resize=768,432",
+        "alt": "Ilustración de tres astronautas en la superficie lunar. Crédito: NASA.",
+        "credit": "NASA"
+      }
+    },
+    {
+      "storyKey": "california-ab566-senal-privacidad-navegadores-efectiva-enero-2027",
+      "category": "Web y privacidad",
+      "title": "California exige a los navegadores una opción para rechazar la venta de datos personales",
+      "sentences": [
+        "La ley californiana AB 566 empieza a aplicarse el 1 de enero y obliga a los desarrolladores de navegadores cubiertos a ofrecer una opción para enviar una señal de privacidad.",
+        "El ajuste permite comunicar a los negocios que la persona se opone a la venta o al intercambio de sus datos personales.",
+        "Una vez activada, la preferencia puede acompañar al usuario al visitar distintas webs, lo que evita tener que comunicarla manualmente en cada una.",
+        "La ley también exige que las empresas expliquen en sus avisos públicos cómo funciona la señal y qué efecto pretende tener."
+      ],
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-this-privacy-switch-2027/",
+          "publishedAt": "2026-12-31T13:15:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "starcloud-constelacion-fcc-88000-autorizacion-diciembre-2026",
+      "category": "Cloud",
+      "title": "La FCC autoriza hasta 88.000 satélites de Starcloud para centros de datos orbitales",
+      "sentences": [
+        "La Comisión Federal de Comunicaciones de Estados Unidos ha autorizado a Starcloud a desplegar hasta 88.000 satélites en órbita terrestre baja.",
+        "La empresa quiere emplear la constelación para aportar capacidad de cómputo a tareas de inteligencia artificial.",
+        "Según Engadget, la autorización fija el 30 de diciembre de 2040 como fecha límite para completar el despliegue.",
+        "Es la segunda autorización estadounidense de este tipo después de la concedida en noviembre para la constelación Starmind de SpaceX."
+      ],
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+          "publishedAt": "2027-01-01T03:39:33Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "google-pixel-11-subida-tienda-eeuu-enero-2027",
+      "category": "Android",
+      "title": "Google encarece varias versiones del Pixel 11 en Estados Unidos",
+      "sentences": [
+        "La tienda estadounidense de Google ha subido el precio de varios Pixel 11, con los mayores incrementos en las variantes de más almacenamiento.",
+        "El Pixel 11 Pro de 256 gigabytes pasa de 1.099 a 1.199 dólares, y la versión de un terabyte sube 350 dólares.",
+        "El Pixel 11 Pro XL de entrada mantiene su precio, aunque las versiones de 512 gigabytes y un terabyte aumentan 80 y 250 dólares, respectivamente.",
+        "El Pixel 11 básico sigue partiendo de 899 dólares, de modo que el impacto depende del modelo y la capacidad elegidos."
+      ],
+      "sources": [
+        {
+          "name": "9to5Google",
+          "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/",
+          "publishedAt": "2027-01-01T16:49:46Z"
+        },
+        {
+          "name": "Droid Life",
+          "url": "https://www.droid-life.com/2027/01/01/google-adds-massive-price-increases-to-pixel-11-pro-series/",
+          "publishedAt": "2027-01-01T16:27:38Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "faa-acuerdo-air-space-intelligence-opcion-acciones-diciembre-2026",
+      "category": "Movilidad",
+      "title": "La autoridad aérea de Estados Unidos obtiene una opción sobre acciones de su proveedor de software",
+      "sentences": [
+        "La Administración Federal de Aviación de Estados Unidos ha firmado un acuerdo con Air Space Intelligence que le da acceso prioritario a tecnologías de gestión del tráfico aéreo.",
+        "La agencia recibe una opción para adquirir una participación en la empresa, sin desembolso inicial ni obligación de ejercerla.",
+        "El acuerdo amplía una colaboración que ya incluye SMART, una herramienta que ayuda a anticipar congestiones y formular recomendaciones sobre planes de vuelo.",
+        "El otro sistema en desarrollo reunirá datos de vuelos, meteorología y espacio aéreo para sustituir parte de las herramientas antiguas de gestión del tráfico."
+      ],
+      "sources": [
+        {
+          "name": "Administración Federal de Aviación de Estados Unidos",
+          "url": "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart",
+          "publishedAt": "2026-12-31"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+          "publishedAt": "2027-01-01T00:27:13Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "frore-airjet-mini-g3-anuncio-diciembre-2026",
+      "category": "Hardware",
+      "title": "Frore aumenta la capacidad de refrigeración de su AirJet Mini de 2,75 milímetros",
+      "sentences": [
+        "Frore Systems ha presentado el AirJet Mini G3, un módulo de refrigeración activa pensado para portátiles delgados.",
+        "Unas membranas que vibran a frecuencias ultrasónicas mueven el aire dentro del módulo, cuyo grosor se mantiene en 2,75 milímetros.",
+        "El fabricante cifra la disipación total en 10 vatios, de los cuales 8,8 corresponden al calor del componente que refrigera cuando el módulo consume 1,2 vatios.",
+        "Frore mostrará diseños de portátiles con el módulo en el CES de Las Vegas y todavía no ha dado una fecha de venta para los primeros equipos."
+      ],
+      "sources": [
+        {
+          "name": "Frore Systems",
+          "url": "https://www.froresystems.com/media-room/frore-systems-unveils-airjet-mini-g3-unleashing-performance-for-ultra-thin-silent-ai-notebooks",
+          "publishedAt": "2026-12-30"
+        },
+        {
+          "name": "Tom’s Hardware",
+          "url": "https://www.tomshardware.com/pc-components/cooling/frore-fanless-airjet-mini-g3-doubles-airflow-with-its-revamped-solid-state-mems-design-laptop-cooling-system-consumes-40-percent-less-power-packs-2-000-pa-of-back-pressure-into-a-2-75mm-slab",
+          "publishedAt": "2027-01-01T16:00:00Z"
+        }
+      ],
+      "image": {
+        "url": "https://cdn.prod.website-files.com/6387c57559192a038d78385f/6b344e2456c94c80a7721f41_AirJet%20Mini%20G3-p-800.png",
+        "alt": "Módulo de refrigeración AirJet Mini G3 de Frore Systems.",
+        "credit": "Frore Systems"
+      }
+    },
+    {
+      "storyKey": "proton-drive-cliente-linux-prueba-cerrada-enero-2027",
+      "category": "Cloud",
+      "title": "Proton Drive empieza a probar su aplicación para Linux con un grupo reducido",
+      "sentences": [
+        "Proton Drive ha dado acceso a una versión preliminar de su aplicación para Linux a un grupo reducido de suscriptores, según OMG Ubuntu.",
+        "Uno de los participantes probó la aplicación en Ubuntu y comprobó que podía sincronizar archivos y carpetas en las dos direcciones.",
+        "La versión en pruebas permite descargar archivos bajo demanda y marcar algunos para mantenerlos disponibles en el equipo.",
+        "El acceso es limitado y las funciones observadas corresponden a esa primera versión, que Proton prevé ampliar en actualizaciones posteriores."
+      ],
+      "sources": [
+        {
+          "name": "OMG Ubuntu",
+          "url": "https://www.omgubuntu.co.uk/2027/01/proton-drive-linux-app-in-testing",
+          "publishedAt": "2027-01-01T16:40:09Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "librecodec-windows-media-foundation-imagen-av1-enero-2027",
+      "category": "Microsoft",
+      "title": "LibreCodec amplía los formatos que Windows abre con sus aplicaciones integradas",
+      "sentences": [
+        "LibreCodec es un paquete gratuito que añade a Windows compatibilidad con formatos de vídeo, imagen y audio como HEVC, AV1 y HEIC.",
+        "Se integra con el reproductor multimedia y Fotos, y permite que el Explorador de archivos muestre miniaturas y propiedades de más tipos de archivo.",
+        "Entre los formatos probados hay tanto contenedores actuales, como MP4 y MKV, como formatos antiguos, como Bink y Smacker.",
+        "La versión analizada por Tom’s Hardware reprodujo 3.875 de los 3.912 archivos del conjunto de pruebas de FFmpeg citado por el medio."
+      ],
+      "sources": [
+        {
+          "name": "Tom’s Hardware",
+          "url": "https://www.tomshardware.com/software/windows/librecodec-adds-free-native-windows-support-for-hevc-and-av1-along-with-hundreds-of-video-image-and-audio-formats-software-can-also-act-as-a-drop-in-replacement-for-community-codec-packs",
+          "publishedAt": "2027-01-01T14:20:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "android-auto-aa-weather-prevision-voz-enero-2027",
+      "category": "Movilidad",
+      "title": "AA Weather muestra la previsión al conectar el móvil a Android Auto",
+      "sentences": [
+        "La aplicación gratuita AA Weather lleva la previsión meteorológica a la pantalla del coche cuando el teléfono se conecta a Android Auto.",
+        "Una vez configurada, puede mostrar el tiempo automáticamente y leerlo en voz alta si se activa esa función.",
+        "La aplicación incluye el español y admite grados Celsius o Fahrenheit y velocidades en kilómetros o millas por hora.",
+        "Se distribuye a través de Google Play y, según ADSLZone, se puede instalar sin activar las opciones de desarrollador de Android Auto."
+      ],
+      "sources": [
+        {
+          "name": "ADSLZone",
+          "url": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/android-auto-aa-weather-consultar-tiempo-sin-tocar-movil/",
+          "publishedAt": "2027-01-01T06:57:54Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "pm-studios-switch-2-cartuchos-completos-enero-2027",
+      "category": "Videojuegos",
+      "title": "PM Studios mantendrá los juegos completos en sus cartuchos de Switch 2",
+      "sentences": [
+        "Michael Yum, director de PM Studios, se ha comprometido en una entrevista a que las ediciones físicas de sus propios juegos de Switch 2 incluyan el juego completo en el cartucho.",
+        "Las tarjetas Game-Key Card funcionan de otra manera porque requieren descargar el juego antes de poder iniciarlo.",
+        "El compromiso se refiere a las ediciones físicas que controla la compañía, por lo que un socio puede elegir otro formato en un mercado que gestione por su cuenta.",
+        "Armatus y Dispatch se cuentan entre las próximas ediciones físicas de Switch 2 que gestionará PM Studios."
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/pm-studios-attributes-nintendo-switch-to-companys-growth-vows-to-always-release-switch-2-games-on-cartridges",
+          "publishedAt": "2027-01-01T14:05:29Z"
+        },
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Nintendo-Switch-2-publisher-vows-to-avoid-Game-Key-Cards-for-all-its-future-physical-releases.1493792.0.html",
+          "publishedAt": "2027-01-01T16:32:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "amdgpu-hdr-igalia-correcciones-diciembre-2026",
+      "category": "Open source",
+      "title": "Igalia documenta correcciones de color y brillo para pantallas HDR con gráficas AMD en Linux",
+      "sentences": [
+        "La ingeniera Melissa Wen, de Igalia, ha documentado varias correcciones del controlador gráfico de AMD para pantallas con alto rango dinámico en Linux.",
+        "Entre los fallos investigados están el cursor que se oscurece, los destellos al ajustar el brillo con luz nocturna y la imagen gris al activar HDR en algunos portátiles.",
+        "La ingeniera explica que, en uno de los fallos, el controlador reutilizaba durante unos fotogramas valores de color que solo debían servir para una comprobación.",
+        "Los problemas podían aparecer en escritorios como KDE Plasma y GNOME, donde el compositor y el controlador del núcleo intervienen en los cambios de color."
+      ],
+      "sources": [
+        {
+          "name": "Melissa Wen, Igalia",
+          "url": "https://melissawen.github.io/blog/2026/12/31/weird-colors-fixed-2026",
+          "publishedAt": "2026-12-31"
+        },
+        {
+          "name": "Phoronix",
+          "url": "https://www.phoronix.com/news/AMDGPU-HDR-Better-2027",
+          "publishedAt": "2027-01-01T14:30:34Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "felix86-27-01-cache-compartida-riscv-enero-2027",
+      "category": "Desarrollo",
+      "title": "Felix86 prueba una caché compartida para mejorar la ejecución de programas x86 en RISC-V",
+      "sentences": [
+        "La versión de enero de Felix86, un emulador de programas x86 para ordenadores RISC-V, incorpora un modo experimental de caché compartida.",
+        "El cambio permite que distintos hilos reutilicen código ya traducido, lo que puede reducir el trabajo de compilación y los tirones en algunos juegos.",
+        "El equipo midió hasta un 83 por ciento del rendimiento nativo en su mejor prueba y una media geométrica del 65 por ciento en sus mediciones.",
+        "La caché compartida sigue desactivada de forma predeterminada mientras el proyecto continúa ajustando su funcionamiento."
+      ],
+      "sources": [
+        {
+          "name": "Phoronix",
+          "url": "https://www.phoronix.com/news/Felix86-83p-Native-Performance",
+          "publishedAt": "2027-01-01T11:48:33Z"
+        },
+        {
+          "name": "Proyecto Felix86",
+          "url": "https://felix86.com/felix86-27-01/",
+          "publishedAt": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "storyKey": "msi-pro-max-oled-271upjw12-lanzamiento-enero-2027",
+      "category": "Hardware",
+      "title": "MSI lanza un monitor OLED de 27 pulgadas con subpíxeles RGB en franjas",
+      "sentences": [
+        "MSI ha lanzado el PRO MAX OLED 271UPJW12, un monitor de 27 pulgadas con resolución de 3.840 por 2.160 píxeles y refresco de hasta 120 hercios.",
+        "Su panel, fabricado mediante impresión por inyección de tinta, organiza los subpíxeles en franjas RGB para reducir los bordes de color al mostrar texto.",
+        "El monitor incluye un conmutador KVM que permite manejar dos ordenadores con el mismo teclado y ratón.",
+        "El precio anunciado para Estados Unidos es de 599 dólares."
+      ],
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/msi-launches-pro-max-oled-271upjw12-at-599/",
+          "publishedAt": "2027-01-01T15:48:31Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "aukey-smart-battery-station-campana-au-m1-2027",
+      "category": "Lanzamientos",
+      "title": "Aukey financia un cargador que almacena hasta 46 pilas y recarga cuatro a la vez",
+      "sentences": [
+        "Aukey ha abierto en Kickstarter la campaña de la Smart Battery Charging Station, un cargador que almacena hasta 46 pilas recargables de tamaños AA y AAA.",
+        "La estación carga cuatro pilas a la vez y admite tanto pilas de níquel e hidruro metálico como modelos de litio de 1,5 voltios.",
+        "La versión AU-M1 lleva una pantalla de estado y puertos USB de tipo A y C para cargar accesorios con una potencia total de 18 vatios.",
+        "La empresa también plantea una versión más económica con indicadores LED y estima que comenzará a distribuir los cargadores en junio de 2027."
+      ],
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Aukey-s-Smart-Battery-Charger-Station-holds-up-to-46-batteries.1493714.0.html",
+          "publishedAt": "2027-01-01T13:56:00Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "doogee-blade-30-pro-doble-pantalla-disponibilidad-enero-2027",
+      "category": "Android",
+      "title": "El Doogee Blade 30 Pro llega a tiendas con dos pantallas y batería de 8.000 miliamperios hora",
+      "sentences": [
+        "El Doogee Blade 30 Pro ya aparece a la venta en Estados Unidos y Europa, según Notebookcheck.",
+        "El teléfono combina una pantalla principal de 7,14 pulgadas con una secundaria de 1,09 pulgadas en la parte trasera.",
+        "Tiene una batería de 8.000 miliamperios hora y tres ranuras independientes que permiten usar dos tarjetas SIM junto con una microSD de hasta dos terabytes.",
+        "Utiliza un procesador Unisoc T7300 con seis gigabytes de memoria, viene con Android 16 y dispone de conexión móvil 4G."
+      ],
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Budget-rugged-phone-launches-with-dual-displays-8-000-mAh-battery-and-up-to-2-TB-microSD-storage.1494006.0.html",
+          "publishedAt": "2027-01-01T17:00:00Z"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventKey": "cta-ces-las-vegas-2027",
+      "storyKey": "frore-airjet-mini-g3-anuncio-diciembre-2026",
+      "title": "CES 2027 en Las Vegas",
+      "summary": "El programa de exposiciones del CES comienza el 6 de enero. Frore Systems prevé mostrar diseños de portátiles que incorporan su módulo de refrigeración AirJet Mini G3.",
+      "date": "2027-01-06",
+      "url": "https://www.ces.tech/plan-your-visit/dates-and-hours/",
+      "officialHost": "www.ces.tech",
+      "confirmed": true
+    }
+  ]
+}
